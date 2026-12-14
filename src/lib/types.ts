@@ -55,6 +55,7 @@ export interface Carte {
   revenu: string
   taux: string
   ideal: string
+  offre?: string
   statut: 'verifie' | 'a_verifier'
 }
 export interface CartesData { verifie_le: string; cartes: Carte[]; a_retenir: string[] }
