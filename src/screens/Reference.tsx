@@ -89,6 +89,7 @@ export default function Reference({ tab }: { tab?: string }) {
                 <div className="kv"><span>Taux d’intérêt</span><span>{x.taux}</span></div>
               </div>
               <p className="small" style={{ marginTop: 8 }}><b>Idéal pour :</b> {x.ideal}</p>
+              {x.offre && <p className="small muted" style={{ marginTop: 6 }}><b>Offre de bienvenue :</b> {x.offre} <span className="chip warn tiny">à vérifier</span></p>}
             </div>
           ))}
           <div className="section-title"><h2>À retenir</h2></div>
