@@ -475,14 +475,14 @@
       "AIR MILES existe seulement sur la carte Remises",
       "Il faut d'abord ouvrir un forfait Privilège",
       "Pas de problème, je vous l'ouvre aujourd'hui",
-      "BMO n'offre plus de nouvelles cartes AIR MILES : le programme est devenu BMO Récompenses Blue"
+      "BMO n'offre plus de nouvelles cartes AIR MILES : le programme est devenu BMO Récompenses Bleu"
     ],
     "bonne": 3,
     "explications": [
       "Non : la carte Remises donne des remises en argent, pas des AIR MILES.",
       "Non : c'est faux, et exiger un produit pour en obtenir un autre est interdit.",
       "Non : piège ! Ce produit n'est plus offert aux nouveaux clients.",
-      "Oui : le programme est devenu Blue Rewards en juin 2026. On présente l'option qui répond à son besoin."
+      "Oui : le programme est devenu Récompenses Bleu en juin 2026. On présente l'option qui répond à son besoin."
     ]
   },
   {
@@ -590,7 +590,7 @@
       "Non : piège ! BMO n'offre plus de nouvelles cartes AIR MILES.",
       "Non : frais annuels et revenu minimum élevé.",
       "Non : 150 $ par an et un revenu de 80 000 $ exigé. Pas approprié.",
-      "Oui : sans frais, conçue pour bâtir son crédit."
+      "Oui : sans frais et 5 points par 2 $ sur l'épicerie et les restos. La Mastercard Remises pour étudiants est aussi une bonne option."
     ]
   },
   {
@@ -686,16 +686,16 @@
   {
     "id": "cartes-15",
     "module": "cartes",
-    "question": "Pour qui la Mastercard World Elite Blue Rewards a-t-elle du sens ?",
+    "question": "Pour qui la Mastercard Récompenses Bleu World Elite a-t-elle du sens ?",
     "choix": [
-      "Un membre Blue Rewards (ancien AIR MILES) qui veut accumuler ces points",
+      "Un membre Récompenses Bleu (ancien AIR MILES) qui veut accumuler ces points",
       "Un ado de 15 ans",
       "Un client qui garde un solde",
       "Tous les nouveaux arrivants"
     ],
     "bonne": 0,
     "explications": [
-      "Oui : elle vise les membres de ce programme.",
+      "Oui : elle rapporte 10 points par dollar chez les partenaires Récompenses Bleu. Revenu de 80 000 $ exigé : vérifier avant.",
       "Non : un ado ne peut pas avoir sa propre carte de crédit.",
       "Non : il lui faut un taux bas.",
       "Non : on regarde le besoin, pas une catégorie."
@@ -722,18 +722,18 @@
   {
     "id": "cartes-17",
     "module": "cartes",
-    "question": "Quel est le taux d'intérêt approximatif de la Mastercard Taux préférentiel (à vérifier) ?",
+    "question": "Quel est le taux d'intérêt sur les achats de la Mastercard BMO à taux préférentiel ?",
     "choix": [
-      "Environ 29,99 %",
-      "Environ 13,99 %",
-      "Environ 20,99 %",
+      "29,99 %",
+      "13,99 %",
+      "21,99 %",
       "0 %"
     ],
     "bonne": 1,
     "explications": [
       "Non : c'est bien trop élevé.",
-      "Oui : un taux bas, environ 13,99 %.",
-      "Non : c'est proche d'un taux standard.",
+      "Oui : 13,99 % sur les achats (15,99 % sur les avances de fonds).",
+      "Non : 21,99 %, c'est le taux de presque toutes les autres cartes BMO.",
       "Non : ce n'est pas une carte sans intérêt."
     ]
   },
@@ -2697,6 +2697,78 @@
       "Non : jamais.",
       "Non : la quantité ne compte pas sans besoin.",
       "Non : chaque besoin a son expert."
+    ]
+  },
+  {
+    "id": "cartes-24",
+    "module": "cartes",
+    "question": "Un ancien membre AIR MILES veut une carte sans frais pour continuer d'accumuler ses points. Que proposer ?",
+    "choix": [
+      "Mastercard BMO Récompenses Bleu",
+      "Visa Infinite Privilege eclipse",
+      "Mastercard BMO à taux préférentiel",
+      "Lui dire qu'il n'y a plus rien pour lui"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : sans frais, elle accumule des points Bleu (l'ancien AIR MILES).",
+      "Non : 599 $ par an et un revenu de 150 000 $ exigé.",
+      "Non : aucune récompense.",
+      "Non : il existe deux cartes Récompenses Bleu, dont une sans frais."
+    ]
+  },
+  {
+    "id": "cartes-25",
+    "module": "cartes",
+    "question": "Quel est le taux d'intérêt sur les achats de la plupart des cartes BMO (sauf la carte à taux préférentiel) ?",
+    "choix": [
+      "13,99 %",
+      "19,99 %",
+      "21,99 %",
+      "29,99 %"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : c'est le taux préférentiel.",
+      "Non : ce n'est pas le taux affiché.",
+      "Oui : 21,99 % sur les achats, 23,99 % sur les avances de fonds (21,99 % au Québec).",
+      "Non : c'est trop élevé."
+    ]
+  },
+  {
+    "id": "cartes-26",
+    "module": "cartes",
+    "question": "Un client fait souvent des achats en ligne en dollars américains. Quelle carte peut l'aider ?",
+    "choix": [
+      "Mastercard BMO en dollars US",
+      "Mastercard BMO prépayée",
+      "Mastercard BMO à taux préférentiel",
+      "Mastercard BMO Remises pour étudiants"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : il paie en dollars US, sans surprise de taux de change (49 $ US par an).",
+      "Non : elle sert surtout à dépenser un montant chargé à l'avance.",
+      "Non : son avantage est le taux bas, pas la devise.",
+      "Non : elle vise les étudiants."
+    ]
+  },
+  {
+    "id": "cartes-27",
+    "module": "cartes",
+    "question": "Combien coûte la Visa Infinite BMO eclipse par année ?",
+    "choix": [
+      "0 $",
+      "120 $",
+      "599 $",
+      "29 $"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : 0 $, c'est l'eclipse rise.",
+      "Oui : 120 $ par année (la 1re année peut être offerte : à vérifier).",
+      "Non : 599 $, c'est l'eclipse Visa Infinite Privilege.",
+      "Non : 29 $, c'est la carte à taux préférentiel."
     ]
   }
 ]

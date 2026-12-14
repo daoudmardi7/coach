@@ -1,18 +1,200 @@
 [
-{"id":"p01","produit":"Programme Pratique","categorie":"Forfait","pour_qui":"Client qui fait peu de transactions","pitch":"Vous m'avez dit faire environ dix transactions par mois. Le Programme Pratique coûte 4 $ par mois et inclut 12 transactions, plus un compte d'épargne. Vous payez seulement pour ce que vous utilisez. Est-ce que ça correspond à votre façon de faire ?","points_cles":["Relier au nombre de transactions","Prix : 4 $ par mois","12 transactions incluses","Question d'accord ouverte"]},
-{"id":"p02","produit":"Programme Plus","categorie":"Forfait","pour_qui":"Usage moyen, coussin de quelques milliers de dollars","pitch":"Avec une vingtaine de transactions et environ 3 500 $ dans votre compte, le Plus pourrait vous coûter 0 $. Il coûte 12,95 $ par mois, sauf si votre solde reste au-dessus de 3 000 $ chaque jour. Attention : dès février 2027, ce seuil passe à 3 500 $ et le nombre de transactions passe à 20. Est-ce que ça vous semble réaliste ?","points_cles":["Seuil calculé chaque jour","3 000 $ maintenant, 3 500 $ dès février 2027","25 transactions, puis 20","Prix : 12,95 $ sinon"]},
-{"id":"p03","produit":"Programme Performance","categorie":"Forfait","pour_qui":"Beaucoup de transactions","pitch":"Vous faites beaucoup de transactions : avec le Performance, elles sont illimitées. C'est 17,95 $ par mois, ou 0 $ si vous gardez 4 000 $ chaque jour, et 4 500 $ à partir de février 2027. En plus, vous avez un rabais jusqu'à 40 $ sur les frais annuels d'une carte admissible. Ça vous paraît intéressant ?","points_cles":["Illimité","4 000 $ puis 4 500 $","Rabais carte jusqu'à 40 $","Calcul quotidien du solde"]},
-{"id":"p04","produit":"Programme Privilège","categorie":"Forfait","pour_qui":"Voyageur ou client avec un solde élevé","pitch":"Comme vous retirez souvent de l'argent à l'étranger, le Privilège élimine les frais BMO aux guichets partout dans le monde. C'est 30,95 $ par mois, ou 0 $ avec 6 000 $ chaque jour, puis 7 000 $ dès février 2027. Et vous avez jusqu'à 150 $ de rabais sur une carte admissible. Voulez-vous qu'on compare avec ce que vous payez maintenant ?","points_cles":["Guichets dans le monde entier","6 000 $ puis 7 000 $","Rabais carte jusqu'à 150 $","Comparer avec les frais actuels"]},
-{"id":"p05","produit":"Offre étudiante","categorie":"Profil","pour_qui":"Étudiant","pitch":"Puisque vous êtes aux études, vous n'aurez pas de frais mensuels pendant vos études et jusqu'à un an après. Je vous note la date de fin, et on fera le point avant que des frais commencent. Ça vous va ?","points_cles":["Pas de frais pendant les études + 1 an","Dire QUAND les frais commencent","Prévoir un suivi"]},
-{"id":"p06","produit":"Offre nouveaux arrivants","categorie":"Profil","pour_qui":"Nouvel arrivant","pitch":"Bienvenue au Canada ! Comme vous venez d'arriver, vous profitez d'une offre sans frais mensuels pendant deux ans. Je vous explique aussi dès maintenant ce qui se passera après, pour éviter toute surprise. On regarde ensemble ce dont vous avez besoin pour vous installer ?","points_cles":["2 ans sans frais (à vérifier)","Dire ce qui se passe après","Aucune promesse de crédit"]},
-{"id":"p07","produit":"Mastercard Remises","categorie":"Carte","pour_qui":"Tout le monde, simple et sans frais","pitch":"Vous voulez quelque chose de simple : cette carte n'a pas de frais annuels et vous redonne 3 % à l'épicerie. Si vous payez le solde au complet chaque mois, vous ne payez pas d'intérêt. Est-ce que ça répond à ce que vous cherchez ?","points_cles":["0 $ par an","3 % à l'épicerie","Pas d'intérêt si payée au complet"]},
-{"id":"p08","produit":"Mastercard Remises World Elite","categorie":"Carte","pour_qui":"Grosses dépenses d'épicerie, solde payé chaque mois","pitch":"Avec environ 1 000 $ d'épicerie par mois, 5 % de remise, c'est beaucoup d'argent qui vous revient, plus 4 % sur le transport et 3 % sur l'essence. Elle coûte 139 $ par an, gratuite la première année. Il faut un revenu de 80 000 $, ou 150 000 $ pour le ménage. Voulez-vous qu'on calcule ce que vous récupéreriez ?","points_cles":["5 % épicerie (avec plafond)","139 $, 1re année gratuite","Revenu minimum","Calcul pour CE client"]},
-{"id":"p09","produit":"Visa eclipse rise","categorie":"Carte","pour_qui":"Première carte, étudiant, nouvel arrivant","pitch":"Pour une première carte, l'eclipse rise est sans frais annuels et vous fait accumuler des points. C'est une bonne façon de bâtir votre crédit, en payant le solde chaque mois. Je ne peux pas garantir l'approbation, mais je peux vous aider à faire la demande. Ça vous intéresse ?","points_cles":["Sans frais","Bâtir son crédit","Jamais promettre l'approbation"]},
-{"id":"p10","produit":"Visa Infinite eclipse","categorie":"Carte","pour_qui":"Amateur de points, dépenses au quotidien","pitch":"Vous dépensez surtout à l'épicerie, au restaurant et en essence : cette carte accélère vos points dans ces catégories. Je vérifie avec vous les frais annuels exacts et le revenu exigé avant toute décision. On regarde le calcul ensemble ?","points_cles":["Points accélérés au quotidien","Vérifier les frais et le revenu","Relier aux catégories du client"]},
-{"id":"p11","produit":"Mastercard Ascend World Elite","categorie":"Carte","pour_qui":"Voyageur","pitch":"Vous voyagez plusieurs fois par an : cette carte donne 5 points par dollar en voyage et 3 au restaurant, avec des avantages comme des passages en salon d'aéroport. Elle coûte 150 $ par an, gratuite la première année, et demande un revenu de 80 000 $ ou 150 000 $ pour le ménage. Voulez-vous voir si elle est rentable pour vous ?","points_cles":["5x voyage, 3x restos","150 $, 1re année gratuite","Revenu minimum","Vérifier la rentabilité"]},
-{"id":"p12","produit":"Mastercard Taux préférentiel","categorie":"Carte","pour_qui":"Client qui garde un solde","pitch":"Vous m'avez dit garder un solde sur votre carte d'un mois à l'autre. Avec un taux plus bas, environ 13,99 %, vous payeriez beaucoup moins d'intérêts. C'est plus payant que des points. Elle coûte 29 $ par an, gratuite la première année. On fait le calcul de vos économies ?","points_cles":["Taux bas","Règle d'or : taux > récompenses","29 $, 1re année gratuite"]},
-{"id":"p13","produit":"Compte amplificateur d'épargne","categorie":"Épargne","pour_qui":"Client qui veut épargner","pitch":"Vous aimeriez mettre de l'argent de côté : le compte amplificateur d'épargne fait travailler votre épargne. S'il est ouvert avec un compte Performance ou Privilège, il peut profiter d'un taux promotionnel. Je vous montre le taux en vigueur et sa durée ?","points_cles":["Taux promotionnel avec Performance ou Privilège","Dire la durée de la promo","Vérifier le taux en vigueur"]},
-{"id":"p14","produit":"Forfait famille","categorie":"Forfait","pour_qui":"Ménage avec plusieurs comptes","pitch":"Chez vous, chacun a son compte et ses frais. Avec le forfait famille, le ménage paie un seul frais mensuel. Voulez-vous qu'on regarde combien vous économiseriez ?","points_cles":["Un ménage, un seul frais","Calcul d'économie","Accord des membres du ménage"]},
-{"id":"p15","produit":"Référence hypothécaire","categorie":"Référence","pour_qui":"Projet d'achat de maison","pitch":"Votre projet de maison est important. Notre spécialiste hypothécaire peut faire le point avec vous sur votre budget et les options, sans engagement. Je ne peux pas promettre de taux ni d'approbation, mais je peux vous prendre un rendez-vous. Quel moment vous conviendrait ?","points_cles":["Un nom, une raison, un rendez-vous","Aucune promesse","Accord du client"]},
-{"id":"p16","produit":"Référence placements","categorie":"Référence","pour_qui":"Retraite, REER, CELI, REEE","pitch":"Pour bien préparer votre retraite, un conseiller en placements peut bâtir un plan selon vos objectifs et votre tolérance au risque. Vous décidez de tout. Voulez-vous que je vous présente ?","points_cles":["Le bon expert","Le client décide","Suivi après le rendez-vous"]}
+  {
+    "id": "p01",
+    "produit": "Programme Pratique",
+    "categorie": "Forfait",
+    "pour_qui": "Client qui fait peu de transactions",
+    "pitch": "Vous m'avez dit faire environ dix transactions par mois. Le Programme Pratique coûte 4 $ par mois et inclut 12 transactions, plus un compte d'épargne. Vous payez seulement pour ce que vous utilisez. Est-ce que ça correspond à votre façon de faire ?",
+    "points_cles": [
+      "Relier au nombre de transactions",
+      "Prix : 4 $ par mois",
+      "12 transactions incluses",
+      "Question d'accord ouverte"
+    ]
+  },
+  {
+    "id": "p02",
+    "produit": "Programme Plus",
+    "categorie": "Forfait",
+    "pour_qui": "Usage moyen, coussin de quelques milliers de dollars",
+    "pitch": "Avec une vingtaine de transactions et environ 3 500 $ dans votre compte, le Plus pourrait vous coûter 0 $. Il coûte 12,95 $ par mois, sauf si votre solde reste au-dessus de 3 000 $ chaque jour. Attention : dès février 2027, ce seuil passe à 3 500 $ et le nombre de transactions passe à 20. Est-ce que ça vous semble réaliste ?",
+    "points_cles": [
+      "Seuil calculé chaque jour",
+      "3 000 $ maintenant, 3 500 $ dès février 2027",
+      "25 transactions, puis 20",
+      "Prix : 12,95 $ sinon"
+    ]
+  },
+  {
+    "id": "p03",
+    "produit": "Programme Performance",
+    "categorie": "Forfait",
+    "pour_qui": "Beaucoup de transactions",
+    "pitch": "Vous faites beaucoup de transactions : avec le Performance, elles sont illimitées. C'est 17,95 $ par mois, ou 0 $ si vous gardez 4 000 $ chaque jour, et 4 500 $ à partir de février 2027. En plus, vous avez un rabais jusqu'à 40 $ sur les frais annuels d'une carte admissible. Ça vous paraît intéressant ?",
+    "points_cles": [
+      "Illimité",
+      "4 000 $ puis 4 500 $",
+      "Rabais carte jusqu'à 40 $",
+      "Calcul quotidien du solde"
+    ]
+  },
+  {
+    "id": "p04",
+    "produit": "Programme Privilège",
+    "categorie": "Forfait",
+    "pour_qui": "Voyageur ou client avec un solde élevé",
+    "pitch": "Comme vous retirez souvent de l'argent à l'étranger, le Privilège élimine les frais BMO aux guichets partout dans le monde. C'est 30,95 $ par mois, ou 0 $ avec 6 000 $ chaque jour, puis 7 000 $ dès février 2027. Et vous avez jusqu'à 150 $ de rabais sur une carte admissible. Voulez-vous qu'on compare avec ce que vous payez maintenant ?",
+    "points_cles": [
+      "Guichets dans le monde entier",
+      "6 000 $ puis 7 000 $",
+      "Rabais carte jusqu'à 150 $",
+      "Comparer avec les frais actuels"
+    ]
+  },
+  {
+    "id": "p05",
+    "produit": "Offre étudiante",
+    "categorie": "Profil",
+    "pour_qui": "Étudiant",
+    "pitch": "Puisque vous êtes aux études, vous n'aurez pas de frais mensuels pendant vos études et jusqu'à un an après. Je vous note la date de fin, et on fera le point avant que des frais commencent. Ça vous va ?",
+    "points_cles": [
+      "Pas de frais pendant les études + 1 an",
+      "Dire QUAND les frais commencent",
+      "Prévoir un suivi"
+    ]
+  },
+  {
+    "id": "p06",
+    "produit": "Offre nouveaux arrivants",
+    "categorie": "Profil",
+    "pour_qui": "Nouvel arrivant",
+    "pitch": "Bienvenue au Canada ! Comme vous venez d'arriver, vous profitez d'une offre sans frais mensuels pendant deux ans. Je vous explique aussi dès maintenant ce qui se passera après, pour éviter toute surprise. On regarde ensemble ce dont vous avez besoin pour vous installer ?",
+    "points_cles": [
+      "2 ans sans frais (à vérifier)",
+      "Dire ce qui se passe après",
+      "Aucune promesse de crédit"
+    ]
+  },
+  {
+    "id": "p07",
+    "produit": "Mastercard Remises",
+    "categorie": "Carte",
+    "pour_qui": "Tout le monde, simple et sans frais",
+    "pitch": "Vous voulez quelque chose de simple : cette carte n'a pas de frais annuels et vous redonne 3 % à l'épicerie. Si vous payez le solde au complet chaque mois, vous ne payez pas d'intérêt. Est-ce que ça répond à ce que vous cherchez ?",
+    "points_cles": [
+      "0 $ par an",
+      "3 % à l'épicerie",
+      "Pas d'intérêt si payée au complet"
+    ]
+  },
+  {
+    "id": "p08",
+    "produit": "Mastercard Remises World Elite",
+    "categorie": "Carte",
+    "pour_qui": "Grosses dépenses d'épicerie, solde payé chaque mois",
+    "pitch": "Avec environ 1 000 $ d'épicerie par mois, 5 % de remise, c'est beaucoup d'argent qui vous revient, plus 4 % sur le transport et 3 % sur l'essence. Elle coûte 139 $ par an, gratuite la première année. Il faut un revenu de 80 000 $, ou 150 000 $ pour le ménage. Voulez-vous qu'on calcule ce que vous récupéreriez ?",
+    "points_cles": [
+      "5 % épicerie (avec plafond)",
+      "139 $, 1re année gratuite",
+      "Revenu minimum",
+      "Calcul pour CE client"
+    ]
+  },
+  {
+    "id": "p09",
+    "produit": "Visa eclipse rise",
+    "categorie": "Carte",
+    "pour_qui": "Première carte, étudiant, nouvel arrivant",
+    "pitch": "Pour une première carte, l'eclipse rise est sans frais annuels et vous fait accumuler des points. C'est une bonne façon de bâtir votre crédit, en payant le solde chaque mois. Je ne peux pas garantir l'approbation, mais je peux vous aider à faire la demande. Ça vous intéresse ?",
+    "points_cles": [
+      "Sans frais",
+      "Bâtir son crédit",
+      "Jamais promettre l'approbation"
+    ]
+  },
+  {
+    "id": "p10",
+    "produit": "Visa Infinite BMO eclipse",
+    "categorie": "Carte",
+    "pour_qui": "Amateur de points, dépenses au quotidien",
+    "pitch": "Vous dépensez surtout à l'épicerie, au restaurant et en essence : cette carte vous donne 5 fois les points dans ces catégories. Elle coûte 120 $ par année, et il faut un revenu d'au moins 60 000 $. Je ne peux pas promettre l'approbation. On regarde ensemble si les points valent les frais pour vous ?",
+    "points_cles": [
+      "5x au quotidien",
+      "120 $ par an, dire le prix",
+      "Revenu minimum : vérifier"
+    ]
+  },
+  {
+    "id": "p11",
+    "produit": "Mastercard Ascend World Elite",
+    "categorie": "Carte",
+    "pour_qui": "Voyageur",
+    "pitch": "Vous voyagez plusieurs fois par an : cette carte donne 5 points par dollar en voyage et 3 au restaurant, avec des avantages comme des passages en salon d'aéroport. Elle coûte 150 $ par an, gratuite la première année, et demande un revenu de 80 000 $ ou 150 000 $ pour le ménage. Voulez-vous voir si elle est rentable pour vous ?",
+    "points_cles": [
+      "5x voyage, 3x restos",
+      "150 $, 1re année gratuite",
+      "Revenu minimum",
+      "Vérifier la rentabilité"
+    ]
+  },
+  {
+    "id": "p12",
+    "produit": "Mastercard Taux préférentiel",
+    "categorie": "Carte",
+    "pour_qui": "Client qui garde un solde",
+    "pitch": "Vous m'avez dit garder un solde sur votre carte d'un mois à l'autre. Avec un taux plus bas, 13,99 % au lieu de 21,99 %, vous payeriez beaucoup moins d'intérêts. C'est plus payant que des points. Elle coûte 29 $ par an, gratuite la première année. On fait le calcul de vos économies ?",
+    "points_cles": [
+      "Taux bas",
+      "Règle d'or : taux > récompenses",
+      "29 $, 1re année gratuite"
+    ]
+  },
+  {
+    "id": "p13",
+    "produit": "Compte amplificateur d'épargne",
+    "categorie": "Épargne",
+    "pour_qui": "Client qui veut épargner",
+    "pitch": "Vous aimeriez mettre de l'argent de côté : le compte amplificateur d'épargne fait travailler votre épargne. S'il est ouvert avec un compte Performance ou Privilège, il peut profiter d'un taux promotionnel. Je vous montre le taux en vigueur et sa durée ?",
+    "points_cles": [
+      "Taux promotionnel avec Performance ou Privilège",
+      "Dire la durée de la promo",
+      "Vérifier le taux en vigueur"
+    ]
+  },
+  {
+    "id": "p14",
+    "produit": "Forfait famille",
+    "categorie": "Forfait",
+    "pour_qui": "Ménage avec plusieurs comptes",
+    "pitch": "Chez vous, chacun a son compte et ses frais. Avec le forfait famille, le ménage paie un seul frais mensuel. Voulez-vous qu'on regarde combien vous économiseriez ?",
+    "points_cles": [
+      "Un ménage, un seul frais",
+      "Calcul d'économie",
+      "Accord des membres du ménage"
+    ]
+  },
+  {
+    "id": "p15",
+    "produit": "Référence hypothécaire",
+    "categorie": "Référence",
+    "pour_qui": "Projet d'achat de maison",
+    "pitch": "Votre projet de maison est important. Notre spécialiste hypothécaire peut faire le point avec vous sur votre budget et les options, sans engagement. Je ne peux pas promettre de taux ni d'approbation, mais je peux vous prendre un rendez-vous. Quel moment vous conviendrait ?",
+    "points_cles": [
+      "Un nom, une raison, un rendez-vous",
+      "Aucune promesse",
+      "Accord du client"
+    ]
+  },
+  {
+    "id": "p16",
+    "produit": "Référence placements",
+    "categorie": "Référence",
+    "pour_qui": "Retraite, REER, CELI, REEE",
+    "pitch": "Pour bien préparer votre retraite, un conseiller en placements peut bâtir un plan selon vos objectifs et votre tolérance au risque. Vous décidez de tout. Voulez-vous que je vous présente ?",
+    "points_cles": [
+      "Le bon expert",
+      "Le client décide",
+      "Suivi après le rendez-vous"
+    ]
+  }
 ]

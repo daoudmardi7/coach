@@ -1,24 +1,178 @@
 [
-{"id":"o01","categorie":"Prix","objection":"C'est trop cher.","reponse":"Je comprends, le prix compte. Je vous explique exactement ce que vous payez et comment éviter ces frais. Si ce forfait ne vous convient pas, on peut en regarder un moins cher.","relance":"Par rapport à quoi trouvez-vous que c'est cher : ce que vous payez maintenant ?","eviter":"Dire « ce n'est pas cher » ou cacher les frais futurs."},
-{"id":"o02","categorie":"Concurrence","objection":"Je suis déjà chez Desjardins.","reponse":"C'est une bonne institution, et vous n'avez pas à tout changer. Je veux simplement voir si on peut répondre à un besoin qui n'est pas comblé en ce moment.","relance":"Qu'est-ce qui fonctionne bien pour vous là-bas, et qu'est-ce qui pourrait être mieux ?","eviter":"Critiquer le concurrent ou exiger un transfert complet."},
-{"id":"o03","categorie":"Besoin","objection":"Je n'ai pas besoin d'une carte de crédit.","reponse":"D'accord, c'est votre choix. Certains clients s'en servent seulement pour les achats en ligne ou les réservations, en payant le solde au complet pour ne jamais payer d'intérêts.","relance":"Comment faites-vous en ce moment pour vos achats en ligne ou vos locations ?","eviter":"Ouvrir une carte « au cas où » ou dire « tout le monde en a besoin »."},
-{"id":"o04","categorie":"Hésitation","objection":"Je vais y penser.","reponse":"Bien sûr, prenez votre temps. Je vous donne un résumé avec les frais et les conditions pour que vous puissiez comparer.","relance":"Qu'est-ce qui vous fait hésiter ? Voulez-vous que je vous rappelle la semaine prochaine ?","eviter":"Une fausse urgence (« l'offre finit aujourd'hui »)."},
-{"id":"o05","categorie":"Décision","objection":"Mon conjoint s'occupe des finances.","reponse":"C'est très bien de décider ensemble. Je peux vous préparer un résumé, ou on peut se voir tous les deux.","relance":"Quel moment vous conviendrait pour un rendez-vous à deux ?","eviter":"« Vous pouvez décider seul(e), signez maintenant. »"},
-{"id":"o06","categorie":"Temps","objection":"Je n'ai pas le temps.","reponse":"Je comprends, votre temps est précieux. On peut prévoir 15 minutes au moment qui vous convient, en succursale ou au téléphone.","relance":"Est-ce qu'un matin ou une fin de journée vous irait mieux ?","eviter":"Tout présenter en accéléré ou retenir le client."},
-{"id":"o07","categorie":"Confiance","objection":"Je ne fais pas confiance aux banques.","reponse":"C'est une réaction compréhensible. Mon rôle est de vous expliquer clairement les frais et les conditions, sans surprise. Vous décidez de tout.","relance":"Qu'est-ce qui s'est passé pour que vous ressentiez ça ?","eviter":"« Faites-moi confiance. » La confiance se gagne."},
-{"id":"o08","categorie":"Dettes","objection":"Je ne veux pas de dettes.","reponse":"C'est une approche prudente. Une carte payée au complet chaque mois ne coûte aucun intérêt, mais rester au débit est aussi un très bon choix.","relance":"Préférez-vous qu'on parle d'épargne plutôt que de crédit ?","eviter":"Dire qu'une carte « n'est pas une dette »."},
-{"id":"o09","categorie":"Concurrence","objection":"Une autre banque m'offre une plus grosse prime.","reponse":"C'est possible : les primes changent souvent. Regardons l'ensemble : les frais mensuels, les services et ce que vous utilisez vraiment.","relance":"Quels sont les frais et les conditions de cette offre, une fois la prime passée ?","eviter":"Promettre une prime plus grosse sans vérifier."},
-{"id":"o10","categorie":"Prix","objection":"Les frais annuels de la carte sont trop élevés.","reponse":"C'est légitime. Faisons le calcul : avec vos dépenses, les récompenses dépassent-elles les frais ? Sinon, une carte sans frais sera meilleure pour vous.","relance":"Combien dépensez-vous environ par mois en épicerie ou en voyage ?","eviter":"Ne parler que de la 1re année gratuite."},
-{"id":"o11","categorie":"Expérience","objection":"J'ai eu une mauvaise expérience chez vous.","reponse":"Je suis désolé(e) que ça soit arrivé. J'aimerais comprendre pour ne pas que ça se reproduise.","relance":"Pouvez-vous me raconter ce qui s'est passé ?","eviter":"Se défendre (« ce n'était pas moi »)."},
-{"id":"o12","categorie":"Hésitation","objection":"Je vais regarder sur Internet.","reponse":"Bonne idée. Je vous montre où trouver l'information officielle, et je reste disponible si vous avez des questions.","relance":"Voulez-vous que je vous note les points à comparer ?","eviter":"« Internet, ce n'est pas fiable. »"},
-{"id":"o13","categorie":"Besoin","objection":"J'ai déjà trop de cartes.","reponse":"Je comprends. Le but n'est pas d'en ajouter. Parfois, on peut simplifier ou réduire les intérêts.","relance":"Est-ce que certaines vous coûtent des frais ou des intérêts en ce moment ?","eviter":"« Une de plus, ça ne change rien. »"},
-{"id":"o14","categorie":"Décision","objection":"Je dois en parler à mes parents.","reponse":"C'est une bonne idée. Je vous donne les informations claires pour en discuter.","relance":"Voulez-vous revenir avec eux ? Je peux réserver un moment.","eviter":"« Vous êtes assez grand pour décider. »"},
-{"id":"o15","categorie":"Besoin","objection":"Mon compte actuel me suffit.","reponse":"Tant mieux s'il vous convient. Je veux juste vérifier que vous ne payez pas plus que nécessaire.","relance":"Savez-vous combien vous payez en frais chaque mois ?","eviter":"Insister pour changer sans raison."},
-{"id":"o16","categorie":"Prix","objection":"Je ne veux pas garder autant d'argent dans mon compte.","reponse":"C'est compréhensible. Dans ce cas, comparons le prix du forfait avec un forfait plus simple qui ne demande pas de solde minimum.","relance":"Quel solde gardez-vous habituellement, au plus bas du mois ?","eviter":"Recommander un forfait dont le client n'atteindra jamais le seuil."},
-{"id":"o17","categorie":"Confiance","objection":"Vous voulez juste atteindre vos objectifs de vente.","reponse":"Je comprends cette impression. Mon objectif, c'est que vous ayez ce qui vous convient. Si rien ne vous convient aujourd'hui, c'est correct aussi.","relance":"Qu'est-ce qui serait vraiment utile pour vous en ce moment ?","eviter":"Se vexer ou nier sèchement."},
-{"id":"o18","categorie":"Crédit","objection":"J'ai peur d'être refusé.","reponse":"C'est normal d'y penser. Je ne peux pas prédire la décision, mais je peux vous expliquer comment ça fonctionne et quelles options existent.","relance":"Voulez-vous qu'on regarde d'abord les options les plus adaptées à votre situation ?","eviter":"Promettre l'approbation pour rassurer."},
-{"id":"o19","categorie":"Changement","objection":"Changer de banque, c'est trop compliqué.","reponse":"Je comprends, ça fait peur. On peut y aller étape par étape, et rien ne vous oblige à tout changer d'un coup.","relance":"Qu'est-ce qui vous semble le plus compliqué : les paiements préautorisés, le dépôt de salaire ?","eviter":"Minimiser l'effort (« c'est rien du tout »)."},
-{"id":"o20","categorie":"Frais 2027","objection":"Vos frais augmentent en 2027, je pars.","reponse":"Je comprends. En fait, c'est surtout le solde pour éviter les frais qui monte. Vous pouvez fermer sans frais dans les 30 jours suivant les changements. Avant, voyons si un autre forfait vous coûterait moins.","relance":"Combien de transactions faites-vous et quel solde gardez-vous chaque jour ?","eviter":"Cacher le droit de fermer sans frais."},
-{"id":"o21","categorie":"Hésitation","objection":"Envoyez-moi juste de la documentation.","reponse":"Avec plaisir. Pour vous envoyer la bonne, j'aimerais comprendre ce qui vous intéresse.","relance":"Qu'est-ce qui vous a fait vous intéresser à ce produit ?","eviter":"Envoyer tout le catalogue sans savoir le besoin."},
-{"id":"o22","categorie":"Besoin","objection":"Je ne voyage pas, les points ne servent à rien.","reponse":"C'est vrai, les points voyage ne sont pas pour tout le monde. Une carte à remises en argent pourrait mieux vous convenir, ou aucune carte.","relance":"Dans quoi dépensez-vous le plus au quotidien ?","eviter":"Insister sur une carte voyage."}
+  {
+    "id": "o01",
+    "categorie": "Prix",
+    "objection": "C'est trop cher.",
+    "reponse": "Je comprends, le prix compte. Je vous explique exactement ce que vous payez et comment éviter ces frais. Si ce forfait ne vous convient pas, on peut en regarder un moins cher.",
+    "relance": "Par rapport à quoi trouvez-vous que c'est cher : ce que vous payez maintenant ?",
+    "eviter": "Dire « ce n'est pas cher » ou cacher les frais futurs."
+  },
+  {
+    "id": "o02",
+    "categorie": "Concurrence",
+    "objection": "Je suis déjà chez Desjardins.",
+    "reponse": "C'est une bonne institution, et vous n'avez pas à tout changer. Je veux simplement voir si on peut répondre à un besoin qui n'est pas comblé en ce moment.",
+    "relance": "Qu'est-ce qui fonctionne bien pour vous là-bas, et qu'est-ce qui pourrait être mieux ?",
+    "eviter": "Critiquer le concurrent ou exiger un transfert complet."
+  },
+  {
+    "id": "o03",
+    "categorie": "Besoin",
+    "objection": "Je n'ai pas besoin d'une carte de crédit.",
+    "reponse": "D'accord, c'est votre choix. Certains clients s'en servent seulement pour les achats en ligne ou les réservations, en payant le solde au complet pour ne jamais payer d'intérêts.",
+    "relance": "Comment faites-vous en ce moment pour vos achats en ligne ou vos locations ?",
+    "eviter": "Ouvrir une carte « au cas où » ou dire « tout le monde en a besoin »."
+  },
+  {
+    "id": "o04",
+    "categorie": "Hésitation",
+    "objection": "Je vais y penser.",
+    "reponse": "Bien sûr, prenez votre temps. Je vous donne un résumé avec les frais et les conditions pour que vous puissiez comparer.",
+    "relance": "Qu'est-ce qui vous fait hésiter ? Voulez-vous que je vous rappelle la semaine prochaine ?",
+    "eviter": "Une fausse urgence (« l'offre finit aujourd'hui »)."
+  },
+  {
+    "id": "o05",
+    "categorie": "Décision",
+    "objection": "Mon conjoint s'occupe des finances.",
+    "reponse": "C'est très bien de décider ensemble. Je peux vous préparer un résumé, ou on peut se voir tous les deux.",
+    "relance": "Quel moment vous conviendrait pour un rendez-vous à deux ?",
+    "eviter": "« Vous pouvez décider seul(e), signez maintenant. »"
+  },
+  {
+    "id": "o06",
+    "categorie": "Temps",
+    "objection": "Je n'ai pas le temps.",
+    "reponse": "Je comprends, votre temps est précieux. On peut prévoir 15 minutes au moment qui vous convient, en succursale ou au téléphone.",
+    "relance": "Est-ce qu'un matin ou une fin de journée vous irait mieux ?",
+    "eviter": "Tout présenter en accéléré ou retenir le client."
+  },
+  {
+    "id": "o07",
+    "categorie": "Confiance",
+    "objection": "Je ne fais pas confiance aux banques.",
+    "reponse": "C'est une réaction compréhensible. Mon rôle est de vous expliquer clairement les frais et les conditions, sans surprise. Vous décidez de tout.",
+    "relance": "Qu'est-ce qui s'est passé pour que vous ressentiez ça ?",
+    "eviter": "« Faites-moi confiance. » La confiance se gagne."
+  },
+  {
+    "id": "o08",
+    "categorie": "Dettes",
+    "objection": "Je ne veux pas de dettes.",
+    "reponse": "C'est une approche prudente. Une carte payée au complet chaque mois ne coûte aucun intérêt, mais rester au débit est aussi un très bon choix.",
+    "relance": "Préférez-vous qu'on parle d'épargne plutôt que de crédit ?",
+    "eviter": "Dire qu'une carte « n'est pas une dette »."
+  },
+  {
+    "id": "o09",
+    "categorie": "Concurrence",
+    "objection": "Une autre banque m'offre une plus grosse prime.",
+    "reponse": "C'est possible : les primes changent souvent. Regardons l'ensemble : les frais mensuels, les services et ce que vous utilisez vraiment.",
+    "relance": "Quels sont les frais et les conditions de cette offre, une fois la prime passée ?",
+    "eviter": "Promettre une prime plus grosse sans vérifier."
+  },
+  {
+    "id": "o10",
+    "categorie": "Prix",
+    "objection": "Les frais annuels de la carte sont trop élevés.",
+    "reponse": "C'est légitime. Faisons le calcul : avec vos dépenses, les récompenses dépassent-elles les frais ? Sinon, une carte sans frais sera meilleure pour vous.",
+    "relance": "Combien dépensez-vous environ par mois en épicerie ou en voyage ?",
+    "eviter": "Ne parler que de la 1re année gratuite."
+  },
+  {
+    "id": "o11",
+    "categorie": "Expérience",
+    "objection": "J'ai eu une mauvaise expérience chez vous.",
+    "reponse": "Je suis désolé(e) que ça soit arrivé. J'aimerais comprendre pour ne pas que ça se reproduise.",
+    "relance": "Pouvez-vous me raconter ce qui s'est passé ?",
+    "eviter": "Se défendre (« ce n'était pas moi »)."
+  },
+  {
+    "id": "o12",
+    "categorie": "Hésitation",
+    "objection": "Je vais regarder sur Internet.",
+    "reponse": "Bonne idée. Je vous montre où trouver l'information officielle, et je reste disponible si vous avez des questions.",
+    "relance": "Voulez-vous que je vous note les points à comparer ?",
+    "eviter": "« Internet, ce n'est pas fiable. »"
+  },
+  {
+    "id": "o13",
+    "categorie": "Besoin",
+    "objection": "J'ai déjà trop de cartes.",
+    "reponse": "Je comprends. Le but n'est pas d'en ajouter. Parfois, on peut simplifier ou réduire les intérêts.",
+    "relance": "Est-ce que certaines vous coûtent des frais ou des intérêts en ce moment ?",
+    "eviter": "« Une de plus, ça ne change rien. »"
+  },
+  {
+    "id": "o14",
+    "categorie": "Décision",
+    "objection": "Je dois en parler à mes parents.",
+    "reponse": "C'est une bonne idée. Je vous donne les informations claires pour en discuter.",
+    "relance": "Voulez-vous revenir avec eux ? Je peux réserver un moment.",
+    "eviter": "« Vous êtes assez grand pour décider. »"
+  },
+  {
+    "id": "o15",
+    "categorie": "Besoin",
+    "objection": "Mon compte actuel me suffit.",
+    "reponse": "Tant mieux s'il vous convient. Je veux juste vérifier que vous ne payez pas plus que nécessaire.",
+    "relance": "Savez-vous combien vous payez en frais chaque mois ?",
+    "eviter": "Insister pour changer sans raison."
+  },
+  {
+    "id": "o16",
+    "categorie": "Prix",
+    "objection": "Je ne veux pas garder autant d'argent dans mon compte.",
+    "reponse": "C'est compréhensible. Dans ce cas, comparons le prix du forfait avec un forfait plus simple qui ne demande pas de solde minimum.",
+    "relance": "Quel solde gardez-vous habituellement, au plus bas du mois ?",
+    "eviter": "Recommander un forfait dont le client n'atteindra jamais le seuil."
+  },
+  {
+    "id": "o17",
+    "categorie": "Confiance",
+    "objection": "Vous voulez juste atteindre vos objectifs de vente.",
+    "reponse": "Je comprends cette impression. Mon objectif, c'est que vous ayez ce qui vous convient. Si rien ne vous convient aujourd'hui, c'est correct aussi.",
+    "relance": "Qu'est-ce qui serait vraiment utile pour vous en ce moment ?",
+    "eviter": "Se vexer ou nier sèchement."
+  },
+  {
+    "id": "o18",
+    "categorie": "Crédit",
+    "objection": "J'ai peur d'être refusé.",
+    "reponse": "C'est normal d'y penser. Je ne peux pas prédire la décision, mais je peux vous expliquer comment ça fonctionne et quelles options existent.",
+    "relance": "Voulez-vous qu'on regarde d'abord les options les plus adaptées à votre situation ?",
+    "eviter": "Promettre l'approbation pour rassurer."
+  },
+  {
+    "id": "o19",
+    "categorie": "Changement",
+    "objection": "Changer de banque, c'est trop compliqué.",
+    "reponse": "Je comprends, ça fait peur. On peut y aller étape par étape, et rien ne vous oblige à tout changer d'un coup.",
+    "relance": "Qu'est-ce qui vous semble le plus compliqué : les paiements préautorisés, le dépôt de salaire ?",
+    "eviter": "Minimiser l'effort (« c'est rien du tout »)."
+  },
+  {
+    "id": "o20",
+    "categorie": "Frais 2027",
+    "objection": "Vos frais augmentent en 2027, je pars.",
+    "reponse": "Je comprends. En fait, c'est surtout le solde pour éviter les frais qui monte. Vous pouvez fermer sans frais dans les 30 jours suivant les changements. Avant, voyons si un autre forfait vous coûterait moins.",
+    "relance": "Combien de transactions faites-vous et quel solde gardez-vous chaque jour ?",
+    "eviter": "Cacher le droit de fermer sans frais."
+  },
+  {
+    "id": "o21",
+    "categorie": "Hésitation",
+    "objection": "Envoyez-moi juste de la documentation.",
+    "reponse": "Avec plaisir. Pour vous envoyer la bonne, j'aimerais comprendre ce qui vous intéresse.",
+    "relance": "Qu'est-ce qui vous a fait vous intéresser à ce produit ?",
+    "eviter": "Envoyer tout le catalogue sans savoir le besoin."
+  },
+  {
+    "id": "o22",
+    "categorie": "Besoin",
+    "objection": "Je ne voyage pas, les points ne servent à rien.",
+    "reponse": "C'est vrai, les points voyage ne sont pas pour tout le monde. Une carte à remises en argent pourrait mieux vous convenir, ou aucune carte.",
+    "relance": "Dans quoi dépensez-vous le plus au quotidien ?",
+    "eviter": "Insister sur une carte voyage."
+  }
 ]

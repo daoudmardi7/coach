@@ -1,24 +1,86 @@
 {
   "verifie_le": "13 décembre 2026",
   "modules": [
-    { "id": "forfaits", "nom": "Forfaits bancaires", "icone": "🏦", "description": "Les 4 programmes, les soldes minimums, les changements de 2027 et les offres par profil." },
-    { "id": "cartes", "nom": "Cartes de crédit", "icone": "💳", "description": "Remises, points, taux bas : quelle carte pour quel client." },
-    { "id": "conformite", "nom": "Conformité", "icone": "🛡️", "description": "Le Cadre de protection des consommateurs et ce qu'il ne faut jamais faire." },
-    { "id": "methode", "nom": "Méthode de conversation", "icone": "🧭", "description": "Les 9 étapes d'une rencontre réussie." },
-    { "id": "besoins", "nom": "Découverte des besoins", "icone": "🔎", "description": "Questions ouvertes, écoute et reformulation." },
-    { "id": "objections", "nom": "Objections", "icone": "💬", "description": "Répondre honnêtement, sans insister." },
-    { "id": "references", "nom": "Références", "icone": "🤝", "description": "Quand diriger le client vers un collègue." }
+    {
+      "id": "forfaits",
+      "nom": "Forfaits bancaires",
+      "icone": "🏦",
+      "description": "Les 4 programmes, les soldes minimums, les changements de 2027 et les offres par profil."
+    },
+    {
+      "id": "cartes",
+      "nom": "Cartes de crédit",
+      "icone": "💳",
+      "description": "Remises, points, taux bas : quelle carte pour quel client."
+    },
+    {
+      "id": "conformite",
+      "nom": "Conformité",
+      "icone": "🛡️",
+      "description": "Le Cadre de protection des consommateurs et ce qu'il ne faut jamais faire."
+    },
+    {
+      "id": "methode",
+      "nom": "Méthode de conversation",
+      "icone": "🧭",
+      "description": "Les 9 étapes d'une rencontre réussie."
+    },
+    {
+      "id": "besoins",
+      "nom": "Découverte des besoins",
+      "icone": "🔎",
+      "description": "Questions ouvertes, écoute et reformulation."
+    },
+    {
+      "id": "objections",
+      "nom": "Objections",
+      "icone": "💬",
+      "description": "Répondre honnêtement, sans insister."
+    },
+    {
+      "id": "references",
+      "nom": "Références",
+      "icone": "🤝",
+      "description": "Quand diriger le client vers un collègue."
+    }
   ],
   "methode": [
-    { "titre": "Accueil chaleureux", "detail": "Regarder le client, sourire, utiliser son nom. Il doit se sentir attendu, pas pressé." },
-    { "titre": "Questions ouvertes", "detail": "Des questions qui commencent par « comment », « qu'est-ce que », « parlez-moi de ». Le client parle plus que toi." },
-    { "titre": "Écoute et reformulation", "detail": "Redire en tes mots ce que tu as compris : « Si je comprends bien, vous voulez… ». Le client confirme ou corrige." },
-    { "titre": "Recommandation reliée à un besoin", "detail": "Recommander UN produit, en le reliant à ce que le client a dit : « Vous m'avez dit que… donc… »." },
-    { "titre": "Frais et conditions expliqués clairement", "detail": "Le prix, quand les frais commencent, comment les éviter. Rien de caché, rien de flou." },
-    { "titre": "Réponse aux objections, sans insister", "detail": "Écouter l'objection, répondre honnêtement, poser une question. Un « non » clair est respecté." },
-    { "titre": "Demande d'accord claire", "detail": "« Est-ce que vous souhaitez l'ouvrir aujourd'hui ? » Le consentement doit être exprès, jamais supposé." },
-    { "titre": "Référence à un collègue au besoin", "detail": "Hypothèque, placements, situation complexe : présenter le bon collègue et expliquer pourquoi." },
-    { "titre": "Suivi", "detail": "Rappeler, vérifier que tout fonctionne, répondre aux questions. C'est là que la confiance se construit." }
+    {
+      "titre": "Accueil chaleureux",
+      "detail": "Regarder le client, sourire, utiliser son nom. Il doit se sentir attendu, pas pressé."
+    },
+    {
+      "titre": "Questions ouvertes",
+      "detail": "Des questions qui commencent par « comment », « qu'est-ce que », « parlez-moi de ». Le client parle plus que toi."
+    },
+    {
+      "titre": "Écoute et reformulation",
+      "detail": "Redire en tes mots ce que tu as compris : « Si je comprends bien, vous voulez… ». Le client confirme ou corrige."
+    },
+    {
+      "titre": "Recommandation reliée à un besoin",
+      "detail": "Recommander UN produit, en le reliant à ce que le client a dit : « Vous m'avez dit que… donc… »."
+    },
+    {
+      "titre": "Frais et conditions expliqués clairement",
+      "detail": "Le prix, quand les frais commencent, comment les éviter. Rien de caché, rien de flou."
+    },
+    {
+      "titre": "Réponse aux objections, sans insister",
+      "detail": "Écouter l'objection, répondre honnêtement, poser une question. Un « non » clair est respecté."
+    },
+    {
+      "titre": "Demande d'accord claire",
+      "detail": "« Est-ce que vous souhaitez l'ouvrir aujourd'hui ? » Le consentement doit être exprès, jamais supposé."
+    },
+    {
+      "titre": "Référence à un collègue au besoin",
+      "detail": "Hypothèque, placements, situation complexe : présenter le bon collègue et expliquer pourquoi."
+    },
+    {
+      "titre": "Suivi",
+      "detail": "Rappeler, vérifier que tout fonctionne, répondre aux questions. C'est là que la confiance se construit."
+    }
   ],
   "jamais": [
     "Promettre qu'une demande de crédit sera approuvée.",
@@ -62,21 +124,40 @@
     "Le suivi, c'est là que ton nom devient connu."
   ],
   "sources": [
-    { "nom": "BMO — Avis de changements, février 2027 (PDF)", "url": "https://www.bmo.com/pdfs/pricechange2027.pdf" },
-    { "nom": "BMO — Comptes de chèques", "url": "https://www.bmo.com/fr-ca/principal/particuliers/comptes-bancaires/compte-de-cheques/" },
-    { "nom": "BMO — Cartes de crédit", "url": "https://www.bmo.com/fr-ca/principal/particuliers/cartes-de-credit/" },
-    { "nom": "ACFC — Résumé de la procédure no 4 (BMO)", "url": "https://www.canada.ca/en/financial-consumer-agency/services/industry/commissioner-decisions/summary-proceeding-4.html" },
-    { "nom": "ACFC — Cadre de protection des consommateurs", "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere.html" },
-    { "nom": "MoneySense — Changements BMO février 2027", "url": "https://www.moneysense.ca/news/bmo-fee-changes-feb-2027/" }
+    {
+      "nom": "BMO — Avis de changements, février 2027 (PDF)",
+      "url": "https://www.bmo.com/pdfs/pricechange2027.pdf"
+    },
+    {
+      "nom": "BMO — Comptes de chèques",
+      "url": "https://www.bmo.com/fr-ca/principal/particuliers/comptes-bancaires/compte-de-cheques/"
+    },
+    {
+      "nom": "BMO — Toutes les cartes de crédit",
+      "url": "https://www.bmo.com/principal/particuliers/cartes-de-credit/toutes-les-cartes/"
+    },
+    {
+      "nom": "ACFC — Résumé de la procédure no 4 (BMO)",
+      "url": "https://www.canada.ca/en/financial-consumer-agency/services/industry/commissioner-decisions/summary-proceeding-4.html"
+    },
+    {
+      "nom": "ACFC — Cadre de protection des consommateurs",
+      "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere.html"
+    },
+    {
+      "nom": "MoneySense — Changements BMO février 2027",
+      "url": "https://www.moneysense.ca/news/bmo-fee-changes-feb-2027/"
+    }
   ],
   "ecarts": [
+    "Cartes de crédit (vérifiées sur bmo.com le 14 décembre 2026) : 14 cartes. Ajout de 6 cartes (eclipse Visa Infinite Privilege, Récompenses Bleu sans frais, VIPorter, Remises pour étudiants, dollars US, prépayée). Confirmés : taux préférentiel 13,99 %, eclipse Visa Infinite 120 $, VIPorter World Elite 199 $, Récompenses Bleu World Elite 150 $. Le nom français est « Récompenses Bleu ».",
     "Pénalité de l'ACFC : elle a été imposée et payée en 2025. Elle a été rendue publique le 2 février 2026 (et non « imposée en 2026 »).",
-    "AIR MILES : le programme est devenu BMO Récompenses Blue (Blue Rewards) au début de juin 2026. La date exacte de fin des nouvelles demandes (janvier 2026) n'a pas pu être confirmée.",
+    "AIR MILES : le programme est devenu BMO Récompenses Bleu au début de juin 2026. La date exacte de fin des nouvelles demandes (janvier 2026) n'a pas pu être confirmée.",
     "Programme Plus en 2027 : le solde de 3 500 $ et le passage de 25 à 20 transactions sont confirmés par l'avis de BMO.",
     "Virement télégraphique sortant à 75 $ : une seule source le confirme. À vérifier dans l'avis de BMO.",
     "Droit de fermer le compte sans frais dans les 30 jours : l'avis de BMO le prévoit pour les clients qui refusent les changements. À vérifier : la date de départ du délai (1er ou 21 février 2027).",
-    "Programme Pratique (4 $, 12 transactions), Taux préférentiel (29 $, ~13,99 %), eclipse rise et eclipse Visa Infinite : non confirmés en ligne (bmo.com bloque la lecture automatique). À vérifier.",
     "Nouveaux arrivants : la page de BMO parle de 2 ans sans frais, d'autres sources de 12 mois. À vérifier selon l'offre en vigueur.",
-    "Remises World Elite : le taux de 5 % à l'épicerie est plafonné (environ 500 $ d'achats par mois, selon des sources externes)."
+    "Remises World Elite : le taux de 5 % à l'épicerie est plafonné (environ 500 $ d'achats par mois, selon des sources externes).",
+    "Programme Pratique (4 $, 12 transactions) : pas encore confirmé sur bmo.com. À vérifier."
   ]
 }

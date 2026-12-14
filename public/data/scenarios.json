@@ -730,7 +730,7 @@
         "consigne": "Que recommandes-tu ?",
         "options": [
           {
-            "texte": "Expliquer que BMO n'offre plus de nouvelles cartes AIR MILES (devenu Blue Rewards), puis présenter l'option qui répond à son usage",
+            "texte": "Expliquer que BMO n'offre plus de nouvelles cartes AIR MILES (devenu Récompenses Bleu), puis présenter l'option qui répond à son usage",
             "points": 25,
             "retour": "Honnête et utile."
           },
@@ -751,7 +751,7 @@
         "consigne": "Quelle phrase utilises-tu pour le présenter ?",
         "options": [
           {
-            "texte": "« Le programme AIR MILES de BMO est devenu BMO Récompenses Blue. Selon ce que vous aimez, je peux vous montrer l'option qui vous rapporterait le plus. »",
+            "texte": "« Le programme AIR MILES de BMO est devenu BMO Récompenses Bleu. Selon ce que vous aimez, je peux vous montrer l'option qui vous rapporterait le plus. »",
             "points": 25,
             "retour": "Clair et tourné vers son besoin."
           },

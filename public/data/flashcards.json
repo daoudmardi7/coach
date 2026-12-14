@@ -93,7 +93,7 @@
     "id": "cartes-02",
     "module": "cartes",
     "recto": "Mastercard Remises (sans frais) ?",
-    "verso": "0 $ par an, 3 % à l'épicerie. Simple, pour tout le monde."
+    "verso": "0 $ par an. 3 % à l'épicerie, 1 % sur les factures récurrentes, 0,5 % sur le reste."
   },
   {
     "id": "cartes-03",
@@ -111,13 +111,13 @@
     "id": "cartes-05",
     "module": "cartes",
     "recto": "Visa eclipse rise : pour qui ?",
-    "verso": "Sans frais, points BMO Récompenses. Étudiants, nouveaux arrivants, première carte."
+    "verso": "Sans frais. 5 points par 2 $ sur l'épicerie, les restos et les factures. Première carte, étudiant, nouvel arrivant."
   },
   {
     "id": "cartes-06",
     "module": "cartes",
     "recto": "Visa Infinite eclipse ?",
-    "verso": "Points accélérés sur l'épicerie, les restos, l'essence et le transport."
+    "verso": "120 $ par an. 5x les points : épicerie, essence, transport, restos. Revenu : 60 000 $ (ou 100 000 $ ménage)."
   },
   {
     "id": "cartes-07",
@@ -129,19 +129,19 @@
     "id": "cartes-08",
     "module": "cartes",
     "recto": "Mastercard Taux préférentiel ?",
-    "verso": "29 $ par an (0 $ la 1re année), taux bas (environ 13,99 %), aucune récompense. Pour ceux qui gardent un solde."
+    "verso": "29 $ par an. 13,99 % sur les achats, aucune récompense. Pour ceux qui gardent un solde."
   },
   {
     "id": "cartes-09",
     "module": "cartes",
     "recto": "AIR MILES chez BMO ?",
-    "verso": "Plus de nouvelles cartes AIR MILES : le programme est devenu BMO Récompenses Blue (juin 2026)."
+    "verso": "Plus de nouvelles cartes AIR MILES : le programme est devenu BMO Récompenses Bleu (juin 2026)."
   },
   {
     "id": "cartes-10",
     "module": "cartes",
-    "recto": "VIPorter et Blue Rewards World Elite ?",
-    "verso": "Des cartes pour des profils précis : voyageurs Porter et membres Blue Rewards."
+    "recto": "VIPorter et Récompenses Bleu World Elite ?",
+    "verso": "VIPorter (89 $) et VIPorter World Elite (199 $) pour les voyageurs Porter. Récompenses Bleu (0 $) et Récompenses Bleu World Elite (150 $) pour les anciens membres AIR MILES."
   },
   {
     "id": "cartes-11",
@@ -376,5 +376,35 @@
     "module": "references",
     "recto": "Après une référence ?",
     "verso": "Faire un suivi auprès du client."
+  },
+  {
+    "id": "cartes-13",
+    "module": "cartes",
+    "recto": "Mastercard BMO Remises pour étudiants ?",
+    "verso": "0 $ par an. 3 % à l'épicerie, 1 % sur les factures, 0,5 % sur le reste."
+  },
+  {
+    "id": "cartes-14",
+    "module": "cartes",
+    "recto": "Mastercard BMO en dollars US ?",
+    "verso": "49 $ US par an. Pour payer en dollars US sans surprise de taux de change."
+  },
+  {
+    "id": "cartes-15",
+    "module": "cartes",
+    "recto": "Mastercard BMO prépayée ?",
+    "verso": "9,99 $ par an. Carte rechargeable : on dépense seulement l'argent chargé. Pas de crédit."
+  },
+  {
+    "id": "cartes-16",
+    "module": "cartes",
+    "recto": "Visa Infinite Privilege eclipse ?",
+    "verso": "599 $ par an. 5x les points sur les voyages, l'épicerie, l'essence et les restos. Crédit voyage de 200 $ par an. Revenu : 150 000 $ (ou 200 000 $ ménage)."
+  },
+  {
+    "id": "cartes-17",
+    "module": "cartes",
+    "recto": "Taux d'intérêt des cartes BMO ?",
+    "verso": "21,99 % sur les achats pour presque toutes. Exception : la carte à taux préférentiel, 13,99 %."
   }
 ]
