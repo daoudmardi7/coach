@@ -1,5 +1,5 @@
 {
-  "verifie_le": "13 décembre 2026",
+  "verifie_le": "14 décembre 2026",
   "modules": [
     {
       "id": "forfaits",
@@ -125,12 +125,12 @@
   ],
   "sources": [
     {
-      "nom": "BMO — Avis de changements, février 2027 (PDF)",
-      "url": "https://www.bmo.com/pdfs/pricechange2027.pdf"
+      "nom": "BMO — Avis de changements, février 2027 (PDF, français)",
+      "url": "https://www.bmo.com/pdfs/nouveauxtarifs2027.pdf"
     },
     {
-      "nom": "BMO — Comptes de chèques",
-      "url": "https://www.bmo.com/fr-ca/principal/particuliers/comptes-bancaires/compte-de-cheques/"
+      "nom": "BMO — Comparer les comptes de chèques",
+      "url": "https://www.bmo.com/principal/particuliers/comptes-bancaires/comptes-de-cheques/comparez/"
     },
     {
       "nom": "BMO — Toutes les cartes de crédit",
@@ -151,13 +151,10 @@
   ],
   "ecarts": [
     "Cartes de crédit (vérifiées sur bmo.com le 14 décembre 2026) : 14 cartes. Ajout de 6 cartes (eclipse Visa Infinite Privilege, Récompenses Bleu sans frais, VIPorter, Remises pour étudiants, dollars US, prépayée). Confirmés : taux préférentiel 13,99 %, eclipse Visa Infinite 120 $, VIPorter World Elite 199 $, Récompenses Bleu World Elite 150 $. Le nom français est « Récompenses Bleu ».",
+    "Forfaits (vérifiés sur bmo.com le 14 décembre 2026) : prix, soldes et transactions confirmés. Le Pratique n'inclut pas de compte d'épargne à taux Avantageux (c'était une erreur) : il donne jusqu'à 2 comptes de plus sans frais. Ajout du compte Récompenses Bleu (17,95 $). Le taux promotionnel du compte amplificateur n'est pas réservé à Performance et Privilège. Offres aînés, ados, Défense canadienne et nouveaux arrivants (Performance gratuit 2 ans) précisées.",
+    "Avis de février 2027 (PDF de BMO) : soldes 3 500 $ / 4 500 $ / 7 000 $, Plus à 20 transactions et virement sortant à 75 $ confirmés. Le droit de fermer sans frais dans les 30 jours vise les clients du Québec, à partir de l'entrée en vigueur des changements.",
     "Pénalité de l'ACFC : elle a été imposée et payée en 2025. Elle a été rendue publique le 2 février 2026 (et non « imposée en 2026 »).",
     "AIR MILES : le programme est devenu BMO Récompenses Bleu au début de juin 2026. La date exacte de fin des nouvelles demandes (janvier 2026) n'a pas pu être confirmée.",
-    "Programme Plus en 2027 : le solde de 3 500 $ et le passage de 25 à 20 transactions sont confirmés par l'avis de BMO.",
-    "Virement télégraphique sortant à 75 $ : une seule source le confirme. À vérifier dans l'avis de BMO.",
-    "Droit de fermer le compte sans frais dans les 30 jours : l'avis de BMO le prévoit pour les clients qui refusent les changements. À vérifier : la date de départ du délai (1er ou 21 février 2027).",
-    "Nouveaux arrivants : la page de BMO parle de 2 ans sans frais, d'autres sources de 12 mois. À vérifier selon l'offre en vigueur.",
-    "Remises World Elite : le taux de 5 % à l'épicerie est plafonné (environ 500 $ d'achats par mois, selon des sources externes).",
-    "Programme Pratique (4 $, 12 transactions) : pas encore confirmé sur bmo.com. À vérifier."
+    "Remises World Elite : le taux de 5 % à l'épicerie est plafonné (environ 500 $ d'achats par mois, selon des sources externes)."
   ]
 }

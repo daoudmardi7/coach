@@ -136,7 +136,7 @@
         "consigne": "Que recommandes-tu ?",
         "options": [
           {
-            "texte": "Un compte de chèques avec l'offre nouveaux arrivants (2 ans sans frais, à vérifier), puis parler d'une première carte pour bâtir son crédit",
+            "texte": "Un compte de chèques avec l'offre nouveaux arrivants (Performance sans frais pendant 2 ans), puis parler d'une première carte pour bâtir son crédit",
             "points": 25,
             "retour": "Approprié et progressif."
           },
@@ -2335,7 +2335,7 @@
         "consigne": "Quelle phrase utilises-tu pour le présenter ?",
         "options": [
           {
-            "texte": "« Vous pouvez fermer sans frais dans les 30 jours suivant les changements. Avant, voyons si un autre forfait vous coûterait moins : vos transactions tiendraient peut-être dans le Plus. »",
+            "texte": "« Vous pouvez fermer sans frais en nous avisant au plus tard 30 jours après les changements. Avant, voyons si un autre forfait vous coûterait moins : vos transactions tiendraient peut-être dans le Plus. »",
             "points": 25,
             "retour": "Transparent avec une alternative."
           },

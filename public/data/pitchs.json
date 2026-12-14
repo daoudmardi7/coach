@@ -68,9 +68,10 @@
     "produit": "Offre nouveaux arrivants",
     "categorie": "Profil",
     "pour_qui": "Nouvel arrivant",
-    "pitch": "Bienvenue au Canada ! Comme vous venez d'arriver, vous profitez d'une offre sans frais mensuels pendant deux ans. Je vous explique aussi dès maintenant ce qui se passera après, pour éviter toute surprise. On regarde ensemble ce dont vous avez besoin pour vous installer ?",
+    "pitch": "Bienvenue au Canada ! Comme vous êtes arrivé depuis moins de cinq ans, vous pouvez avoir le Programme Performance sans frais mensuels pendant deux ans, avec des transactions illimitées. Je vous explique aussi dès maintenant ce qui se passera après, pour éviter toute surprise. On regarde ensemble ce dont vous avez besoin pour vous installer ?",
     "points_cles": [
-      "2 ans sans frais (à vérifier)",
+      "Performance sans frais 2 ans",
+      "Arrivé depuis moins de 5 ans",
       "Dire ce qui se passe après",
       "Aucune promesse de crédit"
     ]
@@ -154,9 +155,9 @@
     "produit": "Compte amplificateur d'épargne",
     "categorie": "Épargne",
     "pour_qui": "Client qui veut épargner",
-    "pitch": "Vous aimeriez mettre de l'argent de côté : le compte amplificateur d'épargne fait travailler votre épargne. S'il est ouvert avec un compte Performance ou Privilège, il peut profiter d'un taux promotionnel. Je vous montre le taux en vigueur et sa durée ?",
+    "pitch": "Vous aimeriez mettre de l'argent de côté : le compte amplificateur d'épargne fait travailler votre épargne. Ouvert avec un compte de chèques, il peut profiter d'un taux promotionnel. Je vous montre le taux en vigueur et sa durée ?",
     "points_cles": [
-      "Taux promotionnel avec Performance ou Privilège",
+      "Taux promotionnel selon l'offre",
       "Dire la durée de la promo",
       "Vérifier le taux en vigueur"
     ]
@@ -166,7 +167,7 @@
     "produit": "Forfait famille",
     "categorie": "Forfait",
     "pour_qui": "Ménage avec plusieurs comptes",
-    "pitch": "Chez vous, chacun a son compte et ses frais. Avec le forfait famille, le ménage paie un seul frais mensuel. Voulez-vous qu'on regarde combien vous économiseriez ?",
+    "pitch": "Chez vous, chacun a son compte et ses frais. Avec le forfait famille, offert avec Performance ou Privilège, une seule personne paie les frais mensuels, et les autres membres du ménage ont des services bancaires courants sans frais. Voulez-vous qu'on regarde combien vous économiseriez ?",
     "points_cles": [
       "Un ménage, un seul frais",
       "Calcul d'économie",

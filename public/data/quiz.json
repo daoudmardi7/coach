@@ -200,7 +200,7 @@
   {
     "id": "forfaits-12",
     "module": "forfaits",
-    "question": "Quel forfait inclut un compte d'épargne à taux Avantageux et 12 transactions par mois ?",
+    "question": "Quel forfait coûte 4 $ par mois et inclut 12 transactions, sans exemption possible par le solde ?",
     "choix": [
       "Pratique",
       "Plus",
@@ -209,7 +209,7 @@
     ],
     "bonne": 0,
     "explications": [
-      "Oui : le Programme Pratique, à 4 $ par mois.",
+      "Oui : le Programme Pratique. Il est gratuit pour les 60 ans et plus.",
       "Non : le Plus offre 25 transactions (20 dès 2027).",
       "Non : le Performance offre des transactions illimitées.",
       "Non : le Privilège offre des transactions illimitées."
@@ -236,19 +236,19 @@
   {
     "id": "forfaits-14",
     "module": "forfaits",
-    "question": "Un nouvel arrivant au Canada ouvre un compte. Quelle offre lui présenter (à vérifier selon l'offre en vigueur) ?",
+    "question": "Un résident permanent arrivé au Canada il y a 2 ans ouvre un compte. Quelle offre lui présenter ?",
     "choix": [
       "Une carte de crédit obligatoire avec le compte",
       "Aucune offre particulière",
       "Pas de frais pendant 1 mois",
-      "Pas de frais mensuels pendant 2 ans"
+      "Le Programme Performance sans frais mensuels pendant 2 ans"
     ],
     "bonne": 3,
     "explications": [
       "Non : exiger une carte pour ouvrir un compte serait de la vente liée avec coercition. C'est interdit.",
       "Non : il existe une offre pour les nouveaux arrivants.",
       "Non : la durée est bien plus longue.",
-      "Oui : l'offre nouveaux arrivants prévoit 2 ans sans frais mensuels. Toujours dire quand les frais commenceront."
+      "Oui : pour les nouveaux arrivants depuis moins de 5 ans, Performance sans frais pendant 2 ans. Toujours dire quand les frais commenceront."
     ]
   },
   {
@@ -263,7 +263,7 @@
     ],
     "bonne": 0,
     "explications": [
-      "Oui : les frais mensuels sont remboursés pendant 1 an.",
+      "Oui : pas de frais mensuels de programme pendant 1 an.",
       "Non : il existe une offre.",
       "Non : la durée est de 1 an.",
       "Non : l'offre a une fin, et il faut le dire clairement au client."
@@ -281,7 +281,7 @@
     ],
     "bonne": 0,
     "explications": [
-      "Oui : les comptes pour enfants et ados sont sans frais.",
+      "Oui : de 13 à 18 ans, le Programme Performance est sans frais mensuels jusqu'au 19e anniversaire.",
       "Non : il n'a pas besoin d'un forfait payant.",
       "Non : un ado peut avoir un compte.",
       "Non : aucun produit n'est exigé pour en obtenir un autre."
@@ -300,7 +300,7 @@
     "bonne": 1,
     "explications": [
       "Non : c'est un forfait de comptes, pas une carte.",
-      "Oui : un ménage paie un seul frais mensuel pour plusieurs membres.",
+      "Oui : avec Performance ou Privilège, un ménage paie un seul frais mensuel. Les autres membres ont des services bancaires courants sans frais.",
       "Non : c'est justement l'inverse.",
       "Non : ce n'est pas un produit hypothécaire."
     ]
@@ -308,7 +308,7 @@
   {
     "id": "forfaits-18",
     "module": "forfaits",
-    "question": "Quel avantage pour un client qui ouvre un compte amplificateur d'épargne avec un compte de chèques Performance ou Privilège ?",
+    "question": "Quel avantage peut avoir un client qui ouvre un compte amplificateur d'épargne en même temps qu'un compte de chèques ?",
     "choix": [
       "Une carte de crédit gratuite",
       "Aucun frais à vie",
@@ -320,7 +320,7 @@
       "Non : ce n'est pas lié à une carte.",
       "Non : ce n'est pas l'avantage annoncé.",
       "Non : ce n'est pas lié aux transactions.",
-      "Oui : un taux promotionnel s'il est ouvert avec Performance ou Privilège."
+      "Oui : un taux promotionnel peut s'appliquer. On vérifie le taux et la durée en vigueur avant d'en parler."
     ]
   },
   {
@@ -344,16 +344,16 @@
   {
     "id": "forfaits-20",
     "module": "forfaits",
-    "question": "Que peut faire un client qui refuse les changements de février 2027 ?",
+    "question": "Un client du Québec refuse les changements de février 2027. Que peut-il faire ?",
     "choix": [
-      "Fermer son compte sans frais dans les 30 jours suivant les changements",
+      "Fermer son compte sans frais en avisant BMO au plus tard 30 jours après l'entrée en vigueur",
       "Rien, il doit les accepter",
       "Fermer son compte, avec des frais de fermeture",
       "Garder les anciens tarifs pour toujours"
     ],
     "bonne": 0,
     "explications": [
-      "Oui : l'avis prévoit la fermeture sans frais dans les 30 jours. On vérifie le délai exact dans l'avis.",
+      "Oui : c'est ce que prévoit l'avis de BMO pour les clients du Québec. Avant, on regarde si un autre forfait lui coûterait moins.",
       "Non : le client a un recours.",
       "Non : la fermeture est sans frais dans ce délai.",
       "Non : les anciens tarifs ne sont pas conservés."
@@ -362,7 +362,7 @@
   {
     "id": "forfaits-21",
     "module": "forfaits",
-    "question": "Combien coûtera un virement télégraphique sortant dès février 2027 (à confirmer dans l'avis) ?",
+    "question": "Combien coûtera un virement télégraphique sortant dès le 1er février 2027 ?",
     "choix": [
       "Gratuit",
       "50 $",
@@ -373,7 +373,7 @@
     "explications": [
       "Non : ce service a des frais.",
       "Non : 50 $, c'est l'ancien prix.",
-      "Oui : il passe de 50 $ à 75 $.",
+      "Oui : il passe de 50 $ à 75 $ (65 $ de frais plus 10 $ de communication).",
       "Non : ce n'est pas le bon montant."
     ]
   },
@@ -2769,6 +2769,60 @@
       "Oui : 120 $ par année (la 1re année peut être offerte : à vérifier).",
       "Non : 599 $, c'est l'eclipse Visa Infinite Privilege.",
       "Non : 29 $, c'est la carte à taux préférentiel."
+    ]
+  },
+  {
+    "id": "forfaits-25",
+    "module": "forfaits",
+    "question": "Combien coûte le compte de chèques Récompenses Bleu par mois ?",
+    "choix": [
+      "0 $ avec un solde de 4 000 $",
+      "17,95 $, sans exemption par le solde",
+      "4 $",
+      "30,95 $"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : piège ! Le solde de 4 000 $ donne 500 points en prime, mais n'efface pas les frais.",
+      "Oui : 17,95 $ par mois, transactions illimitées et points Bleu sur les achats par débit.",
+      "Non : 4 $, c'est le Programme Pratique.",
+      "Non : 30,95 $, c'est le Programme Privilège."
+    ]
+  },
+  {
+    "id": "forfaits-26",
+    "module": "forfaits",
+    "question": "Une cliente de 67 ans fait 10 transactions par mois. Quelle option regarder en premier ?",
+    "choix": [
+      "Programme Privilège",
+      "Programme Pratique, sans frais pour les 60 ans et plus",
+      "Compte Récompenses Bleu",
+      "Lui dire qu'il n'y a pas d'offre pour les aînés"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : trop cher pour son usage.",
+      "Oui : 12 transactions par mois et aucuns frais mensuels pour les 60 ans et plus.",
+      "Non : 13,95 $ par mois pour les aînés, inutile si elle ne cherche pas de points.",
+      "Non : il existe une offre pour les aînés."
+    ]
+  },
+  {
+    "id": "forfaits-27",
+    "module": "forfaits",
+    "question": "Quel forfait n'a pas de frais mensuels pour la protection de découvert ?",
+    "choix": [
+      "Pratique",
+      "Plus",
+      "Performance",
+      "Privilège"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : 5 $ par mois.",
+      "Non : 5 $ par mois.",
+      "Non : 5 $ par mois.",
+      "Oui : avec le Privilège, la protection de découvert n'a pas de frais mensuels."
     ]
   }
 ]

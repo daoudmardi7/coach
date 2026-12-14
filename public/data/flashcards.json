@@ -3,7 +3,7 @@
     "id": "forfaits-01",
     "module": "forfaits",
     "recto": "Programme Pratique : prix et transactions ?",
-    "verso": "4 $ par mois, 12 transactions par mois, compte d'épargne à taux Avantageux inclus. (À vérifier.)"
+    "verso": "4 $ par mois, 12 transactions par mois. Pas d'exemption par le solde. Gratuit pour les 60 ans et plus."
   },
   {
     "id": "forfaits-02",
@@ -45,25 +45,25 @@
     "id": "forfaits-08",
     "module": "forfaits",
     "recto": "Offre nouveaux arrivants ?",
-    "verso": "Pas de frais mensuels pendant 2 ans (selon l'offre en vigueur, à vérifier)."
+    "verso": "Programme Performance sans frais mensuels pendant 2 ans, pour les nouveaux arrivants depuis moins de 5 ans."
   },
   {
     "id": "forfaits-09",
     "module": "forfaits",
     "recto": "Offre Autochtones ?",
-    "verso": "Frais mensuels remboursés pendant 1 an."
+    "verso": "Pas de frais mensuels de programme pendant 1 an."
   },
   {
     "id": "forfaits-10",
     "module": "forfaits",
     "recto": "Forfait famille ?",
-    "verso": "Un seul ménage, un seul frais mensuel."
+    "verso": "Avec Performance ou Privilège : un seul ménage paie les frais, les autres membres ont des services bancaires courants sans frais."
   },
   {
     "id": "forfaits-11",
     "module": "forfaits",
     "recto": "Compte amplificateur d'épargne : quand y a-t-il un taux promotionnel ?",
-    "verso": "Quand il est ouvert avec un compte de chèques Performance ou Privilège."
+    "verso": "Quand il est ouvert avec un compte de chèques, selon l'offre en vigueur. Toujours vérifier le taux et la durée."
   },
   {
     "id": "forfaits-12",
@@ -75,13 +75,13 @@
     "id": "forfaits-13",
     "module": "forfaits",
     "recto": "Que peut faire un client qui refuse les changements de 2027 ?",
-    "verso": "Fermer son compte sans frais dans les 30 jours suivant l'entrée en vigueur des changements."
+    "verso": "Au Québec : fermer son compte sans frais ni pénalité, en avisant BMO au plus tard 30 jours après l'entrée en vigueur."
   },
   {
     "id": "forfaits-14",
     "module": "forfaits",
     "recto": "Virement télégraphique sortant dès février 2027 ?",
-    "verso": "75 $ (au lieu de 50 $). À confirmer dans l'avis."
+    "verso": "75 $ (au lieu de 50 $). Le virement entrant passe de 16 $ à 17,50 $."
   },
   {
     "id": "cartes-01",
@@ -406,5 +406,29 @@
     "module": "cartes",
     "recto": "Taux d'intérêt des cartes BMO ?",
     "verso": "21,99 % sur les achats pour presque toutes. Exception : la carte à taux préférentiel, 13,99 %."
+  },
+  {
+    "id": "forfaits-15",
+    "module": "forfaits",
+    "recto": "Compte Récompenses Bleu ?",
+    "verso": "17,95 $ par mois, sans exemption par le solde. Illimité. Points Bleu sur les achats par débit, 500 points en prime avec 4 000 $ de solde quotidien."
+  },
+  {
+    "id": "forfaits-16",
+    "module": "forfaits",
+    "recto": "Offre aînés (60 ans et plus) ?",
+    "verso": "Pratique sans frais. 4 $ de rabais par mois sur Plus (8,95 $), Performance (13,95 $), Privilège (26,95 $) et Récompenses Bleu (13,95 $)."
+  },
+  {
+    "id": "forfaits-17",
+    "module": "forfaits",
+    "recto": "Offre ados (13 à 18 ans) ?",
+    "verso": "Programme Performance sans frais mensuels, jusqu'au 19e anniversaire. Moins de 13 ans : compte pour enfants sans frais, en succursale."
+  },
+  {
+    "id": "forfaits-18",
+    "module": "forfaits",
+    "recto": "Retraits aux guichets d'autres banques ?",
+    "verso": "Pratique et Plus : 2 $ au Canada, 5 $ hors Canada. Performance : 1 gratuit par mois au Canada. Privilège : illimités partout, sans frais de BMO."
   }
 ]

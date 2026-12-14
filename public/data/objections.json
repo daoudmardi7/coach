@@ -155,7 +155,7 @@
     "id": "o20",
     "categorie": "Frais 2027",
     "objection": "Vos frais augmentent en 2027, je pars.",
-    "reponse": "Je comprends. En fait, c'est surtout le solde pour éviter les frais qui monte. Vous pouvez fermer sans frais dans les 30 jours suivant les changements. Avant, voyons si un autre forfait vous coûterait moins.",
+    "reponse": "Je comprends. En fait, c'est surtout le solde pour éviter les frais qui monte. Vous pouvez fermer sans frais en nous avisant au plus tard 30 jours après les changements. Avant, voyons si un autre forfait vous coûterait moins.",
     "relance": "Combien de transactions faites-vous et quel solde gardez-vous chaque jour ?",
     "eviter": "Cacher le droit de fermer sans frais."
   },

@@ -1,5 +1,5 @@
 {
-  "verifie_le": "13 décembre 2026",
+  "verifie_le": "14 décembre 2026",
   "forfaits": [
     {
       "nom": "Programme Pratique",
@@ -8,9 +8,14 @@
       "solde2027": "Pas d'exemption par solde",
       "transactions": "12 / mois",
       "transactions2027": "12 / mois",
-      "avantages": ["Compte d'épargne à taux Avantageux inclus", "Petit prix pour un usage léger"],
+      "avantages": [
+        "Jusqu'à 2 comptes de plus (chèques ou épargne, en $ CA ou $ US) sans frais",
+        "Paiements par débit au transport en commun illimités, non comptés dans les 12 transactions",
+        "Autres guichets : 2 $ par retrait au Canada, 5 $ hors Canada",
+        "Gratuit pour les 60 ans et plus"
+      ],
       "ideal": "Client qui fait peu de transactions et veut payer peu.",
-      "statut": "a_verifier"
+      "statut": "verifie"
     },
     {
       "nom": "Programme Plus",
@@ -19,7 +24,13 @@
       "solde2027": "3 500 $",
       "transactions": "25 / mois",
       "transactions2027": "20 / mois",
-      "avantages": ["0 $ par mois si le solde minimum est maintenu chaque jour"],
+      "avantages": [
+        "0 $ par mois si le solde minimum est maintenu chaque jour",
+        "Compte de chèques et d'épargne en $ CA et $ US sans frais",
+        "Paiements par débit au transport en commun illimités, non comptés dans les transactions",
+        "Autres guichets : 2 $ par retrait au Canada, 5 $ hors Canada",
+        "60 ans et plus : 8,95 $ par mois"
+      ],
       "ideal": "Client qui fait un nombre moyen de transactions et garde un coussin de quelques milliers de dollars.",
       "statut": "verifie"
     },
@@ -30,8 +41,14 @@
       "solde2027": "4 500 $",
       "transactions": "Illimitées",
       "transactions2027": "Illimitées",
-      "avantages": ["Rabais jusqu'à 40 $ sur les frais annuels d'une carte de crédit admissible", "Taux promotionnel possible sur le compte amplificateur d'épargne"],
-      "ideal": "Client qui fait beaucoup de transactions, ou qui a une carte avec frais annuels.",
+      "avantages": [
+        "Rabais jusqu'à 40 $ par année sur les frais annuels d'une carte de crédit BMO admissible",
+        "Forfait famille offert : les membres du ménage ont des services bancaires courants sans frais",
+        "Protection contre le vol d'identité EnGarde incluse",
+        "Autres guichets : 1 retrait gratuit par mois au Canada, puis 2 $ (5 $ hors Canada)",
+        "60 ans et plus : 13,95 $ par mois"
+      ],
+      "ideal": "Client qui fait beaucoup de transactions, ou qui veut le forfait famille.",
       "statut": "verifie"
     },
     {
@@ -41,31 +58,58 @@
       "solde2027": "7 000 $",
       "transactions": "Illimitées",
       "transactions2027": "Illimitées",
-      "avantages": ["Retraits sans frais BMO aux guichets partout dans le monde", "Rabais jusqu'à 150 $ sur une carte de crédit admissible", "Taux promotionnel possible sur le compte amplificateur d'épargne"],
+      "avantages": [
+        "Retraits illimités aux guichets des autres banques partout dans le monde, sans frais de BMO",
+        "Rabais jusqu'à 150 $ par année sur les frais annuels d'une carte de crédit BMO admissible",
+        "Forfait famille offert, EnGarde inclus, taux de change préférentiel pour le dollar US",
+        "Protection de découvert sans frais mensuels (5 $ par mois avec les autres forfaits)",
+        "60 ans et plus : 26,95 $ par mois"
+      ],
       "ideal": "Client qui voyage, garde un solde élevé ou a une carte haut de gamme.",
+      "statut": "verifie"
+    },
+    {
+      "nom": "Compte Récompenses Bleu",
+      "frais": "17,95 $",
+      "solde": "Pas d'exemption par solde",
+      "solde2027": "Pas d'exemption par solde",
+      "transactions": "Illimitées",
+      "transactions2027": "Illimitées",
+      "avantages": [
+        "Points Bleu sur les achats par débit : 2 points par 2 $ à l'épicerie, à l'essence, en recharge électrique et en clubs-entrepôts (jusqu'à 1 000 $ par mois), 1 point par 2 $ sur le reste",
+        "500 points en prime chaque mois avec un solde quotidien de 4 000 $ ou plus",
+        "500 points en prime chaque mois avec la carte Récompenses Bleu World Elite",
+        "EnGarde inclus. 60 ans et plus : 13,95 $ par mois"
+      ],
+      "ideal": "Client qui aime accumuler des points Bleu (ancien AIR MILES) et accepte de payer les frais chaque mois.",
       "statut": "verifie"
     }
   ],
   "profils": [
-    { "profil": "Étudiants", "offre": "Pas de frais mensuels pendant les études et jusqu'à 1 an après.", "statut": "verifie" },
-    { "profil": "Nouveaux arrivants", "offre": "Pas de frais mensuels pendant 2 ans (selon l'offre en vigueur).", "statut": "a_verifier" },
-    { "profil": "Aînés", "offre": "Un forfait sans frais mensuels conçu pour les aînés.", "statut": "a_verifier" },
-    { "profil": "Autochtones", "offre": "Frais mensuels remboursés pendant 1 an.", "statut": "verifie" },
-    { "profil": "Enfants et ados", "offre": "Compte sans frais.", "statut": "a_verifier" },
-    { "profil": "Famille", "offre": "Forfait famille : un seul ménage, un seul frais mensuel.", "statut": "a_verifier" }
+    { "profil": "Étudiants", "offre": "Pas de frais mensuels de programme pendant les études et jusqu'à 1 an après le diplôme.", "statut": "verifie" },
+    { "profil": "Nouveaux arrivants", "offre": "Programme Performance sans frais mensuels pendant 2 ans, pour les résidents permanents et travailleurs étrangers arrivés depuis moins de 5 ans. Virement de fonds global BMO sans frais.", "statut": "verifie" },
+    { "profil": "Aînés (60 ans et plus)", "offre": "Programme Pratique sans frais mensuels. Rabais de 4 $ par mois sur Plus, Performance, Privilège et Récompenses Bleu.", "statut": "verifie" },
+    { "profil": "Autochtones", "offre": "Pas de frais mensuels de programme pendant 1 an.", "statut": "verifie" },
+    { "profil": "Ados (13 à 18 ans)", "offre": "Programme Performance sans frais mensuels, jusqu'au 19e anniversaire.", "statut": "verifie" },
+    { "profil": "Enfants (moins de 13 ans)", "offre": "Compte pour enfants sans frais mensuels. La demande se fait en succursale.", "statut": "verifie" },
+    { "profil": "Famille", "offre": "Forfait famille, avec Performance ou Privilège : un seul ménage paie les frais mensuels, les autres membres ont des services bancaires courants sans frais.", "statut": "verifie" },
+    { "profil": "Défense canadienne", "offre": "Programme Performance sans frais mensuels.", "statut": "verifie" },
+    { "profil": "Nouveau client (prime de bienvenue)", "offre": "Jusqu'à 1 100 $ (800 $ chèques + 200 $ compte amplificateur + 100 $ avec une carte) et jusqu'à 12 mois de Walmart+, avec conditions, jusqu'au 1er mars 2027.", "statut": "a_verifier" }
   ],
   "changements2027": [
-    "Le 1er février 2027 : Plus passe à 3 500 $ de solde minimum et à 20 transactions par mois (au lieu de 25).",
+    "Le 1er février 2027 : Plus passe à 3 500 $ de solde minimum (au lieu de 3 000 $) et à 20 transactions par mois (au lieu de 25).",
     "Performance : solde minimum de 4 500 $ (au lieu de 4 000 $).",
     "Privilège : solde minimum de 7 000 $ (au lieu de 6 000 $).",
-    "Virement télégraphique sortant : 75 $ (à confirmer).",
-    "Le client qui refuse les changements peut fermer son compte sans frais dans les 30 jours suivant l'entrée en vigueur.",
-    "Les frais mensuels eux-mêmes ne changent pas : c'est le solde pour les éviter qui monte."
+    "Virement télégraphique sortant : 75 $ (au lieu de 50 $). Virement télégraphique entrant : 17,50 $ (au lieu de 16 $).",
+    "Les frais mensuels eux-mêmes ne changent pas : c'est le solde pour les éviter qui monte.",
+    "Au Québec, le client qui refuse les changements peut fermer son compte sans frais ni pénalité, s'il avise BMO au plus tard 30 jours après leur entrée en vigueur."
   ],
   "a_retenir": [
     "Le solde minimum se calcule CHAQUE JOUR : s'il baisse sous le seuil un seul jour, les frais s'appliquent pour tout le mois.",
+    "Le solde minimum compte seulement dans le compte de chèques principal (celui où les frais sont prélevés).",
+    "Le Pratique et le compte Récompenses Bleu n'ont pas d'exemption par solde : les frais s'appliquent chaque mois.",
     "Toujours dire au client QUAND les frais commencent (par exemple à la fin d'une exemption) et COMMENT les éviter.",
     "Les primes de bienvenue changent souvent : toujours les vérifier avant d'en parler, ne jamais citer un montant de mémoire.",
-    "Compte amplificateur d'épargne : taux promotionnel s'il est ouvert avec un compte de chèques Performance ou Privilège."
+    "Compte amplificateur d'épargne : un taux promotionnel peut s'appliquer s'il est ouvert avec un compte de chèques. Vérifier le taux et la durée en vigueur."
   ]
 }
