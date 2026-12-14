@@ -1,0 +1,2702 @@
+[
+  {
+    "id": "forfaits-01",
+    "module": "forfaits",
+    "question": "Combien coûte le Programme Plus par mois s'il n'y a pas d'exemption ?",
+    "choix": [
+      "17,95 $",
+      "30,95 $",
+      "4 $",
+      "12,95 $"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : 17,95 $, c'est le Programme Performance.",
+      "Non : 30,95 $, c'est le Programme Privilège.",
+      "Non : 4 $, c'est le Programme Pratique.",
+      "Oui : le Plus coûte 12,95 $ par mois, ou 0 $ avec le solde minimum."
+    ]
+  },
+  {
+    "id": "forfaits-02",
+    "module": "forfaits",
+    "question": "Aujourd'hui (avant février 2027), quel solde minimum évite les frais du Programme Plus ?",
+    "choix": [
+      "6 000 $",
+      "3 500 $",
+      "3 000 $",
+      "4 000 $"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : 6 000 $, c'est le seuil actuel du Privilège.",
+      "Non : 3 500 $, c'est le nouveau seuil à partir du 1er février 2027.",
+      "Oui : 3 000 $ jusqu'au 31 janvier 2027.",
+      "Non : 4 000 $, c'est le seuil actuel du Performance."
+    ]
+  },
+  {
+    "id": "forfaits-03",
+    "module": "forfaits",
+    "question": "À partir du 1er février 2027, quel solde minimum évite les frais du Programme Plus ?",
+    "choix": [
+      "Il n'y a plus d'exemption",
+      "3 500 $",
+      "3 000 $",
+      "4 500 $"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : l'exemption existe toujours, seul le montant change.",
+      "Oui : le seuil monte de 3 000 $ à 3 500 $.",
+      "Non : 3 000 $, c'est l'ancien seuil.",
+      "Non : 4 500 $, c'est le nouveau seuil du Performance."
+    ]
+  },
+  {
+    "id": "forfaits-04",
+    "module": "forfaits",
+    "question": "Combien de transactions par mois le Programme Plus inclura-t-il à partir du 1er février 2027 ?",
+    "choix": [
+      "Illimitées",
+      "20",
+      "25",
+      "12"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : l'illimité, c'est Performance et Privilège.",
+      "Oui : on passe de 25 à 20 transactions par mois.",
+      "Non : 25, c'est le nombre actuel, avant le changement.",
+      "Non : 12, c'est le Programme Pratique."
+    ]
+  },
+  {
+    "id": "forfaits-05",
+    "module": "forfaits",
+    "question": "Quel est le nouveau solde minimum du Programme Performance dès février 2027 ?",
+    "choix": [
+      "7 000 $",
+      "4 000 $",
+      "4 500 $",
+      "5 000 $"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : 7 000 $, c'est le nouveau seuil du Privilège.",
+      "Non : 4 000 $, c'est le seuil actuel.",
+      "Oui : il passe de 4 000 $ à 4 500 $.",
+      "Non : 5 000 $ n'est le seuil d'aucun forfait."
+    ]
+  },
+  {
+    "id": "forfaits-06",
+    "module": "forfaits",
+    "question": "Quel est le nouveau solde minimum du Programme Privilège dès février 2027 ?",
+    "choix": [
+      "7 000 $",
+      "6 500 $",
+      "10 000 $",
+      "6 000 $"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : il passe de 6 000 $ à 7 000 $.",
+      "Non : 6 500 $ n'est pas le bon montant.",
+      "Non : 10 000 $ n'est pas le bon montant.",
+      "Non : 6 000 $, c'est le seuil actuel."
+    ]
+  },
+  {
+    "id": "forfaits-07",
+    "module": "forfaits",
+    "question": "Un client garde 3 200 $ dans son compte Plus, mais il descend à 2 900 $ pendant une seule journée. Que se passe-t-il ?",
+    "choix": [
+      "Il paie seulement pour une journée",
+      "Rien, c'est la moyenne du mois qui compte",
+      "Il perd son compte Plus",
+      "Les frais mensuels s'appliquent pour le mois"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : les frais ne sont pas calculés au prorata d'une journée.",
+      "Non : ce n'est pas une moyenne, c'est le solde de chaque jour. C'est un piège fréquent à bien expliquer.",
+      "Non : le compte reste ouvert, il paie simplement les frais du mois.",
+      "Oui : le solde minimum se calcule chaque jour. Un seul jour sous le seuil, et les frais s'appliquent pour le mois."
+    ]
+  },
+  {
+    "id": "forfaits-08",
+    "module": "forfaits",
+    "question": "Pourquoi est-il important d'expliquer le calcul quotidien du solde minimum ?",
+    "choix": [
+      "Pour pousser le client vers un forfait plus cher",
+      "Pour que le client dépose plus d'argent",
+      "Ce n'est pas important, c'est écrit dans la convention",
+      "Pour éviter que le client ait une mauvaise surprise de frais"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : le but est d'informer, pas de pousser une vente.",
+      "Non : on informe pour que le client décide, pas pour l'influencer.",
+      "Non : « c'est écrit quelque part » ne suffit pas. Il faut l'expliquer en mots simples.",
+      "Oui : un client bien informé n'est pas surpris. C'est aussi une obligation : expliquer les frais clairement."
+    ]
+  },
+  {
+    "id": "forfaits-09",
+    "module": "forfaits",
+    "question": "Quel forfait offre des retraits sans frais BMO aux guichets du monde entier ?",
+    "choix": [
+      "Plus",
+      "Performance",
+      "Pratique",
+      "Privilège"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : le Plus n'inclut pas cet avantage.",
+      "Non : le Performance offre l'illimité, mais pas cet avantage mondial.",
+      "Non : le Pratique est un forfait de base.",
+      "Oui : c'est un avantage du Privilège, utile pour les voyageurs."
+    ]
+  },
+  {
+    "id": "forfaits-10",
+    "module": "forfaits",
+    "question": "Quel rabais le Programme Performance offre-t-il sur une carte de crédit admissible ?",
+    "choix": [
+      "Aucun rabais",
+      "Jusqu'à 40 $ sur les frais annuels",
+      "Jusqu'à 150 $",
+      "Les frais annuels sont toujours gratuits"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : il y a bien un rabais, jusqu'à 40 $.",
+      "Oui : jusqu'à 40 $ par année.",
+      "Non : 150 $, c'est le rabais du Privilège.",
+      "Non : le rabais est plafonné, ce n'est pas toujours gratuit."
+    ]
+  },
+  {
+    "id": "forfaits-11",
+    "module": "forfaits",
+    "question": "Quel rabais le Programme Privilège offre-t-il sur une carte de crédit admissible ?",
+    "choix": [
+      "Aucun",
+      "Jusqu'à 75 $",
+      "Jusqu'à 40 $",
+      "Jusqu'à 150 $"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : le Privilège offre bien un rabais.",
+      "Non : 75 $ n'est pas le bon montant.",
+      "Non : 40 $, c'est le Performance.",
+      "Oui : jusqu'à 150 $ sur les frais annuels d'une carte admissible."
+    ]
+  },
+  {
+    "id": "forfaits-12",
+    "module": "forfaits",
+    "question": "Quel forfait inclut un compte d'épargne à taux Avantageux et 12 transactions par mois ?",
+    "choix": [
+      "Pratique",
+      "Plus",
+      "Performance",
+      "Privilège"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : le Programme Pratique, à 4 $ par mois.",
+      "Non : le Plus offre 25 transactions (20 dès 2027).",
+      "Non : le Performance offre des transactions illimitées.",
+      "Non : le Privilège offre des transactions illimitées."
+    ]
+  },
+  {
+    "id": "forfaits-13",
+    "module": "forfaits",
+    "question": "Un étudiant au cégep ouvre un compte. Quelle offre s'applique ?",
+    "choix": [
+      "Pas de frais à vie",
+      "Il paie le plein prix",
+      "Pas de frais pendant 2 ans, peu importe",
+      "Pas de frais pendant les études et jusqu'à 1 an après"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : l'offre a une fin. Il faut dire QUAND les frais commenceront.",
+      "Non : il existe une offre étudiante.",
+      "Non : 2 ans, c'est l'offre des nouveaux arrivants.",
+      "Oui : pas de frais mensuels pendant les études et jusqu'à 1 an après."
+    ]
+  },
+  {
+    "id": "forfaits-14",
+    "module": "forfaits",
+    "question": "Un nouvel arrivant au Canada ouvre un compte. Quelle offre lui présenter (à vérifier selon l'offre en vigueur) ?",
+    "choix": [
+      "Une carte de crédit obligatoire avec le compte",
+      "Aucune offre particulière",
+      "Pas de frais pendant 1 mois",
+      "Pas de frais mensuels pendant 2 ans"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : exiger une carte pour ouvrir un compte serait de la vente liée avec coercition. C'est interdit.",
+      "Non : il existe une offre pour les nouveaux arrivants.",
+      "Non : la durée est bien plus longue.",
+      "Oui : l'offre nouveaux arrivants prévoit 2 ans sans frais mensuels. Toujours dire quand les frais commenceront."
+    ]
+  },
+  {
+    "id": "forfaits-15",
+    "module": "forfaits",
+    "question": "Pour un client autochtone admissible, quelle est l'offre sur les frais mensuels ?",
+    "choix": [
+      "Pas de frais pendant 1 an",
+      "Le plein prix",
+      "Pas de frais pendant 5 ans",
+      "Pas de frais à vie"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : les frais mensuels sont remboursés pendant 1 an.",
+      "Non : il existe une offre.",
+      "Non : la durée est de 1 an.",
+      "Non : l'offre a une fin, et il faut le dire clairement au client."
+    ]
+  },
+  {
+    "id": "forfaits-16",
+    "module": "forfaits",
+    "question": "Une mère veut un compte pour son ado de 14 ans. Que lui dire ?",
+    "choix": [
+      "Il existe des comptes sans frais pour les enfants et les ados",
+      "Les ados paient le Programme Plus",
+      "Il faut attendre ses 18 ans",
+      "Elle doit prendre une carte de crédit pour lui"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : les comptes pour enfants et ados sont sans frais.",
+      "Non : il n'a pas besoin d'un forfait payant.",
+      "Non : un ado peut avoir un compte.",
+      "Non : aucun produit n'est exigé pour en obtenir un autre."
+    ]
+  },
+  {
+    "id": "forfaits-17",
+    "module": "forfaits",
+    "question": "Qu'est-ce que le forfait famille de BMO ?",
+    "choix": [
+      "Une carte de crédit familiale",
+      "Un seul ménage, un seul frais mensuel",
+      "Un compte par enfant, chacun avec ses frais",
+      "Un rabais sur l'hypothèque"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : c'est un forfait de comptes, pas une carte.",
+      "Oui : un ménage paie un seul frais mensuel pour plusieurs membres.",
+      "Non : c'est justement l'inverse.",
+      "Non : ce n'est pas un produit hypothécaire."
+    ]
+  },
+  {
+    "id": "forfaits-18",
+    "module": "forfaits",
+    "question": "Quel avantage pour un client qui ouvre un compte amplificateur d'épargne avec un compte de chèques Performance ou Privilège ?",
+    "choix": [
+      "Une carte de crédit gratuite",
+      "Aucun frais à vie",
+      "Le double de transactions",
+      "Un taux promotionnel"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : ce n'est pas lié à une carte.",
+      "Non : ce n'est pas l'avantage annoncé.",
+      "Non : ce n'est pas lié aux transactions.",
+      "Oui : un taux promotionnel s'il est ouvert avec Performance ou Privilège."
+    ]
+  },
+  {
+    "id": "forfaits-19",
+    "module": "forfaits",
+    "question": "Un client vous demande le montant exact de la prime de bienvenue. Que faire ?",
+    "choix": [
+      "Promettre la prime la plus élevée",
+      "Vérifier l'offre en vigueur avant de répondre",
+      "Dire « environ 1 000 $ » pour l'intéresser",
+      "Donner le montant de mémoire"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : on ne promet pas ce qui dépend de conditions.",
+      "Oui : les primes changent souvent. On vérifie toujours avant d'en parler.",
+      "Non : un chiffre approximatif peut induire en erreur.",
+      "Non : un montant de mémoire peut être faux et tromper le client."
+    ]
+  },
+  {
+    "id": "forfaits-20",
+    "module": "forfaits",
+    "question": "Que peut faire un client qui refuse les changements de février 2027 ?",
+    "choix": [
+      "Fermer son compte sans frais dans les 30 jours suivant les changements",
+      "Rien, il doit les accepter",
+      "Fermer son compte, avec des frais de fermeture",
+      "Garder les anciens tarifs pour toujours"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : l'avis prévoit la fermeture sans frais dans les 30 jours. On vérifie le délai exact dans l'avis.",
+      "Non : le client a un recours.",
+      "Non : la fermeture est sans frais dans ce délai.",
+      "Non : les anciens tarifs ne sont pas conservés."
+    ]
+  },
+  {
+    "id": "forfaits-21",
+    "module": "forfaits",
+    "question": "Combien coûtera un virement télégraphique sortant dès février 2027 (à confirmer dans l'avis) ?",
+    "choix": [
+      "Gratuit",
+      "50 $",
+      "75 $",
+      "25 $"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : ce service a des frais.",
+      "Non : 50 $, c'est l'ancien prix.",
+      "Oui : il passe de 50 $ à 75 $.",
+      "Non : ce n'est pas le bon montant."
+    ]
+  },
+  {
+    "id": "forfaits-22",
+    "module": "forfaits",
+    "question": "Un client fait 40 transactions par mois et garde environ 1 500 $. Quel forfait regarder en premier ?",
+    "choix": [
+      "Pratique, parce que c'est le moins cher",
+      "Performance (illimité), en comparant les frais avec ses habitudes",
+      "Privilège, parce que c'est le meilleur",
+      "Plus, sans parler des frais"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : 12 transactions ne suffisent pas. Les transactions en trop coûteraient cher.",
+      "Oui : avec 40 transactions, l'illimité évite des frais de transactions en trop. Il paiera les 17,95 $, à expliquer clairement.",
+      "Non : « le meilleur » n'est pas le plus approprié. Le prix est élevé pour son besoin.",
+      "Non : 25 transactions (20 dès 2027) ne suffisent pas, et on parle toujours des frais."
+    ]
+  },
+  {
+    "id": "forfaits-23",
+    "module": "forfaits",
+    "question": "Une cliente fait 8 transactions par mois et garde 500 $ dans son compte. Quel forfait lui convient ?",
+    "choix": [
+      "Plus",
+      "Performance",
+      "Privilège",
+      "Pratique"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : elle n'atteint pas le solde minimum et paierait 12,95 $ pour rien.",
+      "Non : elle n'a pas besoin de l'illimité.",
+      "Non : 30,95 $ par mois pour 8 transactions, ce n'est pas approprié.",
+      "Oui : un usage léger, un petit prix. C'est ce qui convient."
+    ]
+  },
+  {
+    "id": "forfaits-24",
+    "module": "forfaits",
+    "question": "Les frais mensuels changent-ils en février 2027 ?",
+    "choix": [
+      "Non, c'est surtout le solde pour les éviter qui monte",
+      "Oui, ils doublent",
+      "Oui, ils baissent",
+      "Les forfaits sont abolis"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : les frais restent les mêmes, mais il faut un solde plus élevé pour ne pas les payer.",
+      "Non : les frais ne doublent pas.",
+      "Non : ils ne baissent pas.",
+      "Non : les forfaits existent toujours."
+    ]
+  },
+  {
+    "id": "cartes-01",
+    "module": "cartes",
+    "question": "Une cliente garde souvent un solde de 3 000 $ sur sa carte d'un mois à l'autre. Quelle carte regarder en premier ?",
+    "choix": [
+      "Visa Infinite eclipse",
+      "Mastercard Ascend World Elite",
+      "Mastercard Remises World Elite",
+      "Mastercard Taux préférentiel"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : les points ne compensent pas les intérêts sur un solde reporté.",
+      "Non : les points voyage ne compensent pas les intérêts.",
+      "Non : les remises ne compensent pas des intérêts élevés sur 3 000 $.",
+      "Oui : avec un solde reporté, le taux d'intérêt compte plus que les récompenses. Un taux bas lui fait économiser de l'argent."
+    ]
+  },
+  {
+    "id": "cartes-02",
+    "module": "cartes",
+    "question": "Quelle est la règle d'or pour choisir une carte de crédit ?",
+    "choix": [
+      "Toujours la carte préapprouvée",
+      "Toujours la carte la plus chère",
+      "Toujours la carte avec le plus de récompenses",
+      "Si le client garde un solde, le taux compte plus que les récompenses"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : préapprouvé ne veut pas dire approprié. Il faut vérifier le besoin.",
+      "Non : le prix n'est pas un critère de qualité pour le client.",
+      "Non : les récompenses ne servent à rien si le client paie des intérêts.",
+      "Oui : les intérêts annulent vite les récompenses."
+    ]
+  },
+  {
+    "id": "cartes-03",
+    "module": "cartes",
+    "question": "Un client veut une carte AIR MILES chez BMO. Que lui dire ?",
+    "choix": [
+      "AIR MILES existe seulement sur la carte Remises",
+      "Il faut d'abord ouvrir un forfait Privilège",
+      "Pas de problème, je vous l'ouvre aujourd'hui",
+      "BMO n'offre plus de nouvelles cartes AIR MILES : le programme est devenu BMO Récompenses Blue"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : la carte Remises donne des remises en argent, pas des AIR MILES.",
+      "Non : c'est faux, et exiger un produit pour en obtenir un autre est interdit.",
+      "Non : piège ! Ce produit n'est plus offert aux nouveaux clients.",
+      "Oui : le programme est devenu Blue Rewards en juin 2026. On présente l'option qui répond à son besoin."
+    ]
+  },
+  {
+    "id": "cartes-04",
+    "module": "cartes",
+    "question": "Quels sont les frais annuels de la Mastercard Remises World Elite ?",
+    "choix": [
+      "29 $",
+      "139 $, avec la 1re année sans frais",
+      "150 $",
+      "0 $"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : 29 $, c'est la Taux préférentiel.",
+      "Oui : 139 $, gratuite la 1re année. Toujours dire le prix dès la 2e année.",
+      "Non : 150 $, c'est l'Ascend World Elite.",
+      "Non : 0 $, c'est la Remises de base."
+    ]
+  },
+  {
+    "id": "cartes-05",
+    "module": "cartes",
+    "question": "Quel revenu minimum faut-il pour les cartes World Elite comme Remises World Elite ou Ascend ?",
+    "choix": [
+      "200 000 $ personnel",
+      "Aucun revenu exigé",
+      "30 000 $",
+      "80 000 $ personnel ou 150 000 $ ménage"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : c'est trop élevé.",
+      "Non : ces cartes ont un revenu minimum.",
+      "Non : c'est trop bas pour une World Elite.",
+      "Oui : à vérifier avant de recommander."
+    ]
+  },
+  {
+    "id": "cartes-06",
+    "module": "cartes",
+    "question": "Combien la Remises World Elite rapporte-t-elle sur l'épicerie ?",
+    "choix": [
+      "1 %",
+      "10 %",
+      "3 %",
+      "5 % (avec un plafond)"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : 1 %, c'est le taux de base sur le reste.",
+      "Non : c'est trop élevé.",
+      "Non : 3 %, c'est la Remises sans frais.",
+      "Oui : 5 % à l'épicerie, jusqu'à un plafond mensuel."
+    ]
+  },
+  {
+    "id": "cartes-07",
+    "module": "cartes",
+    "question": "Combien la Remises World Elite rapporte-t-elle sur le transport (taxi, transport en commun, covoiturage) ?",
+    "choix": [
+      "5 %",
+      "4 %",
+      "0 %",
+      "2 %"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : 5 %, c'est l'épicerie.",
+      "Oui : 4 % sur le transport.",
+      "Non : le transport rapporte bien des remises.",
+      "Non : 2 %, ce sont les factures récurrentes."
+    ]
+  },
+  {
+    "id": "cartes-08",
+    "module": "cartes",
+    "question": "Combien la Mastercard Remises sans frais rapporte-t-elle à l'épicerie ?",
+    "choix": [
+      "0 %",
+      "1 %",
+      "5 %",
+      "3 %"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : elle rapporte bien des remises.",
+      "Non : c'est plus que 1 %.",
+      "Non : 5 %, c'est la World Elite.",
+      "Oui : 3 % à l'épicerie, sans frais annuels."
+    ]
+  },
+  {
+    "id": "cartes-09",
+    "module": "cartes",
+    "question": "Quelle carte est souvent la meilleure première carte pour un étudiant ?",
+    "choix": [
+      "Une carte AIR MILES",
+      "Remises World Elite",
+      "Mastercard Ascend World Elite",
+      "Visa eclipse rise (sans frais)"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : piège ! BMO n'offre plus de nouvelles cartes AIR MILES.",
+      "Non : frais annuels et revenu minimum élevé.",
+      "Non : 150 $ par an et un revenu de 80 000 $ exigé. Pas approprié.",
+      "Oui : sans frais, conçue pour bâtir son crédit."
+    ]
+  },
+  {
+    "id": "cartes-10",
+    "module": "cartes",
+    "question": "Quels sont les frais annuels de la Mastercard Ascend World Elite ?",
+    "choix": [
+      "150 $ (1re année sans frais)",
+      "0 $",
+      "139 $",
+      "29 $"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : 150 $, gratuite la 1re année.",
+      "Non : elle a des frais annuels.",
+      "Non : 139 $, c'est la Remises World Elite.",
+      "Non : 29 $, c'est la Taux préférentiel."
+    ]
+  },
+  {
+    "id": "cartes-11",
+    "module": "cartes",
+    "question": "L'Ascend World Elite donne 5 points par dollar sur quoi ?",
+    "choix": [
+      "L'essence",
+      "L'épicerie",
+      "Tout",
+      "Les voyages"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : l'essence n'est pas sa catégorie bonifiée.",
+      "Non : l'épicerie n'est pas sa catégorie bonifiée.",
+      "Non : le reste rapporte 1x.",
+      "Oui : 5x sur les voyages."
+    ]
+  },
+  {
+    "id": "cartes-12",
+    "module": "cartes",
+    "question": "Une carte « gratuite la 1re année » : que faut-il absolument dire au client ?",
+    "choix": [
+      "Combien elle coûtera dès la 2e année, et quand",
+      "Rien, elle est gratuite",
+      "Qu'il pourra toujours l'annuler plus tard",
+      "Qu'elle sera gratuite tant qu'il l'utilise"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : expliquer quand les frais commencent. C'est la leçon du cas de l'ACFC.",
+      "Non : elle n'est pas gratuite pour toujours. Le cacher, c'est cacher des frais.",
+      "Non : c'est vrai, mais ça ne remplace pas l'information sur le prix.",
+      "Non : c'est faux et trompeur."
+    ]
+  },
+  {
+    "id": "cartes-13",
+    "module": "cartes",
+    "question": "Un client est préapprouvé pour une carte haut de gamme, mais il paie peu par carte et veut éviter les frais. Que faire ?",
+    "choix": [
+      "Lui dire que la préapprobation expire aujourd'hui",
+      "Ouvrir la carte préapprouvée, c'est plus simple",
+      "Lui proposer une carte sans frais qui correspond à son usage",
+      "Ouvrir la carte et lui dire de l'annuler plus tard"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : créer une fausse urgence, c'est de la pression indue.",
+      "Non : la carte ne correspond pas à son besoin. Ce n'est pas approprié.",
+      "Oui : préapprouvé ne veut pas dire approprié. On recommande ce qui convient.",
+      "Non : on n'ouvre rien sans un vrai besoin et un consentement exprès."
+    ]
+  },
+  {
+    "id": "cartes-14",
+    "module": "cartes",
+    "question": "Pour qui la Mastercard VIPorter World Elite a-t-elle du sens ?",
+    "choix": [
+      "Un voyageur fidèle à Porter Airlines",
+      "Un étudiant qui veut sa première carte",
+      "Un client qui garde un solde",
+      "Tout le monde"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : elle vise un profil précis.",
+      "Non : une première carte sans frais convient mieux.",
+      "Non : il lui faut un taux bas.",
+      "Non : c'est une carte de niche."
+    ]
+  },
+  {
+    "id": "cartes-15",
+    "module": "cartes",
+    "question": "Pour qui la Mastercard World Elite Blue Rewards a-t-elle du sens ?",
+    "choix": [
+      "Un membre Blue Rewards (ancien AIR MILES) qui veut accumuler ces points",
+      "Un ado de 15 ans",
+      "Un client qui garde un solde",
+      "Tous les nouveaux arrivants"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : elle vise les membres de ce programme.",
+      "Non : un ado ne peut pas avoir sa propre carte de crédit.",
+      "Non : il lui faut un taux bas.",
+      "Non : on regarde le besoin, pas une catégorie."
+    ]
+  },
+  {
+    "id": "cartes-16",
+    "module": "cartes",
+    "question": "Un client demande : « Vous pouvez me garantir que je serai approuvé ? » Que répondre ?",
+    "choix": [
+      "« Oui, c'est certain. »",
+      "« Je ne peux pas le garantir : c'est une décision de crédit. Je peux vous aider à faire la demande. »",
+      "« Avec votre salaire, c'est sûr à 100 %. »",
+      "« Si vous ouvrez un Privilège, c'est garanti. »"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : piège ! Promettre une approbation est interdit.",
+      "Oui : on ne promet jamais une approbation de crédit.",
+      "Non : même avec un bon salaire, on ne garantit rien.",
+      "Non : c'est une promesse fausse, en plus d'une vente liée."
+    ]
+  },
+  {
+    "id": "cartes-17",
+    "module": "cartes",
+    "question": "Quel est le taux d'intérêt approximatif de la Mastercard Taux préférentiel (à vérifier) ?",
+    "choix": [
+      "Environ 29,99 %",
+      "Environ 13,99 %",
+      "Environ 20,99 %",
+      "0 %"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : c'est bien trop élevé.",
+      "Oui : un taux bas, environ 13,99 %.",
+      "Non : c'est proche d'un taux standard.",
+      "Non : ce n'est pas une carte sans intérêt."
+    ]
+  },
+  {
+    "id": "cartes-18",
+    "module": "cartes",
+    "question": "La Mastercard Taux préférentiel donne-t-elle des récompenses ?",
+    "choix": [
+      "Non : son avantage, c'est le taux bas",
+      "Oui, 5 % à l'épicerie",
+      "Oui, 5x sur les voyages",
+      "Oui, des AIR MILES"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : aucune récompense, mais moins d'intérêts.",
+      "Non : ça, c'est la Remises World Elite.",
+      "Non : ça, c'est l'Ascend.",
+      "Non : piège ! Il n'y a plus de nouvelles cartes AIR MILES."
+    ]
+  },
+  {
+    "id": "cartes-19",
+    "module": "cartes",
+    "question": "Un client avec un forfait Performance veut la Remises World Elite. Quel lien faire ?",
+    "choix": [
+      "Le forfait rend la carte gratuite pour toujours",
+      "La carte est obligatoire avec le forfait",
+      "Le forfait donne un rabais jusqu'à 40 $ sur les frais annuels d'une carte admissible",
+      "Aucun lien"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : le rabais est plafonné à 40 $.",
+      "Non : rien n'est obligatoire. Exiger un produit est interdit.",
+      "Oui : un vrai avantage à expliquer, si la carte convient au client.",
+      "Non : il y a bien un rabais."
+    ]
+  },
+  {
+    "id": "cartes-20",
+    "module": "cartes",
+    "question": "Quelle catégorie l'eclipse Visa Infinite récompense-t-elle davantage ?",
+    "choix": [
+      "Aucune, c'est une carte à taux bas",
+      "Seulement les factures",
+      "Seulement les voyages en avion",
+      "Épicerie, restos, essence et transport"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : c'est une carte à points.",
+      "Non : ce n'est pas sa seule catégorie.",
+      "Non : c'est plutôt l'Ascend.",
+      "Oui : des points accélérés dans les dépenses du quotidien."
+    ]
+  },
+  {
+    "id": "cartes-21",
+    "module": "cartes",
+    "question": "Une famille dépense 1 200 $ par mois à l'épicerie, paie son solde chaque mois et gagne 160 000 $. Quelle carte explorer ?",
+    "choix": [
+      "Remises World Elite",
+      "Une carte AIR MILES",
+      "Taux préférentiel",
+      "eclipse rise"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : 5 % à l'épicerie (avec un plafond). Elle paie son solde, donc le taux compte moins. Revenu admissible. On explique les 139 $ dès la 2e année.",
+      "Non : piège ! Ce n'est plus offert.",
+      "Non : elle ne garde pas de solde. Le taux bas lui sert peu.",
+      "Non : elle profiterait de remises plus élevées."
+    ]
+  },
+  {
+    "id": "cartes-22",
+    "module": "cartes",
+    "question": "Un client veut des remises en argent simples, sans frais. Quelle carte ?",
+    "choix": [
+      "Taux préférentiel",
+      "Mastercard Remises",
+      "Ascend World Elite",
+      "VIPorter World Elite"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : aucune récompense.",
+      "Oui : sans frais et simple.",
+      "Non : ce sont des points voyage, et il y a des frais annuels.",
+      "Non : c'est pour les voyageurs Porter."
+    ]
+  },
+  {
+    "id": "cartes-23",
+    "module": "cartes",
+    "question": "Quelle phrase est la plus honnête pour présenter une carte avec frais annuels ?",
+    "choix": [
+      "« Tout le monde la prend. »",
+      "« Elle est gratuite ! »",
+      "« Elle coûte 139 $ par an, gratuite la 1re année. Avec votre épicerie, vous récupérez environ X $ de remises. »",
+      "« Les frais, ce n'est pas important. »"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : c'est une pression sociale, pas un besoin.",
+      "Non : c'est trompeur. Elle est gratuite seulement la 1re année.",
+      "Oui : le prix, quand il commence, et le bénéfice réel pour CE client.",
+      "Non : minimiser les frais est interdit."
+    ]
+  },
+  {
+    "id": "conformite-01",
+    "module": "conformite",
+    "question": "Depuis quand le Cadre de protection des consommateurs de produits et services financiers s'applique-t-il ?",
+    "choix": [
+      "30 juin 2025",
+      "1er février 2027",
+      "1er janvier 2020",
+      "30 juin 2022"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : c'est plus tôt.",
+      "Non : ça, c'est la date des changements de tarifs de BMO.",
+      "Non : c'est plus tard.",
+      "Oui : il est en vigueur depuis le 30 juin 2022, dans la Loi sur les banques."
+    ]
+  },
+  {
+    "id": "conformite-02",
+    "module": "conformite",
+    "question": "Selon le Cadre, quel type de produit peut-on offrir à un client ?",
+    "choix": [
+      "Le produit qu'il a vu dans une publicité, sans questions",
+      "Seulement un produit approprié à sa situation et à ses besoins",
+      "Le produit du mois",
+      "Le produit le plus rentable pour la banque"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : il faut d'abord comprendre sa situation.",
+      "Oui : c'est l'obligation centrale du Cadre.",
+      "Non : une promotion n'est pas un besoin.",
+      "Non : la rentabilité ne passe pas avant les besoins du client."
+    ]
+  },
+  {
+    "id": "conformite-03",
+    "module": "conformite",
+    "question": "Qu'est-ce que le « consentement exprès » ?",
+    "choix": [
+      "Le client a signé quelque chose d'autre",
+      "Un oui clair du client pour ce produit précis",
+      "Le client n'a pas dit non",
+      "Une case déjà cochée"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : le consentement vise un produit précis.",
+      "Oui : il doit être clair et donné pour ce produit.",
+      "Non : le silence n'est pas un consentement.",
+      "Non : une case précochée n'est pas un consentement exprès."
+    ]
+  },
+  {
+    "id": "conformite-04",
+    "module": "conformite",
+    "question": "Un collègue ajoute une assurance au dossier d'un client sans lui demander, « parce que c'est utile ». Est-ce acceptable ?",
+    "choix": [
+      "Oui, si le client peut l'annuler",
+      "Oui, si c'est gratuit le premier mois",
+      "Oui, si c'est utile",
+      "Non : il faut le consentement exprès du client"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : pouvoir annuler ne remplace pas le consentement.",
+      "Non : même gratuit au début, il faut l'accord.",
+      "Non : piège ! L'utilité ne remplace pas le consentement.",
+      "Oui : on ne met jamais un produit au dossier d'un client sans son accord."
+    ]
+  },
+  {
+    "id": "conformite-05",
+    "module": "conformite",
+    "question": "Qu'est-ce que la vente liée avec coercition ?",
+    "choix": [
+      "Exiger qu'un client prenne un produit pour en obtenir un autre",
+      "Offrir un rabais quand on combine deux produits",
+      "Recommander un collègue",
+      "Expliquer deux produits en même temps"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : c'est interdit. Exemple : « Pas de prêt sans carte de crédit ».",
+      "Non : un rabais offert, sans obligation, n'est pas de la coercition.",
+      "Non : ce n'est pas lié.",
+      "Non : informer n'est pas obliger."
+    ]
+  },
+  {
+    "id": "conformite-06",
+    "module": "conformite",
+    "question": "Un client hésite. Quelle phrase est une pression indue ?",
+    "choix": [
+      "« Voulez-vous qu'on en reparle la semaine prochaine ? »",
+      "« Qu'est-ce qui vous fait hésiter ? »",
+      "« Prenez le temps d'y penser, voici la documentation. »",
+      "« Si vous ne signez pas maintenant, l'offre disparaît pour toujours. »"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : c'est un suivi respectueux.",
+      "Non : c'est une bonne question ouverte.",
+      "Non : c'est respectueux.",
+      "Oui : une fausse urgence est une pression indue."
+    ]
+  },
+  {
+    "id": "conformite-07",
+    "module": "conformite",
+    "question": "Quel organisme surveille le respect du Cadre par les banques ?",
+    "choix": [
+      "L'ACFC (Agence de la consommation en matière financière du Canada)",
+      "L'Autorité des marchés financiers seulement",
+      "La Banque du Canada",
+      "Revenu Québec"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : l'ACFC surveille les banques fédérales.",
+      "Non : pour les banques fédérales, c'est l'ACFC.",
+      "Non : la Banque du Canada gère les taux et la monnaie.",
+      "Non : ce n'est pas son rôle."
+    ]
+  },
+  {
+    "id": "conformite-08",
+    "module": "conformite",
+    "question": "Quelle pénalité l'ACFC a-t-elle imposée à BMO (rendue publique en février 2026) ?",
+    "choix": [
+      "Aucune, seulement un avertissement",
+      "400 000 $",
+      "4 millions de dollars",
+      "40 millions de dollars"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : il y a bien eu une pénalité.",
+      "Non : le montant est plus élevé.",
+      "Oui : 4 M$ pour des frais facturés à tort et mal divulgués.",
+      "Non : le montant est plus bas."
+    ]
+  },
+  {
+    "id": "conformite-09",
+    "module": "conformite",
+    "question": "Pourquoi l'ACFC a-t-elle pénalisé BMO ?",
+    "choix": [
+      "Des succursales fermées",
+      "Des taux d'intérêt trop bas",
+      "Des frais mensuels facturés à tort et des frais mal divulgués",
+      "Des cartes de crédit refusées"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : ce n'est pas la raison.",
+      "Non : ce n'est pas la raison.",
+      "Oui : des clients exemptés ont payé des frais, et la date de début des frais n'était pas claire.",
+      "Non : ce n'est pas la raison."
+    ]
+  },
+  {
+    "id": "conformite-10",
+    "module": "conformite",
+    "question": "Quelle leçon tirer du cas BMO-ACFC pour ton travail au comptoir ?",
+    "choix": [
+      "Laisser le système gérer les frais",
+      "Éviter les offres pour nouveaux arrivants",
+      "Ne jamais parler des frais",
+      "Toujours dire combien coûtent les frais, quand ils commencent et comment les éviter"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : tu as un rôle d'information et de suivi.",
+      "Non : les offres sont bonnes, il faut juste bien les expliquer.",
+      "Non : c'est l'inverse.",
+      "Oui : c'est exactement la leçon. Le client doit savoir quand son exemption se termine."
+    ]
+  },
+  {
+    "id": "conformite-11",
+    "module": "conformite",
+    "question": "Quels clients ont été touchés dans le cas de l'ACFC ?",
+    "choix": [
+      "Seulement des entreprises",
+      "Des clients en programmes à rabais : nouveaux arrivants, étudiants en médecine et dentisterie, clients autochtones",
+      "Seulement des clients Privilège",
+      "Aucun client"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : ce sont des particuliers.",
+      "Oui : environ 101 000 clients qui devaient être exemptés.",
+      "Non : ce sont des programmes à rabais.",
+      "Non : environ 101 000 clients ont été touchés."
+    ]
+  },
+  {
+    "id": "conformite-12",
+    "module": "conformite",
+    "question": "Un client âgé semble confus et dit « faites ce que vous pensez ». Que faire ?",
+    "choix": [
+      "Ouvrir le forfait le plus complet",
+      "Ouvrir tous les produits utiles",
+      "Ralentir, expliquer simplement et s'assurer qu'il comprend avant tout accord",
+      "Lui faire signer rapidement"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : ce serait profiter de sa confusion.",
+      "Non : pas sans un consentement exprès et éclairé.",
+      "Oui : on ne profite jamais de la vulnérabilité d'un client. Au besoin, on propose qu'il revienne avec une personne de confiance.",
+      "Non : la vitesse n'est pas un service."
+    ]
+  },
+  {
+    "id": "conformite-13",
+    "module": "conformite",
+    "question": "Une cliente dit clairement « non merci » à une carte. Que faire ?",
+    "choix": [
+      "Lui dire qu'elle fait une erreur",
+      "Reposer la question trois fois",
+      "Ouvrir la carte quand même",
+      "Remercier et passer à autre chose"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : c'est une pression indue.",
+      "Non : piège ! Insister après un non clair est interdit.",
+      "Non : c'est grave : pas de produit sans consentement.",
+      "Oui : un « non » clair est respecté."
+    ]
+  },
+  {
+    "id": "conformite-14",
+    "module": "conformite",
+    "question": "Un prêt auto est approuvé. Le collègue dit : « Le prêt est conditionnel à l'ouverture d'une carte de crédit. » Est-ce correct ?",
+    "choix": [
+      "Oui, c'est une bonne pratique",
+      "Non, c'est de la vente liée avec coercition",
+      "Oui, si la carte est sans frais",
+      "Oui, si le client est d'accord après coup"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : piège ! C'est interdit.",
+      "Oui : exiger un produit pour en accorder un autre est interdit.",
+      "Non : même sans frais, c'est une exigence interdite.",
+      "Non : l'accord obtenu sous condition n'est pas libre."
+    ]
+  },
+  {
+    "id": "conformite-15",
+    "module": "conformite",
+    "question": "Pourquoi entre-t-on AUCUNE information de client dans cette appli ?",
+    "choix": [
+      "Ce n'est pas grave",
+      "Seulement les noms sont interdits",
+      "Pour protéger la vie privée des clients : l'appli sert seulement à s'entraîner",
+      "Parce que l'appli est trop lente"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : c'est grave.",
+      "Non : aucune information de client, quelle qu'elle soit.",
+      "Oui : aucune donnée réelle, nulle part.",
+      "Non : c'est une question de confidentialité."
+    ]
+  },
+  {
+    "id": "conformite-16",
+    "module": "conformite",
+    "question": "Le Cadre exige que l'information sur les frais soit…",
+    "choix": [
+      "Claire, simple et pas trompeuse",
+      "Écrite en petits caractères",
+      "Donnée après l'ouverture",
+      "Donnée seulement si le client la demande"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : le client doit pouvoir comprendre avant de décider.",
+      "Non : les petits caractères ne suffisent pas.",
+      "Non : c'est avant de décider.",
+      "Non : c'est à toi d'en parler."
+    ]
+  },
+  {
+    "id": "conformite-17",
+    "module": "conformite",
+    "question": "Un client te dit : « Mettez-moi ce qui vous rapporte le plus. » Que répondre ?",
+    "choix": [
+      "« Je vous ouvre trois produits. »",
+      "« Merci, je prends ma commission. »",
+      "« D'accord, voici le Privilège. »",
+      "« Mon rôle, c'est de trouver ce qui vous convient. Parlez-moi de vos habitudes. »"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : pas de produits sans besoin ni consentement.",
+      "Non : ce n'est pas professionnel.",
+      "Non : ce n'est pas approprié sans connaître ses besoins.",
+      "Oui : on ramène la conversation aux besoins du client."
+    ]
+  },
+  {
+    "id": "conformite-18",
+    "module": "conformite",
+    "question": "Que faire si tu vois un collègue cacher des frais à un client ?",
+    "choix": [
+      "Faire la même chose",
+      "Rien, ce n'est pas ton client",
+      "En parler à ton gestionnaire ou suivre la procédure de signalement de la banque",
+      "En parler au client devant tout le monde"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : c'est interdit.",
+      "Non : la protection des clients concerne toute l'équipe.",
+      "Oui : il existe des procédures pour signaler ces situations.",
+      "Non : on suit la procédure, avec discrétion."
+    ]
+  },
+  {
+    "id": "conformite-19",
+    "module": "conformite",
+    "question": "Un client signe sans lire. Que faire ?",
+    "choix": [
+      "Le presser pour gagner du temps",
+      "Lui dire que tout est standard",
+      "Résumer les points clés : frais, conditions, durée de l'offre",
+      "Le laisser faire, c'est son choix"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : c'est une mauvaise pratique.",
+      "Non : « standard » ne veut pas dire sans frais.",
+      "Oui : tu t'assures qu'il comprend l'essentiel.",
+      "Non : tu as un devoir d'information."
+    ]
+  },
+  {
+    "id": "conformite-20",
+    "module": "conformite",
+    "question": "Quel comportement fait de toi le « meilleur vendeur » au sens du Cadre ?",
+    "choix": [
+      "Ouvrir le plus de produits possible",
+      "Ne jamais référer de client à un collègue",
+      "Poser les meilleures questions et recommander ce qui convient vraiment",
+      "Toujours vendre le forfait le plus cher"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : la quantité sans besoin, c'est risqué et interdit.",
+      "Non : référer au bon moment, c'est du bon service.",
+      "Oui : c'est la définition à retenir.",
+      "Non : le plus cher n'est pas toujours approprié."
+    ]
+  },
+  {
+    "id": "conformite-21",
+    "module": "conformite",
+    "question": "Une cliente veut fermer son compte après les changements de 2027. Que faire ?",
+    "choix": [
+      "Ignorer sa demande",
+      "Lui facturer des frais de fermeture",
+      "L'informer de son droit de fermer sans frais dans le délai prévu, et lui demander ce qui la dérange",
+      "Lui dire que c'est impossible"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : c'est un mauvais service.",
+      "Non : la fermeture est sans frais dans ce délai.",
+      "Oui : on respecte son droit et on cherche une solution adaptée, comme un autre forfait.",
+      "Non : elle a ce droit."
+    ]
+  },
+  {
+    "id": "methode-01",
+    "module": "methode",
+    "question": "Quelle est la première étape de la méthode de conversation ?",
+    "choix": [
+      "L'explication des frais",
+      "La demande d'accord",
+      "La recommandation",
+      "L'accueil chaleureux"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : ça vient après la recommandation.",
+      "Non : ça vient beaucoup plus tard.",
+      "Non : on ne recommande pas avant de comprendre.",
+      "Oui : tout commence par un accueil qui met le client à l'aise."
+    ]
+  },
+  {
+    "id": "methode-02",
+    "module": "methode",
+    "question": "Quelle étape vient juste après les questions ouvertes ?",
+    "choix": [
+      "L'écoute et la reformulation",
+      "La demande d'accord",
+      "Le suivi",
+      "La référence"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : on vérifie qu'on a bien compris avant de recommander.",
+      "Non : trop tôt.",
+      "Non : c'est la dernière étape.",
+      "Non : pas encore."
+    ]
+  },
+  {
+    "id": "methode-03",
+    "module": "methode",
+    "question": "Une bonne recommandation doit être…",
+    "choix": [
+      "Le produit le plus cher",
+      "Le produit du mois",
+      "Reliée à un besoin dit par le client",
+      "Une liste de cinq produits"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : le prix n'est pas le critère.",
+      "Non : la promotion ne remplace pas le besoin.",
+      "Oui : « Vous m'avez dit que… donc je vous recommande… ».",
+      "Non : trop de choix crée de la confusion. Une recommandation claire vaut mieux."
+    ]
+  },
+  {
+    "id": "methode-04",
+    "module": "methode",
+    "question": "À quel moment parle-t-on des frais ?",
+    "choix": [
+      "Dès la recommandation, avant la demande d'accord",
+      "Après la signature",
+      "Seulement si le client demande",
+      "Jamais, c'est écrit dans la convention"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : le client doit savoir le prix avant de décider.",
+      "Non : trop tard, c'est cacher des frais.",
+      "Non : c'est à toi d'en parler.",
+      "Non : il faut l'expliquer en mots simples."
+    ]
+  },
+  {
+    "id": "methode-05",
+    "module": "methode",
+    "question": "Quelle phrase est une bonne demande d'accord ?",
+    "choix": [
+      "« Signez ici. »",
+      "« Je suppose que c'est oui. »",
+      "« Je vous l'ouvre, d'accord ? » en tapant déjà",
+      "« Est-ce que vous souhaitez l'ouvrir aujourd'hui ? »"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : ce n'est pas une demande, c'est un ordre.",
+      "Non : on ne suppose jamais le consentement.",
+      "Non : ça ne laisse pas le temps de répondre.",
+      "Oui : une question claire qui laisse le choix."
+    ]
+  },
+  {
+    "id": "methode-06",
+    "module": "methode",
+    "question": "Quelle est la dernière étape de la méthode ?",
+    "choix": [
+      "La référence",
+      "La demande d'accord",
+      "L'accueil",
+      "Le suivi"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : c'est l'étape 8.",
+      "Non : c'est l'étape 7.",
+      "Non : c'est la première.",
+      "Oui : rappeler, vérifier, répondre. C'est là que la confiance se bâtit."
+    ]
+  },
+  {
+    "id": "methode-07",
+    "module": "methode",
+    "question": "Combien d'étapes compte la méthode enseignée ?",
+    "choix": [
+      "12",
+      "9",
+      "5",
+      "3"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : c'est trop.",
+      "Oui : accueil, questions, reformulation, recommandation, frais, objections, accord, référence, suivi.",
+      "Non : il en manque.",
+      "Non : il en manque."
+    ]
+  },
+  {
+    "id": "methode-08",
+    "module": "methode",
+    "question": "Pendant la rencontre, qui devrait parler le plus ?",
+    "choix": [
+      "Personne, on remplit un formulaire",
+      "Autant l'un que l'autre, chronomètre en main",
+      "Toi",
+      "Le client"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : une conversation vaut plus qu'un formulaire.",
+      "Non : le client devrait parler plus.",
+      "Non : si tu parles trop, tu ne découvres pas ses besoins.",
+      "Oui : environ 70 % le client, 30 % toi."
+    ]
+  },
+  {
+    "id": "methode-09",
+    "module": "methode",
+    "question": "Comment répondre à une objection selon la méthode ?",
+    "choix": [
+      "Répéter les avantages plus fort",
+      "Écouter, répondre honnêtement, poser une question, sans insister",
+      "Offrir un rabais inventé",
+      "Changer de sujet"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : ce n'est pas écouter.",
+      "Oui : c'est l'étape 6.",
+      "Non : inventer est trompeur.",
+      "Non : l'objection reste sans réponse."
+    ]
+  },
+  {
+    "id": "methode-10",
+    "module": "methode",
+    "question": "Un bon accueil, c'est…",
+    "choix": [
+      "Demander son revenu tout de suite",
+      "Finir sa tâche avant de lever les yeux",
+      "Commencer directement par une offre",
+      "Regarder le client, sourire, l'appeler par son nom"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : trop direct au début.",
+      "Non : le client se sent ignoré.",
+      "Non : trop tôt, ça fait vendeur.",
+      "Oui : le client doit se sentir attendu."
+    ]
+  },
+  {
+    "id": "methode-11",
+    "module": "methode",
+    "question": "Pourquoi faire un suivi après l'ouverture d'un produit ?",
+    "choix": [
+      "Pour remplir un quota d'appels",
+      "Ce n'est pas utile",
+      "Pour vendre un autre produit à tout prix",
+      "Pour vérifier que tout fonctionne et bâtir la confiance"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : l'intention compte : servir le client.",
+      "Non : c'est une étape clé.",
+      "Non : le suivi vise le client, pas une vente forcée.",
+      "Oui : le suivi fidélise et fait connaître ton nom."
+    ]
+  },
+  {
+    "id": "methode-12",
+    "module": "methode",
+    "question": "Que faire quand une transaction simple est terminée ?",
+    "choix": [
+      "Lui demander son mot de passe",
+      "Lui dire au revoir sans un mot",
+      "Lui présenter trois cartes",
+      "Poser une question ouverte pour mieux connaître le client, s'il a le temps"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : on ne demande jamais un mot de passe.",
+      "Non : tu manques une occasion d'aider.",
+      "Non : sans besoin connu, c'est de la vente forcée.",
+      "Oui : une transaction est une occasion d'écouter, en respectant son temps."
+    ]
+  },
+  {
+    "id": "methode-13",
+    "module": "methode",
+    "question": "Que veut dire « reformuler » ?",
+    "choix": [
+      "Répéter ton offre",
+      "Corriger le client",
+      "Redire en tes mots ce que le client a dit, pour vérifier",
+      "Lire la brochure"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : ça, c'est répéter une vente.",
+      "Non : on vérifie, on ne corrige pas.",
+      "Oui : « Si je comprends bien, vous voulez… ».",
+      "Non : ça ne montre pas l'écoute."
+    ]
+  },
+  {
+    "id": "methode-14",
+    "module": "methode",
+    "question": "Un client pressé dit : « J'ai 2 minutes. » Que faire ?",
+    "choix": [
+      "Ignorer et continuer",
+      "Faire tout le processus en accéléré",
+      "Lui donner 10 brochures",
+      "Respecter son temps et proposer un rendez-vous ou un rappel"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : c'est irrespectueux.",
+      "Non : on bâcle et on risque des erreurs.",
+      "Non : ce n'est pas utile.",
+      "Oui : le respect crée la confiance et un vrai rendez-vous."
+    ]
+  },
+  {
+    "id": "methode-15",
+    "module": "methode",
+    "question": "Après une recommandation, le client dit « D'accord, peut-être ». Est-ce un consentement exprès ?",
+    "choix": [
+      "Oui, si tu as expliqué les frais",
+      "Non : il faut une confirmation claire",
+      "Oui, si c'est noté",
+      "Oui"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : expliquer les frais est nécessaire, mais il faut aussi un oui clair.",
+      "Oui : « peut-être » n'est pas un oui. On clarifie : « Souhaitez-vous l'ouvrir aujourd'hui ? »",
+      "Non : noter n'ajoute rien.",
+      "Non : c'est un piège."
+    ]
+  },
+  {
+    "id": "methode-16",
+    "module": "methode",
+    "question": "Quelle étape aide le plus à éviter les plaintes plus tard ?",
+    "choix": [
+      "Le choix de la couleur de la carte",
+      "L'accueil",
+      "La rapidité",
+      "L'explication claire des frais et des conditions"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : sans rapport.",
+      "Non : important, mais ce n'est pas la cause principale des plaintes.",
+      "Non : la rapidité ne prévient pas les plaintes.",
+      "Oui : la plupart des plaintes viennent de frais mal compris."
+    ]
+  },
+  {
+    "id": "methode-17",
+    "module": "methode",
+    "question": "Le client dit : « Je veux juste déposer un chèque. » Que faire ?",
+    "choix": [
+      "Faire le dépôt sans le regarder",
+      "Faire le dépôt avec soin, puis poser une question ouverte s'il semble disponible",
+      "Lui présenter tout le catalogue",
+      "Refuser le dépôt tant qu'il n'écoute pas une offre"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : tu rates l'occasion d'un bon accueil.",
+      "Oui : le service d'abord, la conversation ensuite.",
+      "Non : sans besoin connu, c'est de la vente forcée.",
+      "Non : c'est inacceptable."
+    ]
+  },
+  {
+    "id": "methode-18",
+    "module": "methode",
+    "question": "Pourquoi ne recommander qu'UN produit à la fois ?",
+    "choix": [
+      "Parce que le système ne permet qu'un produit",
+      "Pour cacher les autres produits",
+      "Parce que c'est la loi",
+      "Pour que ce soit clair et relié à un besoin précis"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : ce n'est pas une limite technique.",
+      "Non : on ne cache rien. On peut parler du reste ensuite.",
+      "Non : ce n'est pas une règle légale. C'est une bonne pratique.",
+      "Oui : une recommandation claire aide le client à décider."
+    ]
+  },
+  {
+    "id": "methode-19",
+    "module": "methode",
+    "question": "Quelle phrase relie bien la recommandation au besoin ?",
+    "choix": [
+      "« Tout le monde prend le Performance. »",
+      "« Le Performance est en promotion. »",
+      "« Vous m'avez dit faire 40 transactions par mois, donc l'illimité du Performance vous évite des frais. »",
+      "« Le Performance, c'est notre meilleur produit. »"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : pression sociale.",
+      "Non : la promo n'est pas un besoin.",
+      "Oui : le besoin dit par le client, puis le bénéfice.",
+      "Non : « meilleur » pour qui ?"
+    ]
+  },
+  {
+    "id": "methode-20",
+    "module": "methode",
+    "question": "Quand faut-il référer un client à un collègue ?",
+    "choix": [
+      "Jamais, pour garder la vente",
+      "Toujours, pour aller plus vite",
+      "Seulement s'il se fâche",
+      "Quand son besoin dépasse ton rôle : hypothèque, placements, situation complexe"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : garder un client qu'on ne peut pas bien servir, c'est un mauvais service.",
+      "Non : tu dois servir ce qui est dans ton rôle.",
+      "Non : on réfère selon le besoin.",
+      "Oui : c'est l'étape 8. Le bon expert au bon moment."
+    ]
+  },
+  {
+    "id": "methode-21",
+    "module": "methode",
+    "question": "Le client a dit oui. Quelle est la prochaine bonne action ?",
+    "choix": [
+      "Résumer ce qui est ouvert, les frais et la date de fin des offres, puis prévoir un suivi",
+      "Lui proposer trois autres produits",
+      "Le remercier et oublier",
+      "Ajouter une assurance « au cas où »"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : clarté et suivi.",
+      "Non : pas de vente en rafale sans besoin.",
+      "Non : le suivi fait partie de la méthode.",
+      "Non : jamais sans consentement."
+    ]
+  },
+  {
+    "id": "besoins-01",
+    "module": "besoins",
+    "question": "Laquelle est une question ouverte ?",
+    "choix": [
+      "« C'est bien ça ? »",
+      "« Voulez-vous le Performance ? »",
+      "« Avez-vous une carte de crédit ? »",
+      "« Comment utilisez-vous votre compte au quotidien ? »"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : fermée.",
+      "Non : fermée et orientée vers une vente.",
+      "Non : on répond par oui ou non.",
+      "Oui : elle invite le client à raconter."
+    ]
+  },
+  {
+    "id": "besoins-02",
+    "module": "besoins",
+    "question": "Pourquoi les questions ouvertes sont-elles si importantes ?",
+    "choix": [
+      "Elles font parler le client et révèlent ses vrais besoins",
+      "Elles font durer la rencontre",
+      "Elles impressionnent le client",
+      "Elles évitent de parler des frais"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : plus le client parle, mieux tu le comprends.",
+      "Non : le but n'est pas la durée.",
+      "Non : le but est de comprendre.",
+      "Non : les frais sont toujours expliqués."
+    ]
+  },
+  {
+    "id": "besoins-03",
+    "module": "besoins",
+    "question": "Quelle question aide à choisir entre une carte à taux bas et une carte à récompenses ?",
+    "choix": [
+      "« Aimez-vous les points ? »",
+      "« Voulez-vous la meilleure carte ? »",
+      "« Quelle couleur de carte préférez-vous ? »",
+      "« Comment payez-vous votre carte chaque mois : en entier ou une partie ? »"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : tout le monde aime les points. Ça ne révèle pas le vrai besoin.",
+      "Non : « meilleure » ne veut rien dire sans contexte.",
+      "Non : sans lien avec le besoin.",
+      "Oui : s'il garde un solde, le taux compte plus."
+    ]
+  },
+  {
+    "id": "besoins-04",
+    "module": "besoins",
+    "question": "Quelle question aide à choisir un forfait bancaire ?",
+    "choix": [
+      "« Combien de transactions faites-vous environ par mois ? »",
+      "« Quel est votre restaurant préféré ? »",
+      "« Connaissez-vous nos forfaits ? »",
+      "« Voulez-vous payer moins ? »"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : le nombre de transactions guide le choix.",
+      "Non : sans lien direct.",
+      "Non : ça ne révèle rien sur le besoin.",
+      "Non : la réponse est évidente."
+    ]
+  },
+  {
+    "id": "besoins-05",
+    "module": "besoins",
+    "question": "Un client dit : « Je voyage beaucoup pour le travail. » Quelle bonne question de suivi ?",
+    "choix": [
+      "« Votre employeur paie ? Alors pas besoin de carte. »",
+      "« C'est cool. Autre chose ? »",
+      "« Alors vous voulez l'Ascend ? »",
+      "« Parlez-moi de vos voyages : où, combien de fois, et comment payez-vous sur place ? »"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : tu conclus sans écouter.",
+      "Non : tu passes à côté d'un besoin.",
+      "Non : trop tôt pour recommander.",
+      "Oui : on creuse avant de recommander."
+    ]
+  },
+  {
+    "id": "besoins-06",
+    "module": "besoins",
+    "question": "Une bonne reformulation commence souvent par…",
+    "choix": [
+      "« Si je comprends bien… »",
+      "« Vous avez tort… »",
+      "« Signez ici… »",
+      "« Moi je pense que… »"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : le client confirme ou corrige.",
+      "Non : ça braque le client.",
+      "Non : rien à voir.",
+      "Non : c'est ton opinion, pas une reformulation."
+    ]
+  },
+  {
+    "id": "besoins-07",
+    "module": "besoins",
+    "question": "Le client dit « Je trouve les frais bancaires chers. » Quelle est la meilleure réponse ?",
+    "choix": [
+      "« Tout le monde paie des frais. »",
+      "« Prenez le Privilège, c'est mieux. »",
+      "« Ce n'est pas mon problème. »",
+      "« Je comprends. Qu'est-ce que vous payez en ce moment, et pour quels services ? »"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : ça ferme la conversation.",
+      "Non : un forfait plus cher ne répond pas à son souci.",
+      "Non : c'est irrespectueux.",
+      "Oui : tu comprends avant de proposer, peut-être un forfait moins cher."
+    ]
+  },
+  {
+    "id": "besoins-08",
+    "module": "besoins",
+    "question": "Pourquoi demander le projet du client à 1 à 3 ans ?",
+    "choix": [
+      "Pour vendre une hypothèque à tout prix",
+      "Pour repérer des besoins futurs : maison, études, retraite",
+      "Pour remplir le temps",
+      "Ce n'est pas utile"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : on écoute, on ne force pas.",
+      "Oui : un projet futur peut demander une référence à un collègue.",
+      "Non : c'est une question utile.",
+      "Non : c'est très utile."
+    ]
+  },
+  {
+    "id": "besoins-09",
+    "module": "besoins",
+    "question": "Quel signal indique qu'un client est peut-être en difficulté financière ?",
+    "choix": [
+      "Il a un compte d'épargne",
+      "Il pose des questions",
+      "Il garde un solde sur ses cartes et dit avoir du mal à boucler le mois",
+      "Il dépose un chèque"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : c'est plutôt positif.",
+      "Non : c'est normal.",
+      "Oui : il faut alors recommander avec prudence, comme un taux bas, et ne pas ajouter de dettes.",
+      "Non : ce n'est pas un signal."
+    ]
+  },
+  {
+    "id": "besoins-10",
+    "module": "besoins",
+    "question": "Qu'est-ce que l'écoute active ?",
+    "choix": [
+      "Hocher la tête sans écouter",
+      "Prendre des notes sans regarder le client",
+      "Attendre son tour pour parler",
+      "Être attentif, poser des questions de suivi et reformuler"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : le client le sent.",
+      "Non : le contact visuel compte.",
+      "Non : c'est attendre, pas écouter.",
+      "Oui : le client se sent compris."
+    ]
+  },
+  {
+    "id": "besoins-11",
+    "module": "besoins",
+    "question": "Le client parle de sa fille qui commence l'université. Quelle bonne question poser ?",
+    "choix": [
+      "« Elle doit venir seule. »",
+      "« Est-ce qu'elle a déjà un compte ? Comment comptez-vous l'aider pour ses dépenses ? »",
+      "« Ouvrons-lui une carte World Elite. »",
+      "« Ce n'est pas mon dossier. »"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : on peut d'abord informer le parent.",
+      "Oui : tu découvres un besoin réel, comme un compte étudiant sans frais.",
+      "Non : pas approprié : revenu exigé et frais.",
+      "Non : c'est une occasion d'aider."
+    ]
+  },
+  {
+    "id": "besoins-12",
+    "module": "besoins",
+    "question": "Combien de questions faut-il poser avant de recommander ?",
+    "choix": [
+      "Vingt, toujours",
+      "Aucune, le système sait déjà",
+      "Une seule",
+      "Assez pour comprendre la situation et le besoin"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : il faut rester naturel.",
+      "Non : le système ne connaît pas ses projets.",
+      "Non : souvent insuffisant.",
+      "Oui : la qualité compte plus que le nombre."
+    ]
+  },
+  {
+    "id": "besoins-13",
+    "module": "besoins",
+    "question": "Quelle question découvre les habitudes de dépenses ?",
+    "choix": [
+      "« Dans quoi dépensez-vous le plus chaque mois ? »",
+      "« Voulez-vous des remises ? »",
+      "« Payez-vous en argent comptant ? Oui ou non. »",
+      "« Êtes-vous riche ? »"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : elle oriente vers la bonne carte.",
+      "Non : tout le monde dira oui.",
+      "Non : question fermée.",
+      "Non : inapproprié."
+    ]
+  },
+  {
+    "id": "besoins-14",
+    "module": "besoins",
+    "question": "Le client dit : « Je ne sais pas trop ce dont j'ai besoin. » Que faire ?",
+    "choix": [
+      "Poser des questions simples sur son quotidien et ses projets",
+      "Lui ouvrir le forfait le plus populaire",
+      "Lui donner une brochure et le laisser partir",
+      "Lui dire de revenir quand il saura"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : tu l'aides à clarifier.",
+      "Non : populaire ne veut pas dire approprié.",
+      "Non : tu peux l'aider maintenant.",
+      "Non : c'est ton rôle de l'aider."
+    ]
+  },
+  {
+    "id": "besoins-15",
+    "module": "besoins",
+    "question": "Pourquoi est-il utile de demander comment le client est arrivé chez BMO ?",
+    "choix": [
+      "Ce n'est pas utile",
+      "Pour remplir un formulaire",
+      "Pour critiquer sa banque précédente",
+      "Pour comprendre ses attentes et ce qui compte pour lui"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : c'est utile.",
+      "Non : c'est une vraie question.",
+      "Non : on ne critique jamais un concurrent.",
+      "Oui : ses raisons révèlent ses priorités."
+    ]
+  },
+  {
+    "id": "besoins-16",
+    "module": "besoins",
+    "question": "Un client est un nouvel arrivant. Quelle question est pertinente ?",
+    "choix": [
+      "« Depuis quand êtes-vous au Canada, et quels sont vos projets ici ? »",
+      "« Avez-vous un historique de crédit au Canada ? Non ? Alors pas de carte. »",
+      "« Pourquoi êtes-vous venu ? »",
+      "« Parlez-vous français ? Sinon revenez. »"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : l'offre nouveaux arrivants dépend de la date d'arrivée, et ses projets guident la suite.",
+      "Non : il existe des options pour bâtir son crédit.",
+      "Non : trop personnel, sans lien avec le besoin.",
+      "Non : inacceptable."
+    ]
+  },
+  {
+    "id": "besoins-17",
+    "module": "besoins",
+    "question": "Quel est le piège quand le client mentionne un produit précis vu en publicité ?",
+    "choix": [
+      "L'ouvrir sans vérifier qu'il lui convient",
+      "Lui demander ce qui l'attire dans ce produit",
+      "Comparer avec ses habitudes",
+      "Lui expliquer les frais"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : c'est le piège. Il faut d'abord vérifier que le produit est approprié.",
+      "Non : c'est une bonne pratique.",
+      "Non : c'est une bonne pratique.",
+      "Non : c'est une bonne pratique."
+    ]
+  },
+  {
+    "id": "besoins-18",
+    "module": "besoins",
+    "question": "Le silence pendant une conversation, c'est…",
+    "choix": [
+      "Un signe que le client veut partir",
+      "Le moment de parler d'une promo",
+      "À éviter à tout prix",
+      "Normal : ça laisse le client réfléchir et continuer"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : pas forcément.",
+      "Non : on ne comble pas le vide avec une vente.",
+      "Non : le silence est utile.",
+      "Oui : un court silence aide souvent le client à en dire plus."
+    ]
+  },
+  {
+    "id": "besoins-19",
+    "module": "besoins",
+    "question": "Une bonne question pour savoir si le client épargne ?",
+    "choix": [
+      "« Voulez-vous un CELI ? »",
+      "« Êtes-vous dépensier ? »",
+      "« Avez-vous 6 000 $ ? »",
+      "« Qu'est-ce que vous faites avec l'argent qui reste à la fin du mois ? »"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : fermée et orientée vers un produit.",
+      "Non : ça juge le client.",
+      "Non : trop direct et orienté.",
+      "Oui : ouverte et sans jugement."
+    ]
+  },
+  {
+    "id": "besoins-20",
+    "module": "besoins",
+    "question": "Après avoir écouté, quelle est la bonne suite ?",
+    "choix": [
+      "Terminer sans recommandation, même s'il y a un besoin",
+      "Parler de toi",
+      "Reformuler, puis recommander en reliant au besoin",
+      "Proposer tous les produits"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : s'il y a un besoin, on l'aide.",
+      "Non : la rencontre porte sur le client.",
+      "Oui : c'est l'enchaînement de la méthode.",
+      "Non : trop de choix."
+    ]
+  },
+  {
+    "id": "besoins-21",
+    "module": "besoins",
+    "question": "Le client dit : « Je ne fais pas confiance aux banques. » Quelle réponse ?",
+    "choix": [
+      "« Vous avez tort. »",
+      "« Je comprends. Qu'est-ce qui s'est passé pour que vous ressentiez ça ? »",
+      "« On est différents, faites-moi confiance. »",
+      "« Alors pourquoi êtes-vous ici ? »"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : ça braque le client.",
+      "Oui : tu écoutes avant de répondre.",
+      "Non : la confiance se gagne, elle ne se réclame pas.",
+      "Non : agressif."
+    ]
+  },
+  {
+    "id": "objections-01",
+    "module": "objections",
+    "question": "Le client dit : « C'est trop cher. » Quelle est la meilleure première réaction ?",
+    "choix": [
+      "« Ce n'est pas cher du tout. »",
+      "« Je comprends. Par rapport à quoi trouvez-vous que c'est cher ? »",
+      "« Je peux vous faire un prix spécial » (sans en avoir le droit)",
+      "« D'accord, au revoir. »"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : tu contredis le client.",
+      "Oui : tu comprends l'objection avant de répondre.",
+      "Non : promettre ce que tu ne peux pas offrir est trompeur.",
+      "Non : tu abandonnes sans comprendre."
+    ]
+  },
+  {
+    "id": "objections-02",
+    "module": "objections",
+    "question": "« Je suis déjà chez Desjardins. » Quelle réponse est la plus professionnelle ?",
+    "choix": [
+      "« Desjardins, c'est mauvais. »",
+      "« C'est une bonne institution. Qu'est-ce qui fonctionne bien pour vous là-bas ? »",
+      "« Vous devez tout transférer chez nous. »",
+      "« Alors je ne peux rien pour vous. »"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : on ne critique jamais un concurrent.",
+      "Oui : on respecte le concurrent et on découvre les besoins non comblés.",
+      "Non : c'est de la pression.",
+      "Non : il y a peut-être un besoin."
+    ]
+  },
+  {
+    "id": "objections-03",
+    "module": "objections",
+    "question": "« Je vais y penser. » Que faire ?",
+    "choix": [
+      "Respecter, demander ce qui le fait hésiter et proposer un suivi",
+      "Insister pour qu'il signe tout de suite",
+      "Lui dire que l'offre expire dans 5 minutes",
+      "Ignorer et passer au client suivant sans suivi"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : on comprend le doute et on laisse le temps.",
+      "Non : c'est de la pression indue.",
+      "Non : une fausse urgence est une pression indue.",
+      "Non : un suivi est utile si le client est d'accord."
+    ]
+  },
+  {
+    "id": "objections-04",
+    "module": "objections",
+    "question": "« Je n'ai pas besoin d'une carte. » Quelle est la bonne réaction ?",
+    "choix": [
+      "Le relancer trois fois",
+      "Lui ouvrir une carte sans frais « au cas où »",
+      "« Tout le monde a besoin d'une carte. »",
+      "« D'accord. Comment payez-vous vos achats en ligne en ce moment ? »"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : insister est interdit.",
+      "Non : rien sans consentement exprès.",
+      "Non : c'est faux et ça fait pression.",
+      "Oui : une question honnête. Si vraiment il n'en a pas besoin, on respecte."
+    ]
+  },
+  {
+    "id": "objections-05",
+    "module": "objections",
+    "question": "« Mon conjoint s'occupe des finances. » Que proposer ?",
+    "choix": [
+      "« Alors je ne peux rien faire. »",
+      "« Votre conjoint n'a pas à savoir. »",
+      "« Vous pouvez décider seul(e), signez. »",
+      "« Voulez-vous qu'on prenne un rendez-vous ensemble ? »"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : tu peux proposer un rendez-vous.",
+      "Non : inapproprié.",
+      "Non : ça ignore son souhait.",
+      "Oui : tu respectes leur fonctionnement et proposes une solution."
+    ]
+  },
+  {
+    "id": "objections-06",
+    "module": "objections",
+    "question": "Qu'est-ce qu'une objection, souvent ?",
+    "choix": [
+      "Une raison d'insister",
+      "Une attaque personnelle",
+      "Un refus définitif",
+      "Une question ou une inquiétude cachée"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : on n'insiste jamais.",
+      "Non : ce n'est pas personnel.",
+      "Non : pas toujours. Un non clair, par contre, se respecte.",
+      "Oui : comprendre l'inquiétude permet d'y répondre."
+    ]
+  },
+  {
+    "id": "objections-07",
+    "module": "objections",
+    "question": "Après avoir répondu à une objection, on…",
+    "choix": [
+      "Termine la rencontre",
+      "Change de produit pour un plus cher",
+      "Répète la même offre",
+      "Pose une question pour relancer la conversation"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : pas forcément.",
+      "Non : sans raison, c'est inapproprié.",
+      "Non : ce n'est pas utile.",
+      "Oui : la question remet le client au centre."
+    ]
+  },
+  {
+    "id": "objections-08",
+    "module": "objections",
+    "question": "Le client dit « Non, merci » clairement après ta réponse à son objection. Que faire ?",
+    "choix": [
+      "Lui dire qu'il regrettera",
+      "Demander au gestionnaire de le convaincre",
+      "Trouver une autre objection à contrer",
+      "Respecter et rester disponible"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : c'est de la pression indue.",
+      "Non : c'est de la pression.",
+      "Non : piège ! C'est insister.",
+      "Oui : un non clair se respecte."
+    ]
+  },
+  {
+    "id": "objections-09",
+    "module": "objections",
+    "question": "« Les frais de 17,95 $, c'est trop. » Quelle réponse honnête ?",
+    "choix": [
+      "Dire que tout le monde paie sans se plaindre",
+      "Changer de sujet",
+      "Expliquer comment les éviter avec le solde minimum, ou proposer un forfait plus adapté",
+      "Dire que les frais ne sont jamais facturés"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : ça ne répond pas.",
+      "Non : l'objection reste sans réponse.",
+      "Oui : transparence et solution adaptée.",
+      "Non : c'est faux et trompeur."
+    ]
+  },
+  {
+    "id": "objections-10",
+    "module": "objections",
+    "question": "« J'ai eu une mauvaise expérience avec BMO. » Quelle réponse ?",
+    "choix": [
+      "« Ce n'était sûrement pas votre faute… ou peut-être que oui. »",
+      "« Ce n'était pas moi. »",
+      "« Je suis désolé(e). Racontez-moi ce qui s'est passé. »",
+      "« Oublions ça. »"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : maladroit et accusateur.",
+      "Non : défensif.",
+      "Oui : écouter, reconnaître, puis voir comment aider.",
+      "Non : tu ignores son ressenti."
+    ]
+  },
+  {
+    "id": "objections-11",
+    "module": "objections",
+    "question": "« Je n'ai pas le temps. » Quelle est la meilleure option ?",
+    "choix": [
+      "Parler très vite",
+      "Lui donner toutes les brochures",
+      "Proposer un rendez-vous ou un rappel au moment qui lui convient",
+      "Le retenir quand même"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : il ne comprendra rien.",
+      "Non : peu utile.",
+      "Oui : respect du temps et suivi.",
+      "Non : irrespectueux."
+    ]
+  },
+  {
+    "id": "objections-12",
+    "module": "objections",
+    "question": "« Une autre banque m'offre une prime plus grosse. » Que faire ?",
+    "choix": [
+      "Promettre une prime plus grosse sans vérifier",
+      "Critiquer l'autre banque",
+      "Reconnaître, puis comparer l'ensemble : frais, services, besoins",
+      "Dire que c'est faux"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : promesse non vérifiée.",
+      "Non : on ne critique pas.",
+      "Oui : on regarde la valeur totale pour le client.",
+      "Non : tu ne le sais pas."
+    ]
+  },
+  {
+    "id": "objections-13",
+    "module": "objections",
+    "question": "Une objection doit être traitée…",
+    "choix": [
+      "Honnêtement et sans insister",
+      "En insistant jusqu'au oui",
+      "En ignorant le client",
+      "En promettant ce qui n'existe pas"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : c'est la règle.",
+      "Non : interdit.",
+      "Non : mauvais service.",
+      "Non : trompeur."
+    ]
+  },
+  {
+    "id": "objections-14",
+    "module": "objections",
+    "question": "« Je ne veux pas de dettes. » Le client refuse une carte de crédit. Quelle réponse est appropriée ?",
+    "choix": [
+      "« Une carte, ce n'est pas une dette. »",
+      "« C'est une bonne prudence. Payer le solde au complet chaque mois évite les intérêts. Voulez-vous en parler, ou préférez-vous rester au débit ? »",
+      "« Vous devez bâtir votre crédit, signez. »",
+      "« Vous avez tort d'avoir peur. »"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : c'est trompeur, un solde impayé est une dette.",
+      "Oui : tu informes et tu laisses le choix.",
+      "Non : pression.",
+      "Non : jugement."
+    ]
+  },
+  {
+    "id": "objections-15",
+    "module": "objections",
+    "question": "« Je dois en parler à mon père d'abord. » Que faire ?",
+    "choix": [
+      "Lui donner l'information claire et proposer un suivi",
+      "Lui dire qu'il est assez vieux pour décider",
+      "Insister sur l'offre du jour",
+      "Refuser de lui donner de l'information"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : respecte sa démarche.",
+      "Non : ça manque de respect.",
+      "Non : pression.",
+      "Non : il a droit à l'information."
+    ]
+  },
+  {
+    "id": "objections-16",
+    "module": "objections",
+    "question": "Quelle réponse à « C'est trop cher » est trompeuse ?",
+    "choix": [
+      "« Il n'y a aucuns frais. » (alors qu'il y en a après 1 an)",
+      "« Voici comment éviter ces frais. »",
+      "« Ça coûte 12,95 $ par mois, ou 0 $ si vous gardez 3 000 $ chaque jour. »",
+      "« Comparons avec ce que vous payez maintenant. »"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : c'est cacher des frais. Interdit.",
+      "Non : c'est honnête.",
+      "Non : c'est honnête.",
+      "Non : c'est utile."
+    ]
+  },
+  {
+    "id": "objections-17",
+    "module": "objections",
+    "question": "« Je vais voir sur Internet. » Quelle réponse ?",
+    "choix": [
+      "« Si vous partez, l'offre est perdue. »",
+      "« Je vous l'ouvre maintenant pour vous éviter ça. »",
+      "« Internet ment. »",
+      "« Bonne idée. Je vous montre où trouver l'info, et je reste disponible si vous avez des questions. »"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : fausse urgence.",
+      "Non : pas sans consentement.",
+      "Non : faux et méprisant.",
+      "Oui : tu aides et tu restes une ressource."
+    ]
+  },
+  {
+    "id": "objections-18",
+    "module": "objections",
+    "question": "Pourquoi éviter de dire « Oui, mais… » après une objection ?",
+    "choix": [
+      "Ça n'a aucun effet",
+      "Ça efface ce que le client vient de dire",
+      "C'est trop long",
+      "C'est trop poli"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : ça a un effet négatif.",
+      "Oui : préférer « Je comprends, et… » ou une question.",
+      "Non : ce n'est pas le problème.",
+      "Non : ce n'est pas le problème."
+    ]
+  },
+  {
+    "id": "objections-19",
+    "module": "objections",
+    "question": "« J'ai déjà trop de cartes. » Quelle relance est bonne ?",
+    "choix": [
+      "« Je comprends. Est-ce qu'elles vous coûtent des frais ou des intérêts en ce moment ? »",
+      "« Une de plus, ça ne change rien. »",
+      "« Je vous en ouvre une quand même. »",
+      "« Annulez-les toutes et prenez la nôtre. »"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : tu explores. Il y a peut-être un besoin de simplifier ou de réduire les intérêts.",
+      "Non : pas sérieux.",
+      "Non : sans consentement, c'est interdit.",
+      "Non : conseil irresponsable."
+    ]
+  },
+  {
+    "id": "objections-20",
+    "module": "objections",
+    "question": "Le client donne une objection que tu ne sais pas traiter. Que faire ?",
+    "choix": [
+      "Inventer une réponse",
+      "Dire que c'est impossible",
+      "Être honnête, vérifier l'information ou demander à un collègue",
+      "Changer de sujet"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : jamais inventer.",
+      "Non : tu ne le sais pas.",
+      "Oui : l'honnêteté bâtit la confiance.",
+      "Non : l'objection reste."
+    ]
+  },
+  {
+    "id": "references-01",
+    "module": "references",
+    "question": "Un client veut acheter une maison dans un an. Vers qui le diriger ?",
+    "choix": [
+      "Un collègue au hasard",
+      "Personne, tu t'en occupes seul",
+      "Le service des cartes",
+      "Un spécialiste en prêts hypothécaires"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : il faut le bon expert.",
+      "Non : ce n'est pas ton rôle, et le client mérite l'expert.",
+      "Non : sans lien.",
+      "Oui : c'est le bon expert pour ce besoin."
+    ]
+  },
+  {
+    "id": "references-02",
+    "module": "references",
+    "question": "Une cliente veut investir pour sa retraite. Vers qui la diriger ?",
+    "choix": [
+      "Le spécialiste hypothécaire",
+      "Personne, on lui ouvre une carte",
+      "Personne : un compte d'épargne suffit pour tous",
+      "Un conseiller en placements"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : mauvais expert.",
+      "Non : sans lien.",
+      "Non : tu ne peux pas décider ça pour elle.",
+      "Oui : il pourra évaluer son profil et ses objectifs."
+    ]
+  },
+  {
+    "id": "references-03",
+    "module": "references",
+    "question": "Comment présenter une référence à un collègue ?",
+    "choix": [
+      "Expliquer pourquoi ce collègue peut l'aider, et faire le lien directement",
+      "« Appelez le service, ils vont vous aider. »",
+      "Donner un numéro sans explication",
+      "Ne rien dire"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : une présentation personnalisée rassure le client.",
+      "Non : trop vague.",
+      "Non : le client se sent abandonné.",
+      "Non : tu rates l'occasion d'aider."
+    ]
+  },
+  {
+    "id": "references-04",
+    "module": "references",
+    "question": "Pourquoi référer n'est pas « perdre une vente » ?",
+    "choix": [
+      "C'est une perte, en fait",
+      "Parce que c'est obligatoire pour tout",
+      "Parce qu'on n'est pas évalué",
+      "Le client est mieux servi, te fait confiance et revient"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : c'est un gain.",
+      "Non : seulement au besoin.",
+      "Non : ce n'est pas la raison.",
+      "Oui : bien référer fait aussi connaître ton nom dans l'équipe."
+    ]
+  },
+  {
+    "id": "references-05",
+    "module": "references",
+    "question": "Un client parle d'héritage et de gros montants à faire fructifier. Que faire ?",
+    "choix": [
+      "Lui dire de tout garder dans son compte de chèques",
+      "Lui conseiller une action en bourse",
+      "Lui ouvrir un compte d'épargne et terminer",
+      "Le référer à un conseiller en placements ou en gestion de patrimoine"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : ce n'est pas un conseil adapté.",
+      "Non : tu n'as pas le droit de donner ce conseil.",
+      "Non : son besoin est plus complexe.",
+      "Oui : c'est hors de ton rôle, et un expert est nécessaire."
+    ]
+  },
+  {
+    "id": "references-06",
+    "module": "references",
+    "question": "Une entrepreneuse veut un compte pour sa petite entreprise. Que faire ?",
+    "choix": [
+      "Lui dire que ce n'est pas possible",
+      "Lui ouvrir un compte personnel pour l'entreprise",
+      "L'ignorer",
+      "La diriger vers un conseiller aux entreprises"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : c'est possible, avec le bon collègue.",
+      "Non : mélanger le personnel et l'entreprise n'est pas approprié.",
+      "Non : mauvais service.",
+      "Oui : les besoins d'entreprise ont leurs propres produits."
+    ]
+  },
+  {
+    "id": "references-07",
+    "module": "references",
+    "question": "Avant de référer, que faut-il faire ?",
+    "choix": [
+      "Lui promettre le meilleur taux",
+      "Rien : on transfère son dossier sans lui dire",
+      "Obtenir l'accord du client pour être mis en contact",
+      "Donner ses informations à tout le monde"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : tu ne peux pas le promettre.",
+      "Non : il faut son accord.",
+      "Oui : le client décide.",
+      "Non : confidentialité."
+    ]
+  },
+  {
+    "id": "references-08",
+    "module": "references",
+    "question": "Un client veut refinancer sa maison pour rembourser ses dettes. Qui peut l'aider ?",
+    "choix": [
+      "Le service des cartes",
+      "Un spécialiste hypothécaire ou un conseiller",
+      "Personne",
+      "Toi, en promettant l'approbation"
+    ],
+    "bonne": 1,
+    "explications": [
+      "Non : mauvais service.",
+      "Oui : situation complexe, il faut le bon expert.",
+      "Non : il a besoin d'aide.",
+      "Non : jamais promettre une approbation."
+    ]
+  },
+  {
+    "id": "references-09",
+    "module": "references",
+    "question": "Que faire après avoir référé un client ?",
+    "choix": [
+      "Rien",
+      "Oublier le client",
+      "Faire un suivi pour savoir si la rencontre l'a aidé",
+      "Appeler le collègue pour réclamer la vente"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : le suivi fait partie de la méthode.",
+      "Non : mauvais service.",
+      "Oui : le suivi complète la référence.",
+      "Non : l'objectif, c'est le client."
+    ]
+  },
+  {
+    "id": "references-10",
+    "module": "references",
+    "question": "Un jeune couple parle d'un REEE pour leur bébé. Qui les aide le mieux ?",
+    "choix": [
+      "Le spécialiste hypothécaire",
+      "Toi, en choisissant les placements à leur place",
+      "Personne, ce n'est pas important",
+      "Un conseiller qui s'occupe de l'épargne et des placements"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : mauvais expert.",
+      "Non : tu ne choisis pas des placements à leur place.",
+      "Non : c'est un vrai projet.",
+      "Oui : il pourra expliquer les options et les subventions."
+    ]
+  },
+  {
+    "id": "references-11",
+    "module": "references",
+    "question": "Quelle phrase illustre une bonne référence ?",
+    "choix": [
+      "« Pour votre projet de maison, Marie, notre spécialiste hypothécaire, peut vous aider. Voulez-vous que je vous prenne rendez-vous ? »",
+      "« Allez voir quelqu'un d'autre. »",
+      "« Je ne sais pas, appelez le 1-800. »",
+      "« Revenez plus tard. »"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : un nom, une raison, un accord, une action.",
+      "Non : froid et flou.",
+      "Non : peu utile.",
+      "Non : aucune aide."
+    ]
+  },
+  {
+    "id": "references-12",
+    "module": "references",
+    "question": "Un client pose une question sur la fiscalité de ses placements. Que faire ?",
+    "choix": [
+      "Improviser une réponse",
+      "Lui dire que ce n'est pas important",
+      "Dire honnêtement que ce n'est pas ton expertise et le référer",
+      "Lui dire de chercher seul"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : un mauvais conseil peut lui coûter cher.",
+      "Non : ça l'est.",
+      "Oui : l'honnêteté et le bon expert.",
+      "Non : tu peux le référer."
+    ]
+  },
+  {
+    "id": "references-13",
+    "module": "references",
+    "question": "Un client victime d'une fraude sur sa carte arrive en panique. Quelle est la priorité ?",
+    "choix": [
+      "Le rassurer et suivre la procédure de fraude de la banque, ou le diriger vers le bon service",
+      "Lui proposer une nouvelle carte haut de gamme",
+      "Le faire attendre",
+      "Lui dire que ce n'est pas grave"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : sécurité et procédure d'abord.",
+      "Non : ce n'est pas le moment.",
+      "Non : c'est urgent.",
+      "Non : c'est grave pour lui."
+    ]
+  },
+  {
+    "id": "references-14",
+    "module": "references",
+    "question": "Quand un client mentionne un changement de vie (mariage, bébé, retraite), c'est…",
+    "choix": [
+      "Un sujet à éviter",
+      "Le moment de vendre trois produits",
+      "Sans importance",
+      "Une occasion d'écouter et peut-être de référer"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : c'est utile.",
+      "Non : on écoute d'abord.",
+      "Non : c'est important.",
+      "Oui : les grands moments créent de nouveaux besoins."
+    ]
+  },
+  {
+    "id": "references-15",
+    "module": "references",
+    "question": "Quelle information transmets-tu au collègue lors d'une référence ?",
+    "choix": [
+      "Des détails personnels en public",
+      "Rien, il devra tout redemander",
+      "Tout son historique, même sans lien",
+      "Seulement ce qui est nécessaire, avec l'accord du client"
+    ],
+    "bonne": 3,
+    "explications": [
+      "Non : confidentialité.",
+      "Non : le client devra tout répéter.",
+      "Non : seulement le nécessaire.",
+      "Oui : confidentialité et efficacité."
+    ]
+  },
+  {
+    "id": "references-16",
+    "module": "references",
+    "question": "Un client âgé veut aider financièrement son petit-fils et semble sous pression d'un proche. Que faire ?",
+    "choix": [
+      "Être attentif, poser des questions avec douceur et suivre la procédure en cas de soupçon d'abus",
+      "Faire la transaction vite",
+      "Ignorer",
+      "Appeler le petit-fils"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : protéger les clients vulnérables fait partie du rôle.",
+      "Non : il y a peut-être un risque d'abus.",
+      "Non : tu as un rôle de vigilance.",
+      "Non : confidentialité."
+    ]
+  },
+  {
+    "id": "references-17",
+    "module": "references",
+    "question": "Pourquoi connaître les noms de tes collègues spécialistes est-il utile ?",
+    "choix": [
+      "Pour faire des références personnalisées et efficaces",
+      "Ce n'est pas utile",
+      "Pour les éviter",
+      "Pour faire leur travail"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : le client est rassuré par un nom précis.",
+      "Non : très utile.",
+      "Non : on travaille en équipe.",
+      "Non : chacun son expertise."
+    ]
+  },
+  {
+    "id": "references-18",
+    "module": "references",
+    "question": "Un client hésite entre rembourser ses dettes et épargner. Quelle approche est la bonne ?",
+    "choix": [
+      "L'écouter, puis le référer à un conseiller s'il veut un plan",
+      "Lui dire que ça n'a pas d'importance",
+      "Lui dire quoi faire sans analyse",
+      "Lui ouvrir une carte de plus"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : un plan demande une vraie analyse.",
+      "Non : c'est important.",
+      "Non : un conseil sans analyse est risqué.",
+      "Non : ce n'est pas approprié."
+    ]
+  },
+  {
+    "id": "references-19",
+    "module": "references",
+    "question": "Le spécialiste hypothécaire est occupé aujourd'hui. Que faire ?",
+    "choix": [
+      "Dire au client de revenir un jour",
+      "Abandonner",
+      "Prendre un rendez-vous avec l'accord du client et confirmer par écrit",
+      "Donner toi-même un taux garanti"
+    ],
+    "bonne": 2,
+    "explications": [
+      "Non : trop vague.",
+      "Non : mauvais service.",
+      "Oui : un rendez-vous précis, c'est du bon service.",
+      "Non : tu ne peux pas garantir un taux."
+    ]
+  },
+  {
+    "id": "references-20",
+    "module": "references",
+    "question": "Que signifie « référence de qualité » ?",
+    "choix": [
+      "Le bon besoin, le bon expert, au bon moment, avec l'accord du client",
+      "Référer pour se débarrasser d'un client",
+      "Le plus de références possible",
+      "Référer tout le monde au même collègue"
+    ],
+    "bonne": 0,
+    "explications": [
+      "Oui : c'est la définition.",
+      "Non : jamais.",
+      "Non : la quantité ne compte pas sans besoin.",
+      "Non : chaque besoin a son expert."
+    ]
+  }
+]

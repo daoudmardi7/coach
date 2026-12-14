@@ -1,0 +1,82 @@
+{
+  "verifie_le": "13 décembre 2026",
+  "modules": [
+    { "id": "forfaits", "nom": "Forfaits bancaires", "icone": "🏦", "description": "Les 4 programmes, les soldes minimums, les changements de 2027 et les offres par profil." },
+    { "id": "cartes", "nom": "Cartes de crédit", "icone": "💳", "description": "Remises, points, taux bas : quelle carte pour quel client." },
+    { "id": "conformite", "nom": "Conformité", "icone": "🛡️", "description": "Le Cadre de protection des consommateurs et ce qu'il ne faut jamais faire." },
+    { "id": "methode", "nom": "Méthode de conversation", "icone": "🧭", "description": "Les 9 étapes d'une rencontre réussie." },
+    { "id": "besoins", "nom": "Découverte des besoins", "icone": "🔎", "description": "Questions ouvertes, écoute et reformulation." },
+    { "id": "objections", "nom": "Objections", "icone": "💬", "description": "Répondre honnêtement, sans insister." },
+    { "id": "references", "nom": "Références", "icone": "🤝", "description": "Quand diriger le client vers un collègue." }
+  ],
+  "methode": [
+    { "titre": "Accueil chaleureux", "detail": "Regarder le client, sourire, utiliser son nom. Il doit se sentir attendu, pas pressé." },
+    { "titre": "Questions ouvertes", "detail": "Des questions qui commencent par « comment », « qu'est-ce que », « parlez-moi de ». Le client parle plus que toi." },
+    { "titre": "Écoute et reformulation", "detail": "Redire en tes mots ce que tu as compris : « Si je comprends bien, vous voulez… ». Le client confirme ou corrige." },
+    { "titre": "Recommandation reliée à un besoin", "detail": "Recommander UN produit, en le reliant à ce que le client a dit : « Vous m'avez dit que… donc… »." },
+    { "titre": "Frais et conditions expliqués clairement", "detail": "Le prix, quand les frais commencent, comment les éviter. Rien de caché, rien de flou." },
+    { "titre": "Réponse aux objections, sans insister", "detail": "Écouter l'objection, répondre honnêtement, poser une question. Un « non » clair est respecté." },
+    { "titre": "Demande d'accord claire", "detail": "« Est-ce que vous souhaitez l'ouvrir aujourd'hui ? » Le consentement doit être exprès, jamais supposé." },
+    { "titre": "Référence à un collègue au besoin", "detail": "Hypothèque, placements, situation complexe : présenter le bon collègue et expliquer pourquoi." },
+    { "titre": "Suivi", "detail": "Rappeler, vérifier que tout fonctionne, répondre aux questions. C'est là que la confiance se construit." }
+  ],
+  "jamais": [
+    "Promettre qu'une demande de crédit sera approuvée.",
+    "Cacher ou minimiser des frais, ou ne pas dire quand ils commencent.",
+    "Insister après un « non » clair.",
+    "Ajouter un produit au dossier d'un client sans son accord exprès.",
+    "Exiger un produit pour en accorder un autre (vente liée avec coercition).",
+    "Profiter de l'âge, du stress, de la langue ou de l'inexpérience d'un client.",
+    "Entrer des informations de vrais clients dans cette appli."
+  ],
+  "cadre": {
+    "titre": "Le Cadre de protection des consommateurs",
+    "points": [
+      "En vigueur depuis le 30 juin 2022, dans la Loi sur les banques. Il est surveillé par l'ACFC (Agence de la consommation en matière financière du Canada).",
+      "Offrir seulement des produits APPROPRIÉS à la situation et aux besoins financiers du client.",
+      "Obtenir le CONSENTEMENT EXPRÈS du client : un oui clair, pas un silence ni une case cochée d'avance.",
+      "Ne jamais exercer de pression indue ni profiter du client.",
+      "Interdit : la vente liée avec coercition, c'est-à-dire exiger un produit pour en accorder un autre.",
+      "Donner l'information sur les frais de façon claire, simple et pas trompeuse."
+    ]
+  },
+  "cas_acfc": {
+    "titre": "Pénalité de 4 millions de dollars imposée à BMO par l'ACFC",
+    "resume": "L'ACFC a émis l'avis de violation le 31 mars 2025. BMO a payé 4 M$ le 22 avril 2025, et la décision a été rendue publique le 2 février 2026. Pendant des années, des frais mensuels ont été facturés à des clients qui devaient en être exemptés (nouveaux arrivants, étudiants en médecine et en dentisterie, clients autochtones, une promotion hypothécaire). De plus, il n'était pas clairement indiqué à quel moment les frais allaient commencer. Environ 101 000 clients ont été touchés. Plus de 500 plaintes avaient été reçues.",
+    "lecon": "Toujours expliquer clairement les frais : combien, QUAND ils commencent (par exemple à la fin d'une exemption) et COMMENT les éviter. Noter la date de fin d'une offre et faire un suivi avant qu'elle arrive."
+  },
+  "conseils": [
+    "Le meilleur vendeur pose les meilleures questions.",
+    "Recommande ce qui convient vraiment. Un client bien servi revient — et parle de toi.",
+    "Une objection, c'est souvent une question cachée.",
+    "Dis toujours quand les frais commencent, et comment les éviter.",
+    "Un « non » clair est une réponse complète. Remercie, et laisse la porte ouverte.",
+    "Reformule avant de recommander : « Si je comprends bien… ».",
+    "Si le client garde un solde sur sa carte, le taux compte plus que les récompenses.",
+    "Ne promets jamais une approbation de crédit.",
+    "Le solde minimum se calcule chaque jour : un seul jour sous le seuil, et les frais s'appliquent pour le mois.",
+    "Référer à un collègue, ce n'est pas perdre une vente : c'est gagner la confiance du client.",
+    "Les primes de bienvenue changent souvent : vérifie toujours avant d'en parler.",
+    "Écoute plus que tu ne parles : 70 % le client, 30 % toi.",
+    "Le consentement doit être exprès : un vrai oui, dit clairement.",
+    "Le suivi, c'est là que ton nom devient connu."
+  ],
+  "sources": [
+    { "nom": "BMO — Avis de changements, février 2027 (PDF)", "url": "https://www.bmo.com/pdfs/pricechange2027.pdf" },
+    { "nom": "BMO — Comptes de chèques", "url": "https://www.bmo.com/fr-ca/principal/particuliers/comptes-bancaires/compte-de-cheques/" },
+    { "nom": "BMO — Cartes de crédit", "url": "https://www.bmo.com/fr-ca/principal/particuliers/cartes-de-credit/" },
+    { "nom": "ACFC — Résumé de la procédure no 4 (BMO)", "url": "https://www.canada.ca/en/financial-consumer-agency/services/industry/commissioner-decisions/summary-proceeding-4.html" },
+    { "nom": "ACFC — Cadre de protection des consommateurs", "url": "https://www.canada.ca/fr/agence-consommation-matiere-financiere.html" },
+    { "nom": "MoneySense — Changements BMO février 2027", "url": "https://www.moneysense.ca/news/bmo-fee-changes-feb-2027/" }
+  ],
+  "ecarts": [
+    "Pénalité de l'ACFC : elle a été imposée et payée en 2025. Elle a été rendue publique le 2 février 2026 (et non « imposée en 2026 »).",
+    "AIR MILES : le programme est devenu BMO Récompenses Blue (Blue Rewards) au début de juin 2026. La date exacte de fin des nouvelles demandes (janvier 2026) n'a pas pu être confirmée.",
+    "Programme Plus en 2027 : le solde de 3 500 $ et le passage de 25 à 20 transactions sont confirmés par l'avis de BMO.",
+    "Virement télégraphique sortant à 75 $ : une seule source le confirme. À vérifier dans l'avis de BMO.",
+    "Droit de fermer le compte sans frais dans les 30 jours : l'avis de BMO le prévoit pour les clients qui refusent les changements. À vérifier : la date de départ du délai (1er ou 21 février 2027).",
+    "Programme Pratique (4 $, 12 transactions), Taux préférentiel (29 $, ~13,99 %), eclipse rise et eclipse Visa Infinite : non confirmés en ligne (bmo.com bloque la lecture automatique). À vérifier.",
+    "Nouveaux arrivants : la page de BMO parle de 2 ans sans frais, d'autres sources de 12 mois. À vérifier selon l'offre en vigueur.",
+    "Remises World Elite : le taux de 5 % à l'épicerie est plafonné (environ 500 $ d'achats par mois, selon des sources externes)."
+  ]
+}

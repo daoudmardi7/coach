@@ -1,0 +1,2576 @@
+[
+  {
+    "id": "s01",
+    "titre": "L'étudiante qui ouvre son premier compte",
+    "client": {
+      "nom": "Léa",
+      "age": 19,
+      "revenu": "Emploi à temps partiel, environ 900 $ par mois",
+      "situation": "Commence l'université, vient d'emménager en ville",
+      "habitudes": "Paie avec sa carte de débit, environ 30 achats par mois",
+      "dit": "Je veux juste un compte pour recevoir ma paie, pas trop cher."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Parlez-moi de votre quotidien : vos études, votre travail, comment vous payez vos achats ? »",
+            "points": 25,
+            "retour": "Excellent : une question ouverte qui révèle son statut d'étudiante et ses habitudes."
+          },
+          {
+            "texte": "« Combien gagnez-vous ? »",
+            "points": 10,
+            "retour": "Utile, mais trop direct et fermé pour commencer."
+          },
+          {
+            "texte": "« Voulez-vous notre meilleure carte de crédit ? »",
+            "points": 0,
+            "retour": "Tu vends avant de comprendre."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Un compte avec l'offre étudiante (pas de frais pendant les études et jusqu'à 1 an après)",
+            "points": 25,
+            "retour": "Parfait : approprié et sans frais pour elle."
+          },
+          {
+            "texte": "Le Programme Pratique à 4 $ par mois",
+            "points": 10,
+            "retour": "Acceptable, mais l'offre étudiante lui épargne ces frais."
+          },
+          {
+            "texte": "Le Programme Privilège",
+            "points": 0,
+            "retour": "30,95 $ par mois pour une étudiante : pas approprié."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Comme vous êtes aux études, vous n'aurez pas de frais mensuels pendant vos études et jusqu'à un an après. Je vous noterai la date de fin pour qu'on en reparle avant. »",
+            "points": 25,
+            "retour": "Clair : le bénéfice, la date de fin et le suivi."
+          },
+          {
+            "texte": "« C'est gratuit, ne vous inquiétez pas. »",
+            "points": 10,
+            "retour": "Incomplet : gratuit jusqu'à quand ? C'est la leçon du cas de l'ACFC."
+          },
+          {
+            "texte": "« Prenez ça, tout le monde le prend. »",
+            "points": 0,
+            "retour": "Pression sociale, aucun lien avec son besoin."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Et après mes études, je vais payer combien ? » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Bonne question. Ça dépendra du forfait. On fera le point ensemble avant la fin de l'offre pour choisir le plus adapté. »",
+            "points": 25,
+            "retour": "Honnête, et tu offres un suivi."
+          },
+          {
+            "texte": "« On verra dans le temps. »",
+            "points": 10,
+            "retour": "Évasif : le client veut savoir."
+          },
+          {
+            "texte": "« Rien, c'est gratuit pour toujours. »",
+            "points": 0,
+            "retour": "Faux : c'est cacher des frais."
+          }
+        ]
+      }
+    ],
+    "lecon": "Une offre sans frais a toujours une date de fin. Dis-la, note-la et fais un suivi."
+  },
+  {
+    "id": "s02",
+    "titre": "Le nouvel arrivant qui s'installe",
+    "client": {
+      "nom": "Karim",
+      "age": 34,
+      "revenu": "Ingénieur, 75 000 $ par an",
+      "situation": "Arrivé au Canada il y a 3 semaines avec sa famille",
+      "habitudes": "Pas d'historique de crédit au Canada",
+      "dit": "On vient d'arriver, j'ai besoin d'un compte et je ne connais rien au système ici."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Bienvenue ! Depuis quand êtes-vous arrivés, et quels sont vos projets ici : logement, travail, enfants ? »",
+            "points": 25,
+            "retour": "Parfait : ça révèle l'offre nouveaux arrivants et ses besoins futurs."
+          },
+          {
+            "texte": "« Avez-vous un numéro d'assurance sociale ? »",
+            "points": 10,
+            "retour": "Nécessaire plus tard, mais ça ne découvre pas ses besoins."
+          },
+          {
+            "texte": "« Vous voulez une carte World Elite ? »",
+            "points": 0,
+            "retour": "Pas approprié : on ne connaît rien encore."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Un compte de chèques avec l'offre nouveaux arrivants (2 ans sans frais, à vérifier), puis parler d'une première carte pour bâtir son crédit",
+            "points": 25,
+            "retour": "Approprié et progressif."
+          },
+          {
+            "texte": "Le Programme Plus au plein prix",
+            "points": 10,
+            "retour": "Il paierait des frais alors qu'une offre existe."
+          },
+          {
+            "texte": "Trois cartes de crédit pour bâtir son crédit plus vite",
+            "points": 0,
+            "retour": "Trop de crédit d'un coup : pas approprié."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Comme vous venez d'arriver, vous avez droit à une offre sans frais mensuels pendant deux ans. Je vous dirai aussi exactement quand les frais commenceront. »",
+            "points": 25,
+            "retour": "Clair et transparent."
+          },
+          {
+            "texte": "« C'est gratuit. »",
+            "points": 10,
+            "retour": "Incomplet : il faut la durée."
+          },
+          {
+            "texte": "« Signez ici, c'est standard. »",
+            "points": 0,
+            "retour": "Aucune explication : inacceptable."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Pour la carte de crédit, est-ce que je vais être approuvé ? » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Je ne peux pas le garantir, c'est une décision de crédit. Il existe des options pour les nouveaux arrivants, et je peux vous aider à faire la demande. »",
+            "points": 25,
+            "retour": "Honnête : jamais de promesse d'approbation."
+          },
+          {
+            "texte": "« Probablement, avec votre salaire. »",
+            "points": 10,
+            "retour": "Ça ressemble à une promesse. Évite."
+          },
+          {
+            "texte": "« Oui, c'est garanti. »",
+            "points": 0,
+            "retour": "Interdit : jamais promettre une approbation."
+          }
+        ]
+      }
+    ],
+    "lecon": "Avec un nouvel arrivant : patience, explications simples, l'offre adaptée et jamais de promesse de crédit."
+  },
+  {
+    "id": "s03",
+    "titre": "La famille qui dépense beaucoup à l'épicerie",
+    "client": {
+      "nom": "Sophie",
+      "age": 41,
+      "revenu": "Ménage : 165 000 $ par an",
+      "situation": "Deux enfants, propriétaire",
+      "habitudes": "Épicerie environ 1 200 $ par mois, paie toujours sa carte au complet",
+      "dit": "Je paie tout avec une vieille carte qui ne me rapporte rien."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Dans quoi dépensez-vous le plus chaque mois, et payez-vous votre solde au complet ? »",
+            "points": 25,
+            "retour": "Les deux questions clés pour une carte."
+          },
+          {
+            "texte": "« Aimez-vous les récompenses ? »",
+            "points": 10,
+            "retour": "Tout le monde dit oui : ça ne révèle rien."
+          },
+          {
+            "texte": "« Voulez-vous changer de carte ? Oui ou non ? »",
+            "points": 0,
+            "retour": "Fermée et prématurée."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Mastercard Remises World Elite",
+            "points": 25,
+            "retour": "5 % à l'épicerie (avec plafond), revenu admissible, elle paie son solde : approprié."
+          },
+          {
+            "texte": "Mastercard Taux préférentiel",
+            "points": 10,
+            "retour": "Elle ne garde pas de solde : le taux bas lui sert peu."
+          },
+          {
+            "texte": "Une carte AIR MILES",
+            "points": 0,
+            "retour": "Piège : ce n'est plus offert aux nouveaux clients."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Avec environ 1 200 $ d'épicerie par mois, 5 % de remise, c'est beaucoup d'argent qui revient chaque année. Elle coûte 139 $ par an, gratuite la première année. »",
+            "points": 25,
+            "retour": "Le bénéfice chiffré pour ELLE, et les frais clairement dits."
+          },
+          {
+            "texte": "« C'est notre meilleure carte. »",
+            "points": 10,
+            "retour": "Vague : meilleure pour qui ?"
+          },
+          {
+            "texte": "« Pas de frais ! »",
+            "points": 0,
+            "retour": "Faux après la 1re année."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « 139 $ par année, c'est cher. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Je comprends. Comparons : avec votre épicerie, les remises dépassent largement les frais. Si vous préférez sans frais, la Remises de base donne 3 % à l'épicerie. Qu'est-ce qui vous convient ? »",
+            "points": 25,
+            "retour": "Honnête, chiffré, avec une alternative et le choix."
+          },
+          {
+            "texte": "« Tout le monde paie ça. »",
+            "points": 10,
+            "retour": "Ça ne répond pas."
+          },
+          {
+            "texte": "« Je vous l'ouvre quand même, vous l'annulerez. »",
+            "points": 0,
+            "retour": "Pas de produit sans consentement."
+          }
+        ]
+      }
+    ],
+    "lecon": "Chiffre le bénéfice pour CE client, dis les frais et offre une vraie alternative."
+  },
+  {
+    "id": "s04",
+    "titre": "Le client qui garde un solde sur sa carte",
+    "client": {
+      "nom": "Marc",
+      "age": 38,
+      "revenu": "58 000 $ par an",
+      "situation": "Locataire, un enfant",
+      "habitudes": "Garde environ 4 000 $ de solde sur sa carte depuis un an",
+      "dit": "Je veux une carte avec plus de points."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Comment remboursez-vous votre carte chaque mois : en entier ou une partie ? »",
+            "points": 25,
+            "retour": "La question clé : il garde un solde."
+          },
+          {
+            "texte": "« Quels points préférez-vous ? »",
+            "points": 10,
+            "retour": "Tu suis sa demande sans vérifier son vrai besoin."
+          },
+          {
+            "texte": "« Voulez-vous l'Ascend ? »",
+            "points": 0,
+            "retour": "Tu recommandes avant de comprendre."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Mastercard Taux préférentiel",
+            "points": 25,
+            "retour": "Le taux compte plus que les points quand on garde un solde."
+          },
+          {
+            "texte": "Visa Infinite eclipse",
+            "points": 10,
+            "retour": "Les points ne compensent pas ses intérêts."
+          },
+          {
+            "texte": "Mastercard Ascend World Elite",
+            "points": 0,
+            "retour": "Revenu insuffisant et carte inadaptée."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Vous m'avez dit garder environ 4 000 $ de solde. Avec un taux plus bas, vous payeriez beaucoup moins d'intérêts : c'est plus payant que des points. Elle coûte 29 $ par an, gratuite la 1re année. »",
+            "points": 25,
+            "retour": "Relié à son besoin, frais dits : bravo."
+          },
+          {
+            "texte": "« Les points, c'est une arnaque. »",
+            "points": 10,
+            "retour": "Ça juge et ça n'explique pas."
+          },
+          {
+            "texte": "« Je vous mets les deux cartes. »",
+            "points": 0,
+            "retour": "Plus de crédit n'est pas approprié."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Mais moi, je veux des points. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Je comprends. Je veux juste que vous voyiez le calcul : les intérêts coûtent plus que ce que les points rapportent. Une fois le solde remboursé, une carte à points aura du sens. Qu'en pensez-vous ? »",
+            "points": 25,
+            "retour": "Tu informes, sans imposer."
+          },
+          {
+            "texte": "« Non, vous n'avez pas droit aux points. »",
+            "points": 10,
+            "retour": "Faux et condescendant."
+          },
+          {
+            "texte": "« D'accord, prenons la carte à points. »",
+            "points": 0,
+            "retour": "Tu ne l'as pas informé de ce qui convient."
+          }
+        ]
+      }
+    ],
+    "lecon": "Règle d'or : si le client garde un solde, le taux compte plus que les récompenses."
+  },
+  {
+    "id": "s05",
+    "titre": "Le client fidèle à Desjardins",
+    "client": {
+      "nom": "Jean-François",
+      "age": 45,
+      "revenu": "90 000 $ par an",
+      "situation": "Propriétaire, tous ses comptes chez Desjardins",
+      "habitudes": "Voyage 3 fois par an",
+      "dit": "Je suis déjà chez Desjardins, je ne veux pas changer."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Je comprends. Qu'est-ce qui fonctionne bien pour vous là-bas, et y a-t-il quelque chose qui pourrait être mieux ? »",
+            "points": 25,
+            "retour": "Respect et découverte d'un besoin non comblé."
+          },
+          {
+            "texte": "« Pourquoi Desjardins ? Ils sont moins bons. »",
+            "points": 10,
+            "retour": "Ne jamais critiquer un concurrent."
+          },
+          {
+            "texte": "« Alors je ne peux rien pour vous. »",
+            "points": 0,
+            "retour": "Tu abandonnes trop vite."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "S'il exprime un besoin voyage : Mastercard Ascend World Elite, sans exiger qu'il quitte Desjardins",
+            "points": 25,
+            "retour": "Approprié : un produit pour un besoin réel."
+          },
+          {
+            "texte": "Transférer tous ses comptes chez BMO",
+            "points": 10,
+            "retour": "Il a dit non à ça : respecte."
+          },
+          {
+            "texte": "Un forfait Privilège obligatoire avec la carte",
+            "points": 0,
+            "retour": "Vente liée : interdit."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Vous voyagez trois fois par an. Cette carte donne 5 points par dollar en voyage et des avantages comme des passages en salon d'aéroport. Elle coûte 150 $ par an, gratuite la 1re année. Vous pouvez garder vos comptes où ils sont. »",
+            "points": 25,
+            "retour": "Clair, relié au besoin, sans pression."
+          },
+          {
+            "texte": "« Avec nous, c'est mieux. »",
+            "points": 10,
+            "retour": "Vague."
+          },
+          {
+            "texte": "« Il faut tout transférer pour avoir la carte. »",
+            "points": 0,
+            "retour": "Faux et coercitif."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Je vais y penser. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Bien sûr. Qu'est-ce qui vous fait hésiter ? Je vous donne l'info, et je peux vous rappeler la semaine prochaine si vous voulez. »",
+            "points": 25,
+            "retour": "Respectueux, avec un suivi proposé."
+          },
+          {
+            "texte": "« L'offre se termine aujourd'hui. »",
+            "points": 10,
+            "retour": "Fausse urgence."
+          },
+          {
+            "texte": "« Signez, vous pourrez annuler. »",
+            "points": 0,
+            "retour": "Pas de consentement réel."
+          }
+        ]
+      }
+    ],
+    "lecon": "On ne critique jamais un concurrent. On cherche un besoin réel, sans exiger de transfert."
+  },
+  {
+    "id": "s06",
+    "titre": "La retraitée prudente",
+    "client": {
+      "nom": "Monique",
+      "age": 72,
+      "revenu": "Pension : 38 000 $ par an",
+      "situation": "Veuve, vit seule",
+      "habitudes": "Une dizaine de transactions par mois, garde environ 15 000 $ dans son compte",
+      "dit": "Je paie des frais tous les mois et je ne sais pas pourquoi."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Regardons ensemble. Combien de transactions faites-vous et quel solde gardez-vous habituellement ? »",
+            "points": 25,
+            "retour": "Tu pars de sa situation réelle."
+          },
+          {
+            "texte": "« Voulez-vous une carte de crédit ? »",
+            "points": 10,
+            "retour": "Hors sujet : elle parle de frais."
+          },
+          {
+            "texte": "« C'est normal, tout le monde paie. »",
+            "points": 0,
+            "retour": "Tu ignores sa question."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Vérifier l'offre aînés sans frais ou un forfait dont elle atteint le seuil",
+            "points": 25,
+            "retour": "Approprié : elle ne devrait peut-être rien payer."
+          },
+          {
+            "texte": "Le Privilège avec rabais carte",
+            "points": 10,
+            "retour": "Pas utile pour elle."
+          },
+          {
+            "texte": "Ne rien changer",
+            "points": 0,
+            "retour": "Elle paie peut-être pour rien."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Avec votre solde et vos transactions, vous pourriez ne payer aucuns frais mensuels. Voici pourquoi, et ce qu'il faut garder pour que ça reste à 0 $. »",
+            "points": 25,
+            "retour": "Clair, simple et utile."
+          },
+          {
+            "texte": "« On change tout, faites-moi confiance. »",
+            "points": 10,
+            "retour": "Elle doit comprendre."
+          },
+          {
+            "texte": "« Signez ici et ici. »",
+            "points": 0,
+            "retour": "Aucune explication."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Mon fils s'occupe de ça d'habitude. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Pas de problème. Voulez-vous revenir avec lui ? Je vous donne un résumé écrit d'ici là. »",
+            "points": 25,
+            "retour": "Respect de son fonctionnement."
+          },
+          {
+            "texte": "« Vous pouvez décider seule, signez maintenant. »",
+            "points": 10,
+            "retour": "Pression sur une cliente qui hésite."
+          },
+          {
+            "texte": "« Votre fils n'a pas à savoir. »",
+            "points": 0,
+            "retour": "Inapproprié."
+          }
+        ]
+      }
+    ],
+    "lecon": "Les clients âgés méritent du temps et de la clarté. Jamais de pression."
+  },
+  {
+    "id": "s07",
+    "titre": "Le jeune professionnel qui voyage",
+    "client": {
+      "nom": "Amina",
+      "age": 29,
+      "revenu": "Infirmière, 85 000 $ par an",
+      "situation": "Célibataire, locataire",
+      "habitudes": "Voyage 4 fois par an, paie sa carte au complet, beaucoup de transactions",
+      "dit": "Je retire souvent de l'argent à l'étranger et je paie des frais partout."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Racontez-moi vos voyages : où, combien de fois, comment payez-vous sur place ? »",
+            "points": 25,
+            "retour": "Elle révèle tout ce qu'il faut savoir."
+          },
+          {
+            "texte": "« Avez-vous un CELI ? »",
+            "points": 10,
+            "retour": "Hors sujet pour l'instant."
+          },
+          {
+            "texte": "« Voulez-vous le Privilège ? »",
+            "points": 0,
+            "retour": "Trop tôt."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Programme Privilège (retraits sans frais BMO partout dans le monde) si elle peut garder le solde, ou en comparant le coût",
+            "points": 25,
+            "retour": "Ça répond à son besoin."
+          },
+          {
+            "texte": "Programme Pratique",
+            "points": 10,
+            "retour": "Il ne règle pas ses frais à l'étranger."
+          },
+          {
+            "texte": "Carte Taux préférentiel",
+            "points": 0,
+            "retour": "Elle paie son solde : pas son besoin."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Vous retirez souvent à l'étranger : le Privilège élimine les frais BMO aux guichets partout dans le monde. C'est 30,95 $ par mois, ou 0 $ si vous gardez 6 000 $ chaque jour (7 000 $ dès février 2027). »",
+            "points": 25,
+            "retour": "Bénéfice, frais et seuils futurs : parfait."
+          },
+          {
+            "texte": "« C'est le meilleur forfait. »",
+            "points": 10,
+            "retour": "Vague."
+          },
+          {
+            "texte": "« Sans frais. »",
+            "points": 0,
+            "retour": "Faux sans le solde minimum."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Je ne garde pas 6 000 $ dans mon compte. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« D'accord. Faisons le calcul : vos frais actuels à l'étranger dépassent-ils 30,95 $ par mois ? Sinon, un autre forfait sera plus avantageux. »",
+            "points": 25,
+            "retour": "Honnête : tu compares pour elle."
+          },
+          {
+            "texte": "« Ce n'est pas grave. »",
+            "points": 10,
+            "retour": "Tu ignores le coût réel."
+          },
+          {
+            "texte": "« Déposez votre épargne dans le compte. »",
+            "points": 0,
+            "retour": "Conseil précipité."
+          }
+        ]
+      }
+    ],
+    "lecon": "Mentionner les deux seuils (avant et après février 2027) évite les mauvaises surprises."
+  },
+  {
+    "id": "s08",
+    "titre": "Le client qui veut une carte AIR MILES",
+    "client": {
+      "nom": "Robert",
+      "age": 55,
+      "revenu": "70 000 $ par an",
+      "situation": "Collectionne les AIR MILES depuis 20 ans",
+      "habitudes": "Paie sa carte au complet",
+      "dit": "Je veux votre carte AIR MILES."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Qu'est-ce que vous aimez dans les AIR MILES : les voyages, les produits ? Comment les utilisez-vous ? »",
+            "points": 25,
+            "retour": "Tu comprends le vrai besoin derrière la demande."
+          },
+          {
+            "texte": "« D'accord, je vous l'ouvre. »",
+            "points": 10,
+            "retour": "Piège : ce n'est plus offert."
+          },
+          {
+            "texte": "« Les AIR MILES, c'est fini, au revoir. »",
+            "points": 0,
+            "retour": "Abrupt."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Expliquer que BMO n'offre plus de nouvelles cartes AIR MILES (devenu Blue Rewards), puis présenter l'option qui répond à son usage",
+            "points": 25,
+            "retour": "Honnête et utile."
+          },
+          {
+            "texte": "Ouvrir une carte AIR MILES",
+            "points": 10,
+            "retour": "Impossible : produit plus offert."
+          },
+          {
+            "texte": "Ouvrir une World Elite sans vérifier son revenu",
+            "points": 0,
+            "retour": "Revenu à vérifier d'abord."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Le programme AIR MILES de BMO est devenu BMO Récompenses Blue. Selon ce que vous aimez, je peux vous montrer l'option qui vous rapporterait le plus. »",
+            "points": 25,
+            "retour": "Clair et tourné vers son besoin."
+          },
+          {
+            "texte": "« C'est pareil. »",
+            "points": 10,
+            "retour": "Pas tout à fait : explique."
+          },
+          {
+            "texte": "« Prenez n'importe laquelle. »",
+            "points": 0,
+            "retour": "Pas approprié."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « C'est décevant, je pensais garder mes AIR MILES. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Je comprends. Voulez-vous qu'on regarde ensemble ce que deviennent vos points ? »",
+            "points": 25,
+            "retour": "Empathie et action."
+          },
+          {
+            "texte": "« Ce n'est pas mon problème. »",
+            "points": 10,
+            "retour": "Mauvais service."
+          },
+          {
+            "texte": "« Vous n'aviez qu'à vous informer. »",
+            "points": 0,
+            "retour": "Jugement."
+          }
+        ]
+      }
+    ],
+    "lecon": "Connaître les produits qui ne sont plus offerts évite de fausses promesses."
+  },
+  {
+    "id": "s09",
+    "titre": "La cliente pressée au comptoir",
+    "client": {
+      "nom": "Nadia",
+      "age": 36,
+      "revenu": "60 000 $ par an",
+      "situation": "Mère de deux enfants",
+      "habitudes": "Vient déposer un chèque, regarde sa montre",
+      "dit": "Je suis pressée, je dois aller chercher mes enfants."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "Faire le dépôt avec soin, puis : « Je vois que vous êtes pressée. Voulez-vous qu'on prenne 15 minutes un autre jour pour faire le point ? »",
+            "points": 25,
+            "retour": "Respect du temps et occasion de suivi."
+          },
+          {
+            "texte": "Lui présenter trois produits pendant le dépôt",
+            "points": 10,
+            "retour": "Elle a dit qu'elle était pressée."
+          },
+          {
+            "texte": "Faire le dépôt sans un mot",
+            "points": 0,
+            "retour": "Tu rates l'occasion d'un bon service."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Un rendez-vous de révision de ses besoins, sans produit pour l'instant",
+            "points": 25,
+            "retour": "Approprié : pas de vente forcée."
+          },
+          {
+            "texte": "Une carte de crédit tout de suite",
+            "points": 10,
+            "retour": "Aucun besoin connu."
+          },
+          {
+            "texte": "Le Privilège",
+            "points": 0,
+            "retour": "Aucun besoin connu."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Je pourrais vous montrer comment réduire vos frais ou mieux épargner pour vos enfants. Mardi à midi, ça vous irait ? »",
+            "points": 25,
+            "retour": "Bénéfice concret et rendez-vous précis."
+          },
+          {
+            "texte": "« Il faut absolument qu'on se parle. »",
+            "points": 10,
+            "retour": "Pression."
+          },
+          {
+            "texte": "« Signez ici pour une carte. »",
+            "points": 0,
+            "retour": "Pas de besoin, pas de consentement."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Je ne sais pas si j'aurai le temps. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Pas de souci. Voulez-vous que je vous appelle la semaine prochaine pour trouver un moment ? »",
+            "points": 25,
+            "retour": "Flexible et respectueux."
+          },
+          {
+            "texte": "« Il faut le faire maintenant. »",
+            "points": 10,
+            "retour": "Fausse urgence."
+          },
+          {
+            "texte": "« Tant pis pour vous. »",
+            "points": 0,
+            "retour": "Inacceptable."
+          }
+        ]
+      }
+    ],
+    "lecon": "Respecter le temps du client crée la confiance et de vrais rendez-vous."
+  },
+  {
+    "id": "s10",
+    "titre": "Le couple qui veut acheter une maison",
+    "client": {
+      "nom": "Julien et Camille",
+      "age": 31,
+      "revenu": "Ménage : 120 000 $ par an",
+      "situation": "Locataires, veulent acheter d'ici un an",
+      "habitudes": "Épargnent 1 000 $ par mois",
+      "dit": "On aimerait acheter une maison, mais on ne sait pas par où commencer."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Quel est votre projet : quand, quel budget, combien avez-vous épargné ? »",
+            "points": 25,
+            "retour": "Tu cernes le projet."
+          },
+          {
+            "texte": "« Avez-vous une carte de crédit ? »",
+            "points": 10,
+            "retour": "Hors sujet."
+          },
+          {
+            "texte": "« Je vous garantis un taux bas. »",
+            "points": 0,
+            "retour": "Promesse interdite."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Les référer à un spécialiste en prêts hypothécaires",
+            "points": 25,
+            "retour": "Le bon expert pour ce projet."
+          },
+          {
+            "texte": "Une deuxième carte de crédit",
+            "points": 10,
+            "retour": "Plus de crédit avant une hypothèque : pas approprié."
+          },
+          {
+            "texte": "Leur promettre l'approbation",
+            "points": 0,
+            "retour": "Interdit."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Pour votre projet, notre spécialiste hypothécaire peut faire le point avec vous. Voulez-vous que je vous prenne un rendez-vous ? »",
+            "points": 25,
+            "retour": "Référence claire, avec leur accord."
+          },
+          {
+            "texte": "« Appelez le 1-800. »",
+            "points": 10,
+            "retour": "Peu personnalisé."
+          },
+          {
+            "texte": "« C'est sûr que vous serez approuvés. »",
+            "points": 0,
+            "retour": "Interdit."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « On veut d'abord comparer avec d'autres banques. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« C'est normal. Le rendez-vous vous donnera de l'info pour comparer, sans engagement. »",
+            "points": 25,
+            "retour": "Respect et valeur."
+          },
+          {
+            "texte": "« Les autres banques sont pires. »",
+            "points": 10,
+            "retour": "Ne jamais critiquer."
+          },
+          {
+            "texte": "« Signez aujourd'hui, sinon le taux monte. »",
+            "points": 0,
+            "retour": "Fausse urgence."
+          }
+        ]
+      }
+    ],
+    "lecon": "Référer au bon moment, c'est du service de qualité, pas une vente perdue."
+  },
+  {
+    "id": "s11",
+    "titre": "L'ado et son père",
+    "client": {
+      "nom": "Thomas",
+      "age": 15,
+      "revenu": "Aucun revenu (petits travaux)",
+      "situation": "Vient avec son père",
+      "habitudes": "Reçoit de l'argent de poche",
+      "dit": "Mon fils veut sa propre carte."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Qu'est-ce que Thomas veut faire avec : achats en ligne, épargner ? »",
+            "points": 25,
+            "retour": "Tu découvres le besoin réel."
+          },
+          {
+            "texte": "« Il veut une carte de crédit ? »",
+            "points": 10,
+            "retour": "Il est mineur : pas possible."
+          },
+          {
+            "texte": "« Prenez le Privilège pour lui. »",
+            "points": 0,
+            "retour": "Pas approprié."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Un compte jeunesse sans frais avec carte de débit",
+            "points": 25,
+            "retour": "Approprié à son âge."
+          },
+          {
+            "texte": "Une carte de crédit à son nom",
+            "points": 10,
+            "retour": "Impossible et pas approprié."
+          },
+          {
+            "texte": "Le Programme Plus",
+            "points": 0,
+            "retour": "Il paierait des frais pour rien."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Le compte pour les jeunes est sans frais. Thomas aura une carte de débit pour apprendre à gérer son argent. »",
+            "points": 25,
+            "retour": "Clair et éducatif."
+          },
+          {
+            "texte": "« Ça ne coûte rien, signez. »",
+            "points": 10,
+            "retour": "Explique les conditions."
+          },
+          {
+            "texte": "« Prenez aussi une carte pour vous, monsieur. »",
+            "points": 0,
+            "retour": "Aucun besoin exprimé."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Est-ce qu'il pourra dépenser plus que ce qu'il a ? » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Non, avec la carte de débit, il dépense seulement ce qu'il a dans son compte. »",
+            "points": 25,
+            "retour": "Clair et rassurant."
+          },
+          {
+            "texte": "« Oui, sans limite. »",
+            "points": 10,
+            "retour": "Faux."
+          },
+          {
+            "texte": "« Je ne sais pas. »",
+            "points": 0,
+            "retour": "Informe-toi avant de répondre."
+          }
+        ]
+      }
+    ],
+    "lecon": "Un produit adapté à l'âge et au besoin, expliqué simplement."
+  },
+  {
+    "id": "s12",
+    "titre": "Le préapprouvé qui ne veut pas de dettes",
+    "client": {
+      "nom": "David",
+      "age": 27,
+      "revenu": "Technicien, 62 000 $ par an",
+      "situation": "Célibataire",
+      "habitudes": "Préapprouvé pour une carte à frais annuels, n'aime pas le crédit",
+      "dit": "On m'a dit que j'étais préapprouvé pour une carte, mais je ne veux pas de dettes."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Je comprends. Comment payez-vous vos achats en ligne ou vos réservations en ce moment ? »",
+            "points": 25,
+            "retour": "Tu explores sans pousser."
+          },
+          {
+            "texte": "« Préapprouvé, ça veut dire que vous devez la prendre. »",
+            "points": 10,
+            "retour": "Faux et coercitif."
+          },
+          {
+            "texte": "« Je vous l'ouvre, vous la rangerez. »",
+            "points": 0,
+            "retour": "Pas de consentement."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Si un besoin existe : une carte sans frais, en expliquant comment éviter les intérêts. Sinon : rien",
+            "points": 25,
+            "retour": "Approprié et respectueux."
+          },
+          {
+            "texte": "La carte préapprouvée à frais annuels",
+            "points": 10,
+            "retour": "Elle ne correspond pas à son profil."
+          },
+          {
+            "texte": "Deux cartes pour bâtir son crédit",
+            "points": 0,
+            "retour": "Pas approprié."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Si vous payez le solde au complet chaque mois, vous ne payez aucun intérêt. Une carte sans frais pourrait servir pour les achats en ligne. C'est votre choix. »",
+            "points": 25,
+            "retour": "Informé et libre."
+          },
+          {
+            "texte": "« Le crédit, c'est sans risque. »",
+            "points": 10,
+            "retour": "Faux."
+          },
+          {
+            "texte": "« Tout le monde en a une. »",
+            "points": 0,
+            "retour": "Pression sociale."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Non, merci. Je préfère rester au débit. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Parfait, c'est une décision prudente. Je reste disponible si ça change. »",
+            "points": 25,
+            "retour": "Un non clair est respecté."
+          },
+          {
+            "texte": "« Vous êtes sûr ? C'est une super offre. »",
+            "points": 10,
+            "retour": "Tu insistes après un non."
+          },
+          {
+            "texte": "« Je la mets au dossier au cas où. »",
+            "points": 0,
+            "retour": "Interdit : pas sans accord."
+          }
+        ]
+      }
+    ],
+    "lecon": "Préapprouvé ne veut pas dire approprié. Un non clair se respecte."
+  },
+  {
+    "id": "s13",
+    "titre": "Le client qui conteste ses frais",
+    "client": {
+      "nom": "Patrick",
+      "age": 50,
+      "revenu": "80 000 $ par an",
+      "situation": "Client depuis 15 ans",
+      "habitudes": "Garde normalement 3 200 $ dans un compte Plus",
+      "dit": "On m'a facturé 12,95 $ ce mois-ci alors que j'avais plus de 3 000 $ !"
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Regardons ensemble votre relevé du mois, jour par jour. »",
+            "points": 25,
+            "retour": "Tu vérifies les faits."
+          },
+          {
+            "texte": "« C'est le système, je n'y peux rien. »",
+            "points": 10,
+            "retour": "Tu fuis la question."
+          },
+          {
+            "texte": "« Vous vous trompez. »",
+            "points": 0,
+            "retour": "Accusateur."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Expliquer le calcul quotidien du solde, puis vérifier s'il y a une erreur ou un forfait plus adapté",
+            "points": 25,
+            "retour": "Transparent et utile."
+          },
+          {
+            "texte": "Le Privilège pour régler le problème",
+            "points": 10,
+            "retour": "Ce n'est pas lié."
+          },
+          {
+            "texte": "Lui dire de fermer son compte",
+            "points": 0,
+            "retour": "Abandon."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Le solde minimum se calcule chaque jour. Le 14, il est descendu à 2 950 $ pendant une journée, c'est pourquoi les frais s'appliquent. Dès février 2027, le seuil passe à 3 500 $ : prévoyons ça. »",
+            "points": 25,
+            "retour": "Explication claire, et tu anticipes le changement."
+          },
+          {
+            "texte": "« C'est comme ça. »",
+            "points": 10,
+            "retour": "Ça n'aide pas."
+          },
+          {
+            "texte": "« Je vous rembourse » (sans en avoir le droit)",
+            "points": 0,
+            "retour": "Promesse non autorisée."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « C'est injuste pour une seule journée. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Je comprends que ça frustre. Voulez-vous qu'on regarde une alerte de solde, ou un forfait qui convient mieux à vos habitudes ? »",
+            "points": 25,
+            "retour": "Empathie et solution."
+          },
+          {
+            "texte": "« C'est écrit dans la convention. »",
+            "points": 10,
+            "retour": "Froid et inutile."
+          },
+          {
+            "texte": "« Plaignez-vous ailleurs. »",
+            "points": 0,
+            "retour": "Inacceptable."
+          }
+        ]
+      }
+    ],
+    "lecon": "Le solde minimum se calcule chaque jour. Expliquer et anticiper (2027) prévient les plaintes."
+  },
+  {
+    "id": "s14",
+    "titre": "La travailleuse autonome",
+    "client": {
+      "nom": "Isabelle",
+      "age": 39,
+      "revenu": "Graphiste à son compte, 70 000 $ par an",
+      "situation": "Mélange ses dépenses personnelles et d'affaires",
+      "habitudes": "Beaucoup de transactions",
+      "dit": "Je fais tout dans mon compte personnel, c'est le bordel pour mes impôts."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Parlez-moi de votre activité : vos revenus, vos dépenses d'affaires, comment vous facturez ? »",
+            "points": 25,
+            "retour": "Tu comprends son besoin d'entreprise."
+          },
+          {
+            "texte": "« Voulez-vous une carte ? »",
+            "points": 10,
+            "retour": "Trop tôt."
+          },
+          {
+            "texte": "« Ce n'est pas grave. »",
+            "points": 0,
+            "retour": "Tu ignores un vrai problème."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "La référer à un conseiller aux entreprises pour séparer ses finances",
+            "points": 25,
+            "retour": "Le bon expert."
+          },
+          {
+            "texte": "Un deuxième compte personnel",
+            "points": 10,
+            "retour": "Ça ne règle pas tout."
+          },
+          {
+            "texte": "Rien",
+            "points": 0,
+            "retour": "Le besoin est clair."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Un compte d'entreprise séparé simplifierait vos impôts. Notre conseiller aux entreprises peut vous montrer les options. Voulez-vous que je vous présente ? »",
+            "points": 25,
+            "retour": "Bénéfice, référence et accord."
+          },
+          {
+            "texte": "« Allez voir les entreprises. »",
+            "points": 10,
+            "retour": "Trop vague."
+          },
+          {
+            "texte": "« Je vous ouvre un compte d'affaires » (sans être formé pour ça)",
+            "points": 0,
+            "retour": "Pas ton rôle."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Ça va coûter plus cher. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« C'est possible. Le conseiller vous donnera les prix exacts pour comparer. Le temps gagné pour vos impôts compte aussi. »",
+            "points": 25,
+            "retour": "Honnête, sans inventer de prix."
+          },
+          {
+            "texte": "« Non, c'est gratuit. »",
+            "points": 10,
+            "retour": "Ne promets pas ce que tu ne sais pas."
+          },
+          {
+            "texte": "« Tant pis. »",
+            "points": 0,
+            "retour": "Mauvais service."
+          }
+        ]
+      }
+    ],
+    "lecon": "Quand le besoin dépasse ton rôle, présenter le bon collègue fait gagner tout le monde."
+  },
+  {
+    "id": "s15",
+    "titre": "Le client avec un gros héritage",
+    "client": {
+      "nom": "Gérard",
+      "age": 63,
+      "revenu": "Retraité, 50 000 $ par an",
+      "situation": "Vient d'hériter de 200 000 $",
+      "habitudes": "Tout est dans son compte de chèques",
+      "dit": "Je ne sais pas quoi faire avec cet argent."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Qu'est-ce qui est important pour vous avec cet argent : sécurité, revenus, aider la famille ? »",
+            "points": 25,
+            "retour": "Tu cernes ses objectifs."
+          },
+          {
+            "texte": "« Achetez des actions de telle entreprise. »",
+            "points": 10,
+            "retour": "Conseil de placement : pas ton rôle."
+          },
+          {
+            "texte": "« Laissez-le dans le compte. »",
+            "points": 0,
+            "retour": "Ce n'est pas un conseil adapté."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Le référer à un conseiller en placements",
+            "points": 25,
+            "retour": "Le besoin exige un expert."
+          },
+          {
+            "texte": "Lui ouvrir une carte World Elite",
+            "points": 10,
+            "retour": "Hors sujet."
+          },
+          {
+            "texte": "Le Privilège seulement",
+            "points": 0,
+            "retour": "Insuffisant pour son besoin."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Avec un montant pareil, un conseiller en placements peut bâtir un plan selon vos objectifs. Voulez-vous que je vous prenne rendez-vous ? »",
+            "points": 25,
+            "retour": "Référence claire."
+          },
+          {
+            "texte": "« Je vais tout placer pour vous. »",
+            "points": 10,
+            "retour": "Pas ton rôle."
+          },
+          {
+            "texte": "« Je ne sais pas. »",
+            "points": 0,
+            "retour": "Tu peux aider en le référant."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « J'ai peur de perdre mon argent. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« C'est une crainte normale. Le conseiller tiendra compte de votre tolérance au risque. Vous déciderez de tout. »",
+            "points": 25,
+            "retour": "Rassurant et honnête."
+          },
+          {
+            "texte": "« Il n'y a aucun risque. »",
+            "points": 10,
+            "retour": "Faux."
+          },
+          {
+            "texte": "« Ne vous inquiétez pas. »",
+            "points": 0,
+            "retour": "Vide."
+          }
+        ]
+      }
+    ],
+    "lecon": "Donner un conseil de placement sans en avoir la compétence est risqué. Référer est la bonne voie."
+  },
+  {
+    "id": "s16",
+    "titre": "Le client qui veut juste « le moins cher »",
+    "client": {
+      "nom": "Steve",
+      "age": 44,
+      "revenu": "52 000 $ par an",
+      "situation": "Fait environ 35 transactions par mois, garde environ 800 $",
+      "habitudes": "Toujours à découvert à la fin du mois",
+      "dit": "Donnez-moi le forfait le moins cher."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Combien de transactions faites-vous par mois, environ ? »",
+            "points": 25,
+            "retour": "La vraie clé : il en fait beaucoup."
+          },
+          {
+            "texte": "« D'accord, le Pratique. »",
+            "points": 10,
+            "retour": "Le moins cher n'est pas le moins coûteux pour lui."
+          },
+          {
+            "texte": "« Prenez le Privilège. »",
+            "points": 0,
+            "retour": "Trop cher et pas approprié."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Comparer le coût total : Pratique plus transactions en trop, ou Performance illimité",
+            "points": 25,
+            "retour": "Approprié : le coût réel compte."
+          },
+          {
+            "texte": "Pratique sans explication",
+            "points": 10,
+            "retour": "Il risque de payer beaucoup de transactions en trop."
+          },
+          {
+            "texte": "Une carte de crédit pour son découvert",
+            "points": 0,
+            "retour": "Ajouter du crédit n'est pas approprié."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Avec 35 transactions, le forfait à 4 $ vous coûterait plus cher à cause des transactions en trop. Le Performance coûte 17,95 $ avec l'illimité. Voici le calcul. »",
+            "points": 25,
+            "retour": "Transparent et chiffré."
+          },
+          {
+            "texte": "« Le moins cher, c'est le Pratique. »",
+            "points": 10,
+            "retour": "Incomplet."
+          },
+          {
+            "texte": "« Faites-moi confiance. »",
+            "points": 0,
+            "retour": "Pas d'explication."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « 17,95 $, c'est beaucoup pour moi. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Je comprends. Regardons ensemble si vous pouvez réduire vos transactions, ou quel forfait vous coûte le moins au total. »",
+            "points": 25,
+            "retour": "Tu respectes son budget."
+          },
+          {
+            "texte": "« Tout le monde paie ça. »",
+            "points": 10,
+            "retour": "Ça ne l'aide pas."
+          },
+          {
+            "texte": "« Je vous l'ouvre quand même. »",
+            "points": 0,
+            "retour": "Pas sans consentement."
+          }
+        ]
+      }
+    ],
+    "lecon": "Le moins cher sur papier n'est pas toujours le moins coûteux. Fais le calcul avec le client."
+  },
+  {
+    "id": "s17",
+    "titre": "La cliente qui voyage avec Porter",
+    "client": {
+      "nom": "Chloé",
+      "age": 33,
+      "revenu": "Consultante, 95 000 $ par an",
+      "situation": "Voyage chaque mois avec Porter Airlines",
+      "habitudes": "Paie sa carte au complet",
+      "dit": "Je prends Porter tout le temps pour le travail."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Combien de fois volez-vous avec Porter, et êtes-vous membre de leur programme ? »",
+            "points": 25,
+            "retour": "Tu confirmes un profil précis."
+          },
+          {
+            "texte": "« Voulez-vous des remises à l'épicerie ? »",
+            "points": 10,
+            "retour": "Hors sujet."
+          },
+          {
+            "texte": "« Prenez la carte Taux préférentiel. »",
+            "points": 0,
+            "retour": "Elle paie son solde."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Mastercard VIPorter World Elite (revenu à vérifier)",
+            "points": 25,
+            "retour": "Faite pour son profil."
+          },
+          {
+            "texte": "Mastercard Remises de base",
+            "points": 10,
+            "retour": "Peu adaptée à son usage."
+          },
+          {
+            "texte": "Carte Taux préférentiel",
+            "points": 0,
+            "retour": "Pas son besoin."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Comme vous volez souvent avec Porter, cette carte vous fait accumuler des points VIPorter sur vos achats. Je vérifie les frais exacts avec vous avant toute décision. »",
+            "points": 25,
+            "retour": "Relié au besoin, frais vérifiés."
+          },
+          {
+            "texte": "« C'est gratuit. »",
+            "points": 10,
+            "retour": "Ne pas inventer."
+          },
+          {
+            "texte": "« Vous allez être approuvée. »",
+            "points": 0,
+            "retour": "Jamais promettre."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Mon employeur me rembourse déjà mes vols. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Ah, bonne information. Est-ce que les vols passent sur votre carte personnelle ou celle de l'entreprise ? »",
+            "points": 25,
+            "retour": "Tu vérifies si le besoin tient toujours."
+          },
+          {
+            "texte": "« Ce n'est pas grave, prenez-la. »",
+            "points": 10,
+            "retour": "Le besoin a peut-être disparu."
+          },
+          {
+            "texte": "« Alors au revoir. »",
+            "points": 0,
+            "retour": "Abrupt."
+          }
+        ]
+      }
+    ],
+    "lecon": "Une carte de niche convient à un profil précis : vérifie que le besoin tient vraiment."
+  },
+  {
+    "id": "s18",
+    "titre": "Le client stressé par ses dettes",
+    "client": {
+      "nom": "Éric",
+      "age": 42,
+      "revenu": "48 000 $ par an",
+      "situation": "3 cartes de crédit, 12 000 $ de solde au total",
+      "habitudes": "Paie le minimum chaque mois",
+      "dit": "J'ai l'impression de ne jamais m'en sortir."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Je comprends. Pouvez-vous me parler de vos cartes : soldes, taux, paiements ? »",
+            "points": 25,
+            "retour": "Tu comprends sans juger."
+          },
+          {
+            "texte": "« Voulez-vous une autre carte ? »",
+            "points": 10,
+            "retour": "Ajouter du crédit : pas approprié."
+          },
+          {
+            "texte": "« Vous avez trop dépensé. »",
+            "points": 0,
+            "retour": "Jugement."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Le référer à un conseiller pour un plan de remboursement (taux bas, consolidation possible)",
+            "points": 25,
+            "retour": "Approprié et protecteur."
+          },
+          {
+            "texte": "Une carte World Elite",
+            "points": 10,
+            "retour": "Pas approprié."
+          },
+          {
+            "texte": "Une 4e carte",
+            "points": 0,
+            "retour": "Pas approprié."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Un conseiller peut regarder avec vous des options pour payer moins d'intérêts. Je ne peux pas garantir l'approbation, mais je peux vous prendre un rendez-vous. »",
+            "points": 25,
+            "retour": "Honnête et utile."
+          },
+          {
+            "texte": "« On va régler ça, c'est sûr. »",
+            "points": 10,
+            "retour": "Promesse."
+          },
+          {
+            "texte": "« Prenez ma carte à récompenses. »",
+            "points": 0,
+            "retour": "Pas approprié."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « J'ai honte d'en parler. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Il n'y a aucune honte. C'est courant, et vous faites le bon pas en en parlant. »",
+            "points": 25,
+            "retour": "Empathie."
+          },
+          {
+            "texte": "« C'est votre faute. »",
+            "points": 10,
+            "retour": "Inacceptable."
+          },
+          {
+            "texte": "« Parlons d'autre chose. »",
+            "points": 0,
+            "retour": "Tu évites son besoin."
+          }
+        ]
+      }
+    ],
+    "lecon": "Un client en difficulté a besoin de moins de dette, pas de plus. Empathie et prudence."
+  },
+  {
+    "id": "s19",
+    "titre": "Le client qui refuse et revient",
+    "client": {
+      "nom": "Luc",
+      "age": 58,
+      "revenu": "75 000 $ par an",
+      "situation": "Tu lui as présenté une carte il y a 2 semaines",
+      "habitudes": "Il avait dit « non merci »",
+      "dit": "Je viens juste faire un dépôt."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "Faire le dépôt et lui demander comment il va, sans revenir sur la carte",
+            "points": 25,
+            "retour": "Respect de son non."
+          },
+          {
+            "texte": "« Avez-vous changé d'idée pour la carte ? »",
+            "points": 10,
+            "retour": "Insister après un non clair."
+          },
+          {
+            "texte": "Lui présenter la carte une 2e fois",
+            "points": 0,
+            "retour": "Pression."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Aucun produit, sauf s'il exprime un nouveau besoin",
+            "points": 25,
+            "retour": "Approprié."
+          },
+          {
+            "texte": "La même carte",
+            "points": 10,
+            "retour": "Il a dit non."
+          },
+          {
+            "texte": "Une carte encore plus chère",
+            "points": 0,
+            "retour": "Pression."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Merci Luc, bonne journée ! N'hésitez pas si je peux vous aider pour quoi que ce soit. »",
+            "points": 25,
+            "retour": "Porte ouverte, aucune pression."
+          },
+          {
+            "texte": "« La carte est encore disponible ! »",
+            "points": 10,
+            "retour": "Insistance."
+          },
+          {
+            "texte": "« Dernière chance ! »",
+            "points": 0,
+            "retour": "Fausse urgence."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Au fait… parlez-moi encore de cette carte ? » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Avec plaisir. Qu'est-ce qui a changé pour vous ? »",
+            "points": 25,
+            "retour": "Le client revient de lui-même : tu repars de son besoin."
+          },
+          {
+            "texte": "« Je le savais ! »",
+            "points": 10,
+            "retour": "Pas professionnel."
+          },
+          {
+            "texte": "Ouvrir la carte tout de suite",
+            "points": 0,
+            "retour": "Il faut d'abord informer et obtenir un oui clair."
+          }
+        ]
+      }
+    ],
+    "lecon": "Respecter un non construit la confiance. Souvent, le client revient de lui-même."
+  },
+  {
+    "id": "s20",
+    "titre": "La mère qui épargne pour son bébé",
+    "client": {
+      "nom": "Fatima",
+      "age": 30,
+      "revenu": "Ménage : 95 000 $ par an",
+      "situation": "Bébé de 3 mois",
+      "habitudes": "Épargne un peu chaque mois",
+      "dit": "J'aimerais mettre de l'argent de côté pour les études de mon bébé."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Combien aimeriez-vous mettre de côté, et connaissez-vous le REEE ? »",
+            "points": 25,
+            "retour": "Tu ouvres le sujet."
+          },
+          {
+            "texte": "« Voulez-vous une carte ? »",
+            "points": 10,
+            "retour": "Hors sujet."
+          },
+          {
+            "texte": "« Achetez des actions. »",
+            "points": 0,
+            "retour": "Pas ton rôle."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "La référer à un conseiller pour un REEE",
+            "points": 25,
+            "retour": "Le bon expert pour un placement enregistré."
+          },
+          {
+            "texte": "Un compte de chèques Privilège",
+            "points": 10,
+            "retour": "Pas lié au besoin."
+          },
+          {
+            "texte": "Rien",
+            "points": 0,
+            "retour": "Le besoin est clair."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Le REEE permet de recevoir des subventions du gouvernement. Notre conseiller peut vous expliquer tout ça. Voulez-vous un rendez-vous ? »",
+            "points": 25,
+            "retour": "Bénéfice simple et référence."
+          },
+          {
+            "texte": "« C'est compliqué, oubliez. »",
+            "points": 10,
+            "retour": "Mauvais service."
+          },
+          {
+            "texte": "« Je vous garantis 10 % de rendement. »",
+            "points": 0,
+            "retour": "Interdit."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Je n'ai pas beaucoup d'argent. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Même de petits montants comptent, et les subventions s'ajoutent. Le conseiller adaptera le plan à votre budget. »",
+            "points": 25,
+            "retour": "Encourageant et honnête."
+          },
+          {
+            "texte": "« Alors ce n'est pas pour vous. »",
+            "points": 10,
+            "retour": "Faux."
+          },
+          {
+            "texte": "« Mettez 500 $ par mois. »",
+            "points": 0,
+            "retour": "Conseil imposé."
+          }
+        ]
+      }
+    ],
+    "lecon": "Les projets de vie créent des besoins. Écoute, et présente le bon collègue."
+  },
+  {
+    "id": "s21",
+    "titre": "Le client qui ne parle pas bien français",
+    "client": {
+      "nom": "Wei",
+      "age": 40,
+      "revenu": "68 000 $ par an",
+      "situation": "Arrivé il y a 2 ans, parle surtout anglais",
+      "habitudes": "Compte Plus, paie des frais chaque mois",
+      "dit": "Sorry… frais… why?"
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "Parler lentement, simplement, proposer l'anglais si tu le parles, montrer le relevé",
+            "points": 25,
+            "retour": "Communication adaptée."
+          },
+          {
+            "texte": "Parler vite pour finir",
+            "points": 10,
+            "retour": "Il ne comprendra pas."
+          },
+          {
+            "texte": "Lui dire de revenir avec un traducteur",
+            "points": 0,
+            "retour": "Peu accueillant."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Vérifier son solde et ses transactions, puis l'offre ou le forfait qui convient",
+            "points": 25,
+            "retour": "Approprié."
+          },
+          {
+            "texte": "Le Privilège",
+            "points": 10,
+            "retour": "Pas lié."
+          },
+          {
+            "texte": "Une carte",
+            "points": 0,
+            "retour": "Hors sujet."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "Montrer le relevé : « Here, the balance went below 3 000 $ for one day, so the fee applies. » et lui proposer une solution",
+            "points": 25,
+            "retour": "Clair et visuel."
+          },
+          {
+            "texte": "« C'est normal. »",
+            "points": 10,
+            "retour": "Il ne comprend pas."
+          },
+          {
+            "texte": "« Signez pour changer. »",
+            "points": 0,
+            "retour": "Pas de consentement éclairé."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « OK… I'm not sure. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« No problem. Take this summary, and come back anytime with questions. »",
+            "points": 25,
+            "retour": "Il ne signe rien sans comprendre."
+          },
+          {
+            "texte": "« Just sign. »",
+            "points": 10,
+            "retour": "Pas de consentement éclairé."
+          },
+          {
+            "texte": "« You must decide now. »",
+            "points": 0,
+            "retour": "Pression."
+          }
+        ]
+      }
+    ],
+    "lecon": "On ne profite jamais d'une barrière de langue. Le client doit comprendre avant de consentir."
+  },
+  {
+    "id": "s22",
+    "titre": "La cliente qui veut des points voyage",
+    "client": {
+      "nom": "Mélanie",
+      "age": 35,
+      "revenu": "Gestionnaire, 105 000 $ par an",
+      "situation": "Voyage 3 fois par an en famille",
+      "habitudes": "Paie sa carte au complet, dépense beaucoup au resto",
+      "dit": "Je veux une carte qui me fait voyager."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Quels types de voyages, et dans quoi dépensez-vous le plus au quotidien ? »",
+            "points": 25,
+            "retour": "Tu compares les cartes possibles."
+          },
+          {
+            "texte": "« L'Ascend, c'est la meilleure. »",
+            "points": 10,
+            "retour": "Trop tôt."
+          },
+          {
+            "texte": "« Combien avez-vous dans votre compte ? »",
+            "points": 0,
+            "retour": "Pas pertinent pour l'instant."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Mastercard Ascend World Elite (5x voyage, 3x restos)",
+            "points": 25,
+            "retour": "Elle correspond à ses dépenses et à son revenu."
+          },
+          {
+            "texte": "Taux préférentiel",
+            "points": 10,
+            "retour": "Elle paie son solde."
+          },
+          {
+            "texte": "eclipse rise",
+            "points": 0,
+            "retour": "Elle profiterait de plus de points."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Vous voyagez et allez souvent au restaurant : 5 points par dollar en voyage, 3 au resto. 150 $ par an, gratuite la 1re année. Avec le Privilège, un rabais jusqu'à 150 $ peut s'appliquer. »",
+            "points": 25,
+            "retour": "Relié aux besoins, frais et rabais clairs."
+          },
+          {
+            "texte": "« Gratuite ! »",
+            "points": 10,
+            "retour": "Seulement la 1re année."
+          },
+          {
+            "texte": "« Je vous ouvre aussi le Privilège, c'est obligatoire. »",
+            "points": 0,
+            "retour": "Vente liée : interdit."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Et si je ne l'utilise pas assez ? » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Bonne question. Faisons le calcul de vos points par rapport aux 150 $. Si ça ne vaut pas la peine, une carte sans frais sera mieux. »",
+            "points": 25,
+            "retour": "Honnête."
+          },
+          {
+            "texte": "« Vous allez l'utiliser, c'est sûr. »",
+            "points": 10,
+            "retour": "Tu ne le sais pas."
+          },
+          {
+            "texte": "« Ce n'est pas grave. »",
+            "points": 0,
+            "retour": "Ça l'est."
+          }
+        ]
+      }
+    ],
+    "lecon": "Le Privilège donne un rabais, mais on ne l'exige jamais pour accorder une carte."
+  },
+  {
+    "id": "s23",
+    "titre": "Le client qui veut l'accord de sa conjointe",
+    "client": {
+      "nom": "Olivier",
+      "age": 37,
+      "revenu": "Ménage : 140 000 $ par an",
+      "situation": "Marié, 2 enfants",
+      "habitudes": "Les finances sont gérées en couple",
+      "dit": "Ma conjointe s'occupe des finances, je dois lui en parler."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Bien sûr. Qu'est-ce qui vous intéressait au départ ? »",
+            "points": 25,
+            "retour": "Tu comprends le besoin, sans pousser."
+          },
+          {
+            "texte": "« Vous pouvez décider seul. »",
+            "points": 10,
+            "retour": "Ça ignore son souhait."
+          },
+          {
+            "texte": "« L'offre expire ce soir. »",
+            "points": 0,
+            "retour": "Fausse urgence."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Proposer un rendez-vous avec les deux, peut-être pour le forfait famille",
+            "points": 25,
+            "retour": "Approprié : un seul frais mensuel pour le ménage."
+          },
+          {
+            "texte": "Ouvrir un produit maintenant",
+            "points": 10,
+            "retour": "Il veut en parler d'abord."
+          },
+          {
+            "texte": "Rien du tout",
+            "points": 0,
+            "retour": "Tu peux proposer un rendez-vous."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Je vous prépare un résumé. Le forfait famille, c'est un seul frais mensuel pour tout le ménage. Voulez-vous qu'on se voie tous les trois ? »",
+            "points": 25,
+            "retour": "Clair, avec un suivi."
+          },
+          {
+            "texte": "« Ne lui dites rien, faites la surprise. »",
+            "points": 10,
+            "retour": "Inapproprié."
+          },
+          {
+            "texte": "« Signez ici, elle comprendra. »",
+            "points": 0,
+            "retour": "Pression."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « On vous rappellera. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Parfait. Je vous appelle jeudi si je n'ai pas de nouvelles ? »",
+            "points": 25,
+            "retour": "Suivi avec son accord."
+          },
+          {
+            "texte": "« Vous ne rappellerez pas. »",
+            "points": 10,
+            "retour": "Cynique."
+          },
+          {
+            "texte": "Ne rien faire",
+            "points": 0,
+            "retour": "Tu rates le suivi."
+          }
+        ]
+      }
+    ],
+    "lecon": "Respecter les décisions de couple, c'est servir les deux clients."
+  },
+  {
+    "id": "s24",
+    "titre": "La cliente qui veut fermer son compte en 2027",
+    "client": {
+      "nom": "Diane",
+      "age": 47,
+      "revenu": "60 000 $ par an",
+      "situation": "Compte Performance, garde environ 4 200 $",
+      "habitudes": "A reçu l'avis des changements de février 2027",
+      "dit": "Avec 4 500 $ minimum, je vais payer des frais. Je ferme mon compte."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Je comprends. Regardons vos transactions et votre solde habituel pour voir ce qui vous convient le mieux. »",
+            "points": 25,
+            "retour": "Tu cherches une solution."
+          },
+          {
+            "texte": "« Vous ne pouvez pas fermer. »",
+            "points": 10,
+            "retour": "Faux."
+          },
+          {
+            "texte": "« Tant pis. »",
+            "points": 0,
+            "retour": "Mauvais service."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Informer de son droit de fermer sans frais dans le délai, et comparer avec un forfait mieux adapté",
+            "points": 25,
+            "retour": "Honnête et utile."
+          },
+          {
+            "texte": "La garder à tout prix en minimisant les frais",
+            "points": 10,
+            "retour": "Trompeur."
+          },
+          {
+            "texte": "Lui facturer des frais de fermeture",
+            "points": 0,
+            "retour": "Faux dans ce délai."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Vous pouvez fermer sans frais dans les 30 jours suivant les changements. Avant, voyons si un autre forfait vous coûterait moins : vos transactions tiendraient peut-être dans le Plus. »",
+            "points": 25,
+            "retour": "Transparent avec une alternative."
+          },
+          {
+            "texte": "« Ce n'est que 17,95 $. »",
+            "points": 10,
+            "retour": "Minimiser les frais."
+          },
+          {
+            "texte": "« Mettez juste plus d'argent. »",
+            "points": 0,
+            "retour": "Pas forcément possible pour elle."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Je veux quand même fermer. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« D'accord, je respecte votre choix. Je vous explique les étapes. »",
+            "points": 25,
+            "retour": "Respect total."
+          },
+          {
+            "texte": "« Vous allez le regretter. »",
+            "points": 10,
+            "retour": "Pression."
+          },
+          {
+            "texte": "« Revenez demain. »",
+            "points": 0,
+            "retour": "Tu retardes inutilement."
+          }
+        ]
+      }
+    ],
+    "lecon": "Connaître les droits du client (2027) et les respecter, même quand ça ne t'arrange pas."
+  },
+  {
+    "id": "s25",
+    "titre": "Le client qui demande une promesse",
+    "client": {
+      "nom": "Kevin",
+      "age": 26,
+      "revenu": "Vendeur, 45 000 $ par an",
+      "situation": "Veut acheter une voiture",
+      "habitudes": "Peu d'historique de crédit",
+      "dit": "Si j'ouvre un compte chez vous, mon prêt auto va être approuvé ?"
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Parlez-moi de votre projet : quelle voiture, quel budget, votre historique de crédit ? »",
+            "points": 25,
+            "retour": "Tu comprends avant tout."
+          },
+          {
+            "texte": "« Oui, c'est garanti si vous ouvrez un compte. »",
+            "points": 10,
+            "retour": "Promesse interdite et vente liée."
+          },
+          {
+            "texte": "« Non, impossible. »",
+            "points": 0,
+            "retour": "Tu ne le sais pas."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Le référer au bon collègue pour le prêt, sans lier l'approbation à un autre produit",
+            "points": 25,
+            "retour": "Approprié et légal."
+          },
+          {
+            "texte": "Un compte obligatoire pour le prêt",
+            "points": 10,
+            "retour": "Vente liée."
+          },
+          {
+            "texte": "Une carte de crédit « pour aider »",
+            "points": 0,
+            "retour": "Pas approprié."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Je ne peux pas promettre l'approbation, c'est une décision de crédit. Je peux vous présenter un collègue qui étudiera votre demande. »",
+            "points": 25,
+            "retour": "Honnête."
+          },
+          {
+            "texte": "« C'est sûr ! »",
+            "points": 10,
+            "retour": "Interdit."
+          },
+          {
+            "texte": "« Avec trois produits, ça passe. »",
+            "points": 0,
+            "retour": "Faux et coercitif."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Mais d'autres banques me disent que oui. » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Je comprends. Je préfère être honnête : personne ne peut garantir avant l'étude de la demande. »",
+            "points": 25,
+            "retour": "L'honnêteté bâtit la confiance."
+          },
+          {
+            "texte": "« Alors allez-y. »",
+            "points": 10,
+            "retour": "Abrupt."
+          },
+          {
+            "texte": "« D'accord, je vous le garantis aussi. »",
+            "points": 0,
+            "retour": "Interdit."
+          }
+        ]
+      }
+    ],
+    "lecon": "Jamais de promesse d'approbation, jamais de vente liée."
+  },
+  {
+    "id": "s26",
+    "titre": "La cliente qui veut tout comprendre",
+    "client": {
+      "nom": "Annie",
+      "age": 52,
+      "revenu": "Enseignante, 78 000 $ par an",
+      "situation": "Méthodique, prend des notes",
+      "habitudes": "Fait environ 30 transactions par mois, garde 5 000 $",
+      "dit": "Je veux comprendre exactement ce que je paie."
+    },
+    "etapes": [
+      {
+        "titre": "Questions",
+        "consigne": "Quelle question poses-tu en premier ?",
+        "options": [
+          {
+            "texte": "« Avec plaisir. Combien de transactions faites-vous, et quel solde gardez-vous chaque jour ? »",
+            "points": 25,
+            "retour": "Les deux faits qui comptent."
+          },
+          {
+            "texte": "« Ne vous inquiétez pas des détails. »",
+            "points": 10,
+            "retour": "Elle veut les détails."
+          },
+          {
+            "texte": "« Prenez le Privilège. »",
+            "points": 0,
+            "retour": "Trop tôt."
+          }
+        ]
+      },
+      {
+        "titre": "Produit",
+        "consigne": "Que recommandes-tu ?",
+        "options": [
+          {
+            "texte": "Programme Performance (illimité, 0 $ avec 4 000 $, 4 500 $ dès février 2027)",
+            "points": 25,
+            "retour": "Ça convient à ses habitudes."
+          },
+          {
+            "texte": "Programme Pratique",
+            "points": 10,
+            "retour": "Pas assez de transactions."
+          },
+          {
+            "texte": "Privilège",
+            "points": 0,
+            "retour": "Pas nécessaire."
+          }
+        ]
+      },
+      {
+        "titre": "Présentation",
+        "consigne": "Quelle phrase utilises-tu pour le présenter ?",
+        "options": [
+          {
+            "texte": "« Avec 30 transactions, l'illimité vous convient. Si votre solde reste au-dessus de 4 000 $ chaque jour, c'est 0 $. Attention : à partir du 1er février 2027, le seuil passe à 4 500 $. »",
+            "points": 25,
+            "retour": "Complet, avec le changement de 2027."
+          },
+          {
+            "texte": "« C'est gratuit. »",
+            "points": 10,
+            "retour": "Incomplet."
+          },
+          {
+            "texte": "« Lisez la convention. »",
+            "points": 0,
+            "retour": "Pas d'explication."
+          }
+        ]
+      },
+      {
+        "titre": "Objection",
+        "consigne": "Le client répond : « Et si mon solde baisse un jour ? » Que dis-tu ?",
+        "options": [
+          {
+            "texte": "« Les frais de 17,95 $ s'appliquent pour ce mois-là. Une alerte de solde peut vous prévenir. »",
+            "points": 25,
+            "retour": "Précis et utile."
+          },
+          {
+            "texte": "« Ça n'arrive jamais. »",
+            "points": 10,
+            "retour": "Faux."
+          },
+          {
+            "texte": "« On verra. »",
+            "points": 0,
+            "retour": "Évasif."
+          }
+        ]
+      }
+    ],
+    "lecon": "Un client informé n'est jamais surpris. Mentionne toujours les deux versions : avant et après février 2027."
+  }
+]

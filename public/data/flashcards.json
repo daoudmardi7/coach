@@ -1,0 +1,380 @@
+[
+  {
+    "id": "forfaits-01",
+    "module": "forfaits",
+    "recto": "Programme Pratique : prix et transactions ?",
+    "verso": "4 $ par mois, 12 transactions par mois, compte d'épargne à taux Avantageux inclus. (À vérifier.)"
+  },
+  {
+    "id": "forfaits-02",
+    "module": "forfaits",
+    "recto": "Programme Plus : prix et seuil actuel ?",
+    "verso": "12,95 $ par mois, ou 0 $ avec un solde minimum de 3 000 $. 25 transactions par mois."
+  },
+  {
+    "id": "forfaits-03",
+    "module": "forfaits",
+    "recto": "Programme Plus dès le 1er février 2027 ?",
+    "verso": "Solde minimum de 3 500 $ et 20 transactions par mois (au lieu de 25). Le prix reste 12,95 $."
+  },
+  {
+    "id": "forfaits-04",
+    "module": "forfaits",
+    "recto": "Programme Performance : prix, seuil et avantage carte ?",
+    "verso": "17,95 $ par mois, ou 0 $ avec 4 000 $ (4 500 $ dès février 2027). Transactions illimitées. Rabais jusqu'à 40 $ sur une carte admissible."
+  },
+  {
+    "id": "forfaits-05",
+    "module": "forfaits",
+    "recto": "Programme Privilège : prix, seuil et avantages ?",
+    "verso": "30,95 $ par mois, ou 0 $ avec 6 000 $ (7 000 $ dès février 2027). Illimité, retraits sans frais BMO partout dans le monde, rabais jusqu'à 150 $ sur une carte."
+  },
+  {
+    "id": "forfaits-06",
+    "module": "forfaits",
+    "recto": "Comment se calcule le solde minimum ?",
+    "verso": "Chaque jour. Si le solde descend sous le seuil UN seul jour, les frais s'appliquent pour tout le mois."
+  },
+  {
+    "id": "forfaits-07",
+    "module": "forfaits",
+    "recto": "Offre étudiants ?",
+    "verso": "Pas de frais mensuels pendant les études et jusqu'à 1 an après. Toujours dire quand les frais commenceront."
+  },
+  {
+    "id": "forfaits-08",
+    "module": "forfaits",
+    "recto": "Offre nouveaux arrivants ?",
+    "verso": "Pas de frais mensuels pendant 2 ans (selon l'offre en vigueur, à vérifier)."
+  },
+  {
+    "id": "forfaits-09",
+    "module": "forfaits",
+    "recto": "Offre Autochtones ?",
+    "verso": "Frais mensuels remboursés pendant 1 an."
+  },
+  {
+    "id": "forfaits-10",
+    "module": "forfaits",
+    "recto": "Forfait famille ?",
+    "verso": "Un seul ménage, un seul frais mensuel."
+  },
+  {
+    "id": "forfaits-11",
+    "module": "forfaits",
+    "recto": "Compte amplificateur d'épargne : quand y a-t-il un taux promotionnel ?",
+    "verso": "Quand il est ouvert avec un compte de chèques Performance ou Privilège."
+  },
+  {
+    "id": "forfaits-12",
+    "module": "forfaits",
+    "recto": "Les primes de bienvenue ?",
+    "verso": "Elles changent souvent. Toujours vérifier avant d'en parler. Jamais un montant de mémoire."
+  },
+  {
+    "id": "forfaits-13",
+    "module": "forfaits",
+    "recto": "Que peut faire un client qui refuse les changements de 2027 ?",
+    "verso": "Fermer son compte sans frais dans les 30 jours suivant l'entrée en vigueur des changements."
+  },
+  {
+    "id": "forfaits-14",
+    "module": "forfaits",
+    "recto": "Virement télégraphique sortant dès février 2027 ?",
+    "verso": "75 $ (au lieu de 50 $). À confirmer dans l'avis."
+  },
+  {
+    "id": "cartes-01",
+    "module": "cartes",
+    "recto": "La règle d'or des cartes de crédit ?",
+    "verso": "Si le client garde un solde sur sa carte, le taux d'intérêt compte plus que les récompenses."
+  },
+  {
+    "id": "cartes-02",
+    "module": "cartes",
+    "recto": "Mastercard Remises (sans frais) ?",
+    "verso": "0 $ par an, 3 % à l'épicerie. Simple, pour tout le monde."
+  },
+  {
+    "id": "cartes-03",
+    "module": "cartes",
+    "recto": "Mastercard Remises World Elite : frais et taux de remise ?",
+    "verso": "139 $ (0 $ la 1re année). 5 % épicerie, 4 % transport, 3 % essence et recharge, 2 % factures récurrentes, 1 % le reste."
+  },
+  {
+    "id": "cartes-04",
+    "module": "cartes",
+    "recto": "Revenu minimum pour une World Elite ?",
+    "verso": "80 000 $ personnel ou 150 000 $ pour le ménage."
+  },
+  {
+    "id": "cartes-05",
+    "module": "cartes",
+    "recto": "Visa eclipse rise : pour qui ?",
+    "verso": "Sans frais, points BMO Récompenses. Étudiants, nouveaux arrivants, première carte."
+  },
+  {
+    "id": "cartes-06",
+    "module": "cartes",
+    "recto": "Visa Infinite eclipse ?",
+    "verso": "Points accélérés sur l'épicerie, les restos, l'essence et le transport."
+  },
+  {
+    "id": "cartes-07",
+    "module": "cartes",
+    "recto": "Mastercard Ascend World Elite ?",
+    "verso": "150 $ par an (0 $ la 1re année). 5x voyage, 3x restos, divertissement et factures, 1x le reste."
+  },
+  {
+    "id": "cartes-08",
+    "module": "cartes",
+    "recto": "Mastercard Taux préférentiel ?",
+    "verso": "29 $ par an (0 $ la 1re année), taux bas (environ 13,99 %), aucune récompense. Pour ceux qui gardent un solde."
+  },
+  {
+    "id": "cartes-09",
+    "module": "cartes",
+    "recto": "AIR MILES chez BMO ?",
+    "verso": "Plus de nouvelles cartes AIR MILES : le programme est devenu BMO Récompenses Blue (juin 2026)."
+  },
+  {
+    "id": "cartes-10",
+    "module": "cartes",
+    "recto": "VIPorter et Blue Rewards World Elite ?",
+    "verso": "Des cartes pour des profils précis : voyageurs Porter et membres Blue Rewards."
+  },
+  {
+    "id": "cartes-11",
+    "module": "cartes",
+    "recto": "Carte gratuite la 1re année : quoi dire ?",
+    "verso": "Le prix à partir de la 2e année, et à quelle date il commence."
+  },
+  {
+    "id": "cartes-12",
+    "module": "cartes",
+    "recto": "Préapprouvé = approprié ?",
+    "verso": "Non. On vérifie toujours que la carte correspond aux besoins du client."
+  },
+  {
+    "id": "conformite-01",
+    "module": "conformite",
+    "recto": "Le Cadre de protection des consommateurs : depuis quand ?",
+    "verso": "30 juin 2022, dans la Loi sur les banques."
+  },
+  {
+    "id": "conformite-02",
+    "module": "conformite",
+    "recto": "Les 4 obligations clés du Cadre ?",
+    "verso": "1) Produits appropriés. 2) Consentement exprès. 3) Aucune pression indue. 4) Pas de vente liée avec coercition."
+  },
+  {
+    "id": "conformite-03",
+    "module": "conformite",
+    "recto": "Consentement exprès, c'est quoi ?",
+    "verso": "Un oui clair du client, pour ce produit précis. Le silence ou une case précochée ne comptent pas."
+  },
+  {
+    "id": "conformite-04",
+    "module": "conformite",
+    "recto": "Vente liée avec coercition ?",
+    "verso": "Exiger un produit pour en accorder un autre. Exemple : « Pas de prêt sans carte. » C'est interdit."
+  },
+  {
+    "id": "conformite-05",
+    "module": "conformite",
+    "recto": "Pression indue : un exemple ?",
+    "verso": "Une fausse urgence (« l'offre disparaît dans 5 minutes ») ou insister après un non clair."
+  },
+  {
+    "id": "conformite-06",
+    "module": "conformite",
+    "recto": "Le cas BMO et l'ACFC ?",
+    "verso": "Pénalité de 4 M$ (payée en 2025, rendue publique en février 2026) : des frais mensuels facturés à tort et des dates de début de frais mal divulguées. Environ 101 000 clients touchés."
+  },
+  {
+    "id": "conformite-07",
+    "module": "conformite",
+    "recto": "La leçon du cas ACFC ?",
+    "verso": "Toujours expliquer combien, QUAND les frais commencent et COMMENT les éviter."
+  },
+  {
+    "id": "conformite-08",
+    "module": "conformite",
+    "recto": "Les 4 choses à ne JAMAIS faire ?",
+    "verso": "Promettre une approbation de crédit. Cacher des frais. Insister après un non clair. Ajouter un produit sans accord."
+  },
+  {
+    "id": "conformite-09",
+    "module": "conformite",
+    "recto": "Qui surveille les banques fédérales sur ces règles ?",
+    "verso": "L'ACFC : Agence de la consommation en matière financière du Canada."
+  },
+  {
+    "id": "conformite-10",
+    "module": "conformite",
+    "recto": "Client vulnérable ou confus : que faire ?",
+    "verso": "Ralentir, expliquer simplement, vérifier la compréhension. Proposer de revenir avec une personne de confiance."
+  },
+  {
+    "id": "methode-01",
+    "module": "methode",
+    "recto": "Les 9 étapes de la méthode ?",
+    "verso": "Accueil, questions ouvertes, écoute et reformulation, recommandation, frais, objections, accord, référence, suivi."
+  },
+  {
+    "id": "methode-02",
+    "module": "methode",
+    "recto": "Étape 4 : comment recommander ?",
+    "verso": "UN produit, relié à un besoin dit par le client : « Vous m'avez dit que… donc… »."
+  },
+  {
+    "id": "methode-03",
+    "module": "methode",
+    "recto": "Étape 5 : que dire sur les frais ?",
+    "verso": "Le prix, quand il commence, comment l'éviter. Avant la demande d'accord."
+  },
+  {
+    "id": "methode-04",
+    "module": "methode",
+    "recto": "Étape 7 : une bonne demande d'accord ?",
+    "verso": "« Est-ce que vous souhaitez l'ouvrir aujourd'hui ? » Une question claire qui laisse le choix."
+  },
+  {
+    "id": "methode-05",
+    "module": "methode",
+    "recto": "Étape 9 : pourquoi le suivi ?",
+    "verso": "Pour vérifier que tout va bien, répondre aux questions et bâtir la confiance."
+  },
+  {
+    "id": "methode-06",
+    "module": "methode",
+    "recto": "Le ratio de parole idéal ?",
+    "verso": "Environ 70 % le client, 30 % toi."
+  },
+  {
+    "id": "methode-07",
+    "module": "methode",
+    "recto": "« D'accord, peut-être », est-ce un oui ?",
+    "verso": "Non. On clarifie avec une question d'accord claire."
+  },
+  {
+    "id": "methode-08",
+    "module": "methode",
+    "recto": "Client pressé ?",
+    "verso": "Respecter son temps : proposer un rendez-vous ou un rappel."
+  },
+  {
+    "id": "besoins-01",
+    "module": "besoins",
+    "recto": "Question ouverte : définition ?",
+    "verso": "Une question qui ne se répond pas par oui ou non. Elle commence souvent par « comment », « qu'est-ce que », « parlez-moi de »."
+  },
+  {
+    "id": "besoins-02",
+    "module": "besoins",
+    "recto": "La question clé pour le choix d'une carte ?",
+    "verso": "« Payez-vous votre solde au complet chaque mois ? »"
+  },
+  {
+    "id": "besoins-03",
+    "module": "besoins",
+    "recto": "La question clé pour le choix d'un forfait ?",
+    "verso": "« Combien de transactions faites-vous par mois, et quel solde gardez-vous habituellement ? »"
+  },
+  {
+    "id": "besoins-04",
+    "module": "besoins",
+    "recto": "Une formule de reformulation ?",
+    "verso": "« Si je comprends bien, vous… Est-ce que c'est ça ? »"
+  },
+  {
+    "id": "besoins-05",
+    "module": "besoins",
+    "recto": "Écoute active ?",
+    "verso": "Attention, contact visuel, questions de suivi, reformulation."
+  },
+  {
+    "id": "besoins-06",
+    "module": "besoins",
+    "recto": "Questions sur les projets ?",
+    "verso": "« Qu'est-ce qui s'en vient pour vous dans les 1 à 3 prochaines années ? » Maison, études, enfants, retraite…"
+  },
+  {
+    "id": "besoins-07",
+    "module": "besoins",
+    "recto": "Signal de difficulté financière ?",
+    "verso": "Un solde reporté sur les cartes, du mal à boucler le mois. Recommander avec prudence : taux bas, pas de dette de plus."
+  },
+  {
+    "id": "besoins-08",
+    "module": "besoins",
+    "recto": "Le silence en conversation ?",
+    "verso": "Utile : il laisse le client réfléchir et en dire plus."
+  },
+  {
+    "id": "objections-01",
+    "module": "objections",
+    "recto": "Les 3 temps pour répondre à une objection ?",
+    "verso": "1) Écouter et reconnaître. 2) Répondre honnêtement. 3) Relancer avec une question."
+  },
+  {
+    "id": "objections-02",
+    "module": "objections",
+    "recto": "« C'est trop cher » : la relance ?",
+    "verso": "« Par rapport à quoi ? Qu'est-ce que vous payez maintenant ? »"
+  },
+  {
+    "id": "objections-03",
+    "module": "objections",
+    "recto": "« Je suis chez Desjardins » : l'attitude ?",
+    "verso": "Respecter le concurrent, ne jamais le critiquer, chercher un besoin non comblé."
+  },
+  {
+    "id": "objections-04",
+    "module": "objections",
+    "recto": "« Je vais y penser » : que faire ?",
+    "verso": "Respecter, demander ce qui fait hésiter, proposer un suivi. Pas de fausse urgence."
+  },
+  {
+    "id": "objections-05",
+    "module": "objections",
+    "recto": "Mot à éviter après une objection ?",
+    "verso": "« Oui, mais… » : il efface ce que le client a dit. Préférer « Je comprends, et… »."
+  },
+  {
+    "id": "objections-06",
+    "module": "objections",
+    "recto": "Un non clair ?",
+    "verso": "On le respecte. On remercie et on reste disponible."
+  },
+  {
+    "id": "references-01",
+    "module": "references",
+    "recto": "Achat de maison ou refinancement ?",
+    "verso": "Référer à un spécialiste en prêts hypothécaires."
+  },
+  {
+    "id": "references-02",
+    "module": "references",
+    "recto": "Retraite, placements, REER, CELI, REEE ?",
+    "verso": "Référer à un conseiller en placements."
+  },
+  {
+    "id": "references-03",
+    "module": "references",
+    "recto": "Petite entreprise ?",
+    "verso": "Référer à un conseiller aux entreprises."
+  },
+  {
+    "id": "references-04",
+    "module": "references",
+    "recto": "Une bonne référence en 4 éléments ?",
+    "verso": "Un nom, une raison, l'accord du client, une action (rendez-vous)."
+  },
+  {
+    "id": "references-05",
+    "module": "references",
+    "recto": "Après une référence ?",
+    "verso": "Faire un suivi auprès du client."
+  }
+]

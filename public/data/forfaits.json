@@ -1,0 +1,71 @@
+{
+  "verifie_le": "13 décembre 2026",
+  "forfaits": [
+    {
+      "nom": "Programme Pratique",
+      "frais": "4 $",
+      "solde": "Pas d'exemption par solde",
+      "solde2027": "Pas d'exemption par solde",
+      "transactions": "12 / mois",
+      "transactions2027": "12 / mois",
+      "avantages": ["Compte d'épargne à taux Avantageux inclus", "Petit prix pour un usage léger"],
+      "ideal": "Client qui fait peu de transactions et veut payer peu.",
+      "statut": "a_verifier"
+    },
+    {
+      "nom": "Programme Plus",
+      "frais": "12,95 $",
+      "solde": "3 000 $",
+      "solde2027": "3 500 $",
+      "transactions": "25 / mois",
+      "transactions2027": "20 / mois",
+      "avantages": ["0 $ par mois si le solde minimum est maintenu chaque jour"],
+      "ideal": "Client qui fait un nombre moyen de transactions et garde un coussin de quelques milliers de dollars.",
+      "statut": "verifie"
+    },
+    {
+      "nom": "Programme Performance",
+      "frais": "17,95 $",
+      "solde": "4 000 $",
+      "solde2027": "4 500 $",
+      "transactions": "Illimitées",
+      "transactions2027": "Illimitées",
+      "avantages": ["Rabais jusqu'à 40 $ sur les frais annuels d'une carte de crédit admissible", "Taux promotionnel possible sur le compte amplificateur d'épargne"],
+      "ideal": "Client qui fait beaucoup de transactions, ou qui a une carte avec frais annuels.",
+      "statut": "verifie"
+    },
+    {
+      "nom": "Programme Privilège",
+      "frais": "30,95 $",
+      "solde": "6 000 $",
+      "solde2027": "7 000 $",
+      "transactions": "Illimitées",
+      "transactions2027": "Illimitées",
+      "avantages": ["Retraits sans frais BMO aux guichets partout dans le monde", "Rabais jusqu'à 150 $ sur une carte de crédit admissible", "Taux promotionnel possible sur le compte amplificateur d'épargne"],
+      "ideal": "Client qui voyage, garde un solde élevé ou a une carte haut de gamme.",
+      "statut": "verifie"
+    }
+  ],
+  "profils": [
+    { "profil": "Étudiants", "offre": "Pas de frais mensuels pendant les études et jusqu'à 1 an après.", "statut": "verifie" },
+    { "profil": "Nouveaux arrivants", "offre": "Pas de frais mensuels pendant 2 ans (selon l'offre en vigueur).", "statut": "a_verifier" },
+    { "profil": "Aînés", "offre": "Un forfait sans frais mensuels conçu pour les aînés.", "statut": "a_verifier" },
+    { "profil": "Autochtones", "offre": "Frais mensuels remboursés pendant 1 an.", "statut": "verifie" },
+    { "profil": "Enfants et ados", "offre": "Compte sans frais.", "statut": "a_verifier" },
+    { "profil": "Famille", "offre": "Forfait famille : un seul ménage, un seul frais mensuel.", "statut": "a_verifier" }
+  ],
+  "changements2027": [
+    "Le 1er février 2027 : Plus passe à 3 500 $ de solde minimum et à 20 transactions par mois (au lieu de 25).",
+    "Performance : solde minimum de 4 500 $ (au lieu de 4 000 $).",
+    "Privilège : solde minimum de 7 000 $ (au lieu de 6 000 $).",
+    "Virement télégraphique sortant : 75 $ (à confirmer).",
+    "Le client qui refuse les changements peut fermer son compte sans frais dans les 30 jours suivant l'entrée en vigueur.",
+    "Les frais mensuels eux-mêmes ne changent pas : c'est le solde pour les éviter qui monte."
+  ],
+  "a_retenir": [
+    "Le solde minimum se calcule CHAQUE JOUR : s'il baisse sous le seuil un seul jour, les frais s'appliquent pour tout le mois.",
+    "Toujours dire au client QUAND les frais commencent (par exemple à la fin d'une exemption) et COMMENT les éviter.",
+    "Les primes de bienvenue changent souvent : toujours les vérifier avant d'en parler, ne jamais citer un montant de mémoire.",
+    "Compte amplificateur d'épargne : taux promotionnel s'il est ouvert avec un compte de chèques Performance ou Privilège."
+  ]
+}

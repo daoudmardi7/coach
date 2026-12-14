@@ -1,0 +1,93 @@
+{
+  "verifie_le": "13 décembre 2026",
+  "cartes": [
+    {
+      "nom": "Mastercard Remises",
+      "famille": "Remises · sans frais",
+      "frais": "0 $",
+      "recompenses": "3 % à l'épicerie, remises sur le reste",
+      "revenu": "Aucun minimum précis",
+      "taux": "Taux standard",
+      "ideal": "Tout le monde : simple, sans frais, utile pour l'épicerie.",
+      "statut": "a_verifier"
+    },
+    {
+      "nom": "Mastercard Remises World Elite",
+      "famille": "Remises · haut de gamme",
+      "frais": "139 $ (0 $ la 1re année)",
+      "recompenses": "5 % épicerie, 4 % transport, 3 % essence et recharge électrique, 2 % factures récurrentes, 1 % le reste (avec plafonds)",
+      "revenu": "80 000 $ personnel ou 150 000 $ ménage",
+      "taux": "Taux standard",
+      "ideal": "Famille qui dépense beaucoup à l'épicerie et paie son solde chaque mois.",
+      "statut": "verifie"
+    },
+    {
+      "nom": "Visa eclipse rise",
+      "famille": "Points · sans frais",
+      "frais": "0 $",
+      "recompenses": "Points BMO Récompenses",
+      "revenu": "Aucun minimum précis",
+      "taux": "Taux standard",
+      "ideal": "Étudiants, nouveaux arrivants, première carte.",
+      "statut": "a_verifier"
+    },
+    {
+      "nom": "Visa Infinite eclipse",
+      "famille": "Points · haut de gamme",
+      "frais": "À vérifier",
+      "recompenses": "Points accélérés : épicerie, restos, essence, transport",
+      "revenu": "À vérifier",
+      "taux": "Taux standard",
+      "ideal": "Client qui aime les points et dépense au quotidien dans ces catégories.",
+      "statut": "a_verifier"
+    },
+    {
+      "nom": "Mastercard Ascend World Elite",
+      "famille": "Voyage · haut de gamme",
+      "frais": "150 $ (0 $ la 1re année)",
+      "recompenses": "5x voyage, 3x restos, divertissement et factures, 1x le reste",
+      "revenu": "80 000 $ personnel ou 150 000 $ ménage",
+      "taux": "Taux standard",
+      "ideal": "Voyageur qui veut des points et des avantages (salons d'aéroport, assurances).",
+      "statut": "verifie"
+    },
+    {
+      "nom": "Mastercard Taux préférentiel",
+      "famille": "Taux bas",
+      "frais": "29 $ (0 $ la 1re année)",
+      "recompenses": "Aucune",
+      "revenu": "Aucun minimum précis",
+      "taux": "Environ 13,99 % (bas)",
+      "ideal": "Client qui garde un solde sur sa carte : il paie moins d'intérêts.",
+      "statut": "a_verifier"
+    },
+    {
+      "nom": "Mastercard World Elite Blue Rewards",
+      "famille": "Profil précis",
+      "frais": "À vérifier",
+      "recompenses": "Points BMO Récompenses Blue",
+      "revenu": "À vérifier",
+      "taux": "Taux standard",
+      "ideal": "Membres du programme Blue Rewards (ancien AIR MILES).",
+      "statut": "a_verifier"
+    },
+    {
+      "nom": "Mastercard VIPorter World Elite",
+      "famille": "Profil précis",
+      "frais": "À vérifier",
+      "recompenses": "Points VIPorter",
+      "revenu": "À vérifier",
+      "taux": "Taux standard",
+      "ideal": "Voyageurs fidèles à Porter Airlines.",
+      "statut": "a_verifier"
+    }
+  ],
+  "a_retenir": [
+    "Règle d'or : si le client garde un solde sur sa carte, le taux d'intérêt compte plus que les récompenses.",
+    "BMO n'offre plus de nouvelles cartes AIR MILES : le programme est devenu BMO Récompenses Blue en juin 2026.",
+    "Les cartes World Elite demandent un revenu minimum : vérifier AVANT de recommander, et ne jamais promettre l'approbation.",
+    "Frais annuels gratuits la 1re année : toujours dire combien ça coûtera à partir de la 2e année.",
+    "Performance et Privilège donnent un rabais sur les frais annuels d'une carte admissible (jusqu'à 40 $ ou 150 $).",
+    "Même si un client est préapprouvé, on vérifie que la carte correspond à ses besoins."
+  ]
+}
